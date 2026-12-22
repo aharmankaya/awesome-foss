@@ -65,7 +65,7 @@
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Sunucu, Docker | Web sitesi erişilebilirliğini, yanıt sürelerini, TLS sertifikalarını ve alan adı sürelerini izler. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Varlık takibi | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Cihaz ve lisans envanteri. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net geçmişi | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | İnternet hızını düzenli ölçüp kaydeder. |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Rust ile yazılmış hepsi bir arada mail sunucusu. |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Sunucu | Rust ile yazılmış hepsi bir arada mail sunucusu. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | OSI<br><sub>MIT</sub> | Sunucu | Konteynerleri otomatik algılayan reverse proxy. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Modern CRM. |
 | [Umami](https://github.com/umami-software/umami) | Google Analytics | OSI<br><sub>MIT</sub> | Sunucu | Çerezsiz analitik. |

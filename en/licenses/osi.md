@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 627 tools.
+OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 626 tools.
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -518,7 +518,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 627 tools.
 | [Spacedrive](https://github.com/spacedriveapp/spacedrive) | Finder / Google Drive | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Desktop | Manage files across multiple devices from one place. |
 | [Spec Kit](https://github.com/github/spec-kit) | Agent workflows | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Agent workflow for spec-driven development. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net history | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | Measures and records your internet speed regularly. |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | All-in-one mail server written in Rust. |
 | [Starship](https://github.com/starship/starship) | Oh My Zsh themes | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>ISC</sub> | CLI | Fast, customizable prompt that works in any shell. |
 | [Stats](https://github.com/exelban/stats) | iStat Menus | [macOS](../categories/macos.md) | OSI<br><sub>MIT</sub> | macOS | System monitoring in the menu bar. |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | iTunes / MusicBee | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Player for local music collections. |

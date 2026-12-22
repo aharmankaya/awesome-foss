@@ -3787,8 +3787,8 @@
     "replaces": "Google Workspace Mail",
     "name": "Stalwart",
     "url": "https://github.com/stalwartlabs/stalwart",
-    "license_type": "osi",
-    "license": "AGPL-3.0",
+    "license_type": "open-core",
+    "license": "AGPL-3.0 + SEL (enterprise)",
     "platforms": [
       "Sunucu"
     ],
