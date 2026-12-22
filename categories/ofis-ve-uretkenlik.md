@@ -19,7 +19,7 @@
 | [Collabora Online](https://www.collaboraonline.com) | Google Docs (sunucu) | OSI<br><sub>MPL-2.0</sub> | Web | LibreOffice tabanlı, Nextcloud ile birlikte kullanılıyor. |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | OSI<br><sub>AGPL-3.0</sub> | Sunucu, Web | Sunucunun içeriği göremediği şifreli ofis paketi. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında). |
-| [Docmost](https://github.com/docmost/docmost) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Ekip wikisi. |
+| [Docmost](https://github.com/docmost/docmost) | Confluence | 🧩 Open-core<br><sub>AGPL-3.0 + EE (packages/ee)</sub> | Web | Ekip wikisi. |
 | [Documenso](https://github.com/documenso/documenso) | DocuSign | 🧩 Open-core<br><sub>AGPL-3.0 + EE</sub> | Sunucu | E-imza platformu. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | OSI<br><sub>AGPL-3.0</sub> | Sunucu | PDF belgeleri doldurma ve e-imza. |
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diyagram çizimi. |

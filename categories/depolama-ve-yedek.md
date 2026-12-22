@@ -14,7 +14,7 @@
 | [croc](https://github.com/schollz/croc) | WeTransfer | OSI<br><sub>MIT</sub> | CLI | İki bilgisayar arasında şifreli dosya gönderme. |
 | [Czkawka](https://github.com/qarmin/czkawka) | CCleaner (kopya bulucu) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Kopya dosya, benzer foto ve boş klasör bulma. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Benzer adlı veya içerikli kopya dosyaları bulma. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
+| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | 🧩 Open-core<br><sub>MIT + proprietary (proprietary/)</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
 | [Garage](https://garagehq.deuxfleurs.fr) | AWS S3 | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Hafif S3 uyumlu depolama. MinIO topluluk sürümü kısıtlandı. |
 | [Kopia](https://github.com/kopia/kopia) | Backblaze | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Restic'e benzer ama GUI'li. |
 | [LocalSend](https://github.com/localsend/localsend) | AirDrop | OSI<br><sub>Apache-2.0</sub> | Tümü | Yerel ağda dosya gönderme. |

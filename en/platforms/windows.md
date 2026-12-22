@@ -53,7 +53,7 @@
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | Nintendo GameCube / Wii | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-2.0</sub> | Desktop, Android | GameCube and Wii emulator. |
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diagramming. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Find duplicate files with similar names or content. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Backups with a web interface. |
+| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Storage and Backup](../categories/depolama-ve-yedek.md) | 🧩 Open-core<br><sub>MIT + proprietary (proprietary/)</sub> | Linux, Windows, macOS | Backups with a web interface. |
 | [Dyad](https://github.com/dyad-sh/dyad) | Lovable / Bolt / v0 | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Pro</sub> | Desktop | AI app builder that runs locally. |
 | [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Volume mixer | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Per-app volume control. |
 | [Edit](https://github.com/microsoft/edit) | nano | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Simple, mouse-friendly terminal text editor written in Rust by Microsoft. |
@@ -132,7 +132,7 @@
 | [MarkText](https://github.com/marktext/marktext) | Typora | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Desktop | Markdown editor that shows formatting as you type. |
 | [Material Maker](https://github.com/RodZill4/material-maker) | Substance Designer | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Procedural texture generation. |
 | [MaterialCraft](https://github.com/storytold/materialcraft) | Substance Designer | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Node-based procedural material designer (ArtCraft, in development). |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Desktop, Mobile | Team chat. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [Communication](../categories/iletisim.md) | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Desktop, Mobile | Team chat. |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai / Fireflies | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | Desktop | Transcribe and summarize meetings on-device. |
 | [Meshroom](https://github.com/alicevision/Meshroom) | RealityCapture | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MPL-2.0</sub> | Linux, Windows | Photogrammetry that builds 3D models from photos. |
 | [Mixxx](https://github.com/mixxxdj/mixxx) | Serato / Traktor | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Desktop | DJ software. |
