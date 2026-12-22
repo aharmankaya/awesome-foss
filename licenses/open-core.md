@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-Çekirdeği OSI onaylı lisanslı, bazı klasör veya dosyaları (enterprise/premium) ticari lisanslı projeler. Self-hosted topluluk sürümü serbestçe kullanılabilir. 26 araç.
+Çekirdeği OSI onaylı lisanslı, bazı klasör veya dosyaları (enterprise/premium) ticari lisanslı projeler. Self-hosted topluluk sürümü serbestçe kullanılabilir. 27 araç.
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [PostHog](https://github.com/PostHog/posthog) | Mixpanel / Hotjar | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Ürün analitiği, oturum kaydı, A/B test. |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Slack | [İletişim](../categories/iletisim.md) | 🧩 Open-core<br><sub>MIT</sub> | Web, Masaüstü, Mobil | Ekip sohbeti, omnichannel. |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | OpenTelemetry tabanlı log, metrik, trace. |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Sunucu | Rust ile yazılmış hepsi bir arada mail sunucusu. |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | PDF birleştirme, bölme, OCR, imzalama. |
 | [Strapi](https://github.com/strapi/strapi) | Contentful | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Headless CMS. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Modern CRM. |

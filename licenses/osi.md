@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 627 araç.
+MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 626 araç.
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -518,7 +518,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 627 araç.
 | [Spacedrive](https://github.com/spacedriveapp/spacedrive) | Finder / Google Drive | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Masaüstü | Birden çok cihazdaki dosyaları tek yerden yönetme. |
 | [Spec Kit](https://github.com/github/spec-kit) | Ajan iş akışları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Şartname odaklı geliştirme için ajan iş akışı. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net geçmişi | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | İnternet hızını düzenli ölçüp kaydeder. |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Rust ile yazılmış hepsi bir arada mail sunucusu. |
 | [Starship](https://github.com/starship/starship) | Oh My Zsh teması | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>ISC</sub> | CLI | Her shell'de çalışan hızlı ve ayarlanabilir prompt. |
 | [Stats](https://github.com/exelban/stats) | iStat Menus | [macOS](../categories/macos.md) | OSI<br><sub>MIT</sub> | macOS | Menü çubuğunda sistem izleme. |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | iTunes / MusicBee | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Yerel müzik koleksiyonu için oynatıcı. |

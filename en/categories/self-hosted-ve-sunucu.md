@@ -65,7 +65,7 @@
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Server, Docker | Monitors website availability, response times, TLS certificates and domain expiry. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Asset tracking | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Device and license inventory. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net history | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | Measures and records your internet speed regularly. |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | OSI<br><sub>AGPL-3.0</sub> | Server | All-in-one mail server written in Rust. |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Server | All-in-one mail server written in Rust. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | OSI<br><sub>MIT</sub> | Server | Reverse proxy that discovers containers automatically. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Modern CRM. |
 | [Umami](https://github.com/umami-software/umami) | Google Analytics | OSI<br><sub>MIT</sub> | Server | Cookie-free analytics. |
