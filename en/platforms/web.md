@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-95 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+97 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [AniCraft](https://github.com/storytold/anicraft) | Adobe Animate | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | 2D vector animation editor (ArtCraft, early alpha). |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Unity WebGL | [Game Development](../categories/oyun-gelistirme.md) | OSI<br><sub>Apache-2.0</sub> | Web | 3D engine for the browser. |
 | [Baserow](https://github.com/baserow/baserow) | Airtable | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | Use a database through a spreadsheet interface. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Privacy-first PDF toolkit that runs in the browser without uploading files: merge, split, compress, convert and dozens more tools. |
 | [Blockbench](https://github.com/JannisX11/blockbench) | Maya (low-poly) | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Low-poly and voxel models for game assets. |
 | [BookStack](https://github.com/BookStackApp/BookStack) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Wiki organized into books, chapters and pages. |
 | [CADCraft](https://github.com/storytold/cadcraft) | AutoCAD | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Drafting and CAD application written from scratch in Rust (ArtCraft, in development). |
@@ -21,6 +22,7 @@
 | [Craft Anything](https://github.com/storytold/craft-anything) | Lovable / Bolt | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Studies how a website, app or game works and has a coding agent build your own version (ArtCraft, early alpha). |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Server, Web | Encrypted office suite whose server cannot see your content. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Desktop, Web | SQL and NoSQL database client. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Presentation app written from scratch in Rust (ArtCraft, in development). |
 | [DesignCraft](https://github.com/storytold/designcraft) | InDesign | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Page layout and desktop publishing editor (ArtCraft, in development). |
 | [Docmost](https://github.com/docmost/docmost) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Team wiki. |
@@ -56,7 +58,7 @@
 | [Memos](https://github.com/usememos/memos) | Google Keep / X | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Quick, tweet-like notes. |
 | [Mermaid](https://github.com/mermaid-js/mermaid) | Lucidchart (as code) | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Generate diagrams from text. |
 | [miniPaint](https://github.com/viliusle/miniPaint) | Photopea | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Web | Image editor that runs in the browser. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Social media scheduling. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Social media scheduling. |
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | Lucidchart AI | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Web, MCP server | Draw draw.io diagrams by chatting. |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT web | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | Web, Desktop | Lightweight chat interface you can self-host. |
 | [NocoBase](https://github.com/nocobase/nocobase) | Retool / Airtable | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Plugin-based no-code platform. |

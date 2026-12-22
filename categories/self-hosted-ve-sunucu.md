@@ -60,7 +60,7 @@
 | [Pterodactyl](https://github.com/pterodactyl/panel) | Ticari oyun sunucu panelleri | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | Docker tabanlı oyun sunucusu paneli. |
 | [Rybbit](https://github.com/rybbit-io/rybbit) | Google Analytics | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Sunucu | Çerezsiz web analitiği. |
 | [Saleor](https://github.com/saleor/saleor) | Shopify Plus | OSI<br><sub>BSD-3</sub> | Sunucu | GraphQL tabanlı e-ticaret. |
-| [Shlink](https://github.com/shlinkio/shlink) | Bitly | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
+| [Shlink](https://github.com/getshlink/shlink) | Bitly | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | OpenTelemetry tabanlı log, metrik, trace. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Sunucu, Docker | Web sitesi erişilebilirliğini, yanıt sürelerini, TLS sertifikalarını ve alan adı sürelerini izler. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Varlık takibi | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Cihaz ve lisans envanteri. |

@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-39 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+41 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,8 @@
 | [Ulauncher](https://github.com/Ulauncher/Ulauncher) | Alfred / Raycast | OSI<br><sub>GPL-3.0</sub> | Linux | App launcher. |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Ventoy (boot) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows | Multiple ISOs on a single USB drive. |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | Raycast | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | Linux | Launcher compatible with Raycast extensions. |
+| [WinBoat](https://github.com/winboat-org/winboat) | Parallels / CrossOver | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux | Runs Windows apps on Linux with seamless desktop integration, backed by Windows in a container. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | CLI + TUI that traces any process, port, container or file back to what started it ("why is this running?"). |
 | [yazi](https://github.com/sxyazi/yazi) | Dolphin (terminal) | OSI<br><sub>MIT</sub> | CLI | Fast file manager with previews. |
 | [Zellij](https://github.com/zellij-org/zellij) | tmux | OSI<br><sub>MIT</sub> | CLI | Terminal workspace with panes and plugins out of the box. |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | cd | OSI<br><sub>MIT</sub> | CLI | Jump to frequently used folders with a partial name. |

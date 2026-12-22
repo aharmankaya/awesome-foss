@@ -24,6 +24,7 @@
 | [Continue](https://github.com/continuedev/continue) | GitHub Copilot | OSI<br><sub>Apache-2.0</sub> | VS Code, JetBrains | Yerel modelle kod tamamlama. |
 | [DBeaver CE](https://github.com/dbeaver/dbeaver) | TablePlus / DataGrip | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Neredeyse her veritabanına bağlanıyor. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | OSI<br><sub>GPL-3.0</sub> | Masaüstü, Web | SQL ve NoSQL veritabanı istemcisi. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu. |
 | [DevToys](https://github.com/DevToys-app/DevToys) | Online dönüştürücüler | OSI<br><sub>MIT</sub> | Masaüstü | JSON, Base64, JWT gibi geliştirici araçları tek uygulamada. |
 | [Directus](https://github.com/directus/directus) | Contentful | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Sunucu | Var olan SQL veritabanına anında API ve panel. |
 | [dive](https://github.com/wagoodman/dive) | Docker imaj analiz araçları | OSI<br><sub>MIT</sub> | CLI | Docker imaj katmanlarını inceleme. |
@@ -68,7 +69,6 @@
 | [Strapi](https://github.com/strapi/strapi) | Contentful | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Headless CMS. |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | OSI<br><sub>Apache-2.0</sub> | Sunucu | Postgres + auth + storage + realtime. |
 | [Tabby](https://github.com/Eugeny/tabby) | Termius | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | SSH profilleri ve serial bağlantı. |
-| [Tabby (TabbyML)](https://github.com/TabbyML/tabby) | GitHub Copilot (sunucu) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Kendi sunucunda kod tamamlama. |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Retool | OSI<br><sub>AGPL-3.0</sub> | Web | İç araç ve admin paneli oluşturucu. |
 | [Typesense](https://github.com/typesense/typesense) | Algolia | OSI<br><sub>GPL-3.0</sub> | Sunucu | Typo toleranslı arama, Scout desteği var. |
 | [Univer](https://github.com/dream-num/univer) | Excel (gömülü) | OSI<br><sub>Apache-2.0</sub> | Web | Uygulamalara gömülebilir tablo/belge motoru. |

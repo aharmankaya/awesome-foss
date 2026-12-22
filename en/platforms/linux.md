@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-223 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+228 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -43,6 +43,7 @@
 | [darktable](https://github.com/darktable-org/darktable) | Lightroom | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | RAW development. |
 | [DBeaver CE](https://github.com/dbeaver/dbeaver) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Connects to almost any database. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Desktop, Web | SQL and NoSQL database client. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Presentation app written from scratch in Rust (ArtCraft, in development). |
 | [Delta Chat](https://github.com/deltachat/deltachat-desktop) | WhatsApp | [Communication](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | All | Encrypted chat over email infrastructure. |
 | [DesignCraft](https://github.com/storytold/designcraft) | InDesign | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Page layout and desktop publishing editor (ArtCraft, in development). |
@@ -62,6 +63,7 @@
 | [Espanso](https://github.com/espanso/espanso) | TextExpander | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Expands abbreviations into text. |
 | [Feishin](https://github.com/jeffvli/feishin) | Plexamp | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Desktop, Web | Music client for Navidrome and Jellyfin. |
 | [FigCraft](https://github.com/storytold/figcraft) | Figma | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Interface design and prototyping (ArtCraft, early alpha). |
+| [Filee](https://github.com/KnifeLemon/Filee) | CloudConvert / online converters | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Windows, macOS, Linux | Desktop app that converts 300+ formats (images, PDF, Office, video, audio, e-books, archives) offline, without uploading anything. |
 | [FilmCraft](https://github.com/storytold/filmcraft) | Premiere Pro / DaVinci Resolve | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS | Nonlinear video editor written from scratch in Rust (ArtCraft, in development). |
 | [Firefox](https://www.mozilla.org/firefox/) | Chrome | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>MPL-2.0</sub> | All | Gecko-based browser with strong extension support. |
 | [Firezone](https://github.com/firezone/firezone) | Tailscale / Zscaler | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | Server, All | WireGuard-based zero trust access. |
@@ -69,7 +71,6 @@
 | [Flatseal](https://github.com/tchx84/Flatseal) | Flatpak permissions | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Manage Flatpak app permissions. |
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Clean and elegant e-book reader. |
 | [FontForge](https://github.com/fontforge/fontforge) | Glyphs / FontLab | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Font design and editing. |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Midjourney | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Local image generation with no settings to tweak. |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Fusion 360 / SolidWorks | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>LGPL-2.1</sub> | Linux, Windows, macOS | Parametric 3D CAD, matured with the 1.0 release. |
 | [Freelens](https://github.com/freelensapp/freelens) | Lens | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Desktop | Kubernetes desktop IDE. |
 | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | YouTube (desktop) | [Android](../categories/android.md) | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | Privacy-focused YouTube client. |
@@ -88,6 +89,7 @@
 | [HandBrake](https://github.com/HandBrake/HandBrake) | Video converters | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Video compression and conversion. |
 | [Handy](https://github.com/cjpais/Handy) | Wispr Flow | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Local dictation with a shortcut, in any app. |
 | [Headlamp](https://github.com/kubernetes-sigs/headlamp) | Lens / Rancher UI | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Desktop, Web | Kubernetes UI with plugins. |
+| [Helium](https://github.com/imputnet/helium) | Google Chrome | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | Fast, private browser based on ungoogled-chromium, with a built-in ad blocker and no telemetry. |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Commercial AI agents | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | AI agent that creates skills from experience and improves with use, working with any model. |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | Steam (other stores) | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Launcher for Epic, GOG and Amazon games. |
 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | Postman (web) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Web, Desktop | REST, GraphQL and WebSocket. |
@@ -146,6 +148,7 @@
 | [Open Design](https://github.com/nexu-io/open-design) | Figma AI / Canva | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Web | Local-first, collaborative AI design agent workspace. |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Commercial personal AI assistants | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Personal AI assistant that runs on your own computer and works through channels like WhatsApp, Telegram and Slack. |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Linux, Windows, macOS | Timeline-based video editor that runs in the browser and on desktop. |
+| [OpenLogi](https://github.com/AprilNEA/OpenLogi) | Logitech Options+ | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trending<br><sub>Apache-2.0 / MIT</sub> | Windows, macOS, Linux | Local-first Rust app for remapping buttons, DPI and SmartShift on Logitech mice and keyboards over HID++, with no account and no telemetry. |
 | [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | [Windows](../categories/windows.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Panel for changing DPI, polling rate and sensor settings on gaming mice from many brands, right in the browser. |
 | [OpenSCAD](https://github.com/openscad/openscad) | Fusion 360 (parametric) | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-2.0</sub> | Desktop | Design solid 3D models with code. |
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | iMovie | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Easy-to-use video editor. |
@@ -219,7 +222,9 @@
 | [Warpinator](https://github.com/linuxmint/warpinator) | AirDrop | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Send files over the local network. |
 | [Wave Terminal](https://github.com/wavetermdev/waveterm) | Warp (AI) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Terminal + file previews + AI. |
 | [WezTerm](https://github.com/wezterm/wezterm) | Warp | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Terminal configured with Lua. |
+| [WinBoat](https://github.com/winboat-org/winboat) | Parallels / CrossOver | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux | Runs Windows apps on Linux with seamless desktop integration, backed by Windows in a container. |
 | [Wireshark](https://www.wireshark.org) | Commercial packet analyzers | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Network traffic analysis. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | CLI + TUI that traces any process, port, container or file back to what started it ("why is this running?"). |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Word processor written from scratch in Rust (ArtCraft, in development). |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | PDF Expert / GoodNotes | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Handwriting and notes on top of PDFs. |
 | [Yaak](https://github.com/mountain-loop/yaak) | Postman / Insomnia | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Fast API client built with Tauri. |

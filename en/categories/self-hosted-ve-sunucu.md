@@ -60,7 +60,7 @@
 | [Pterodactyl](https://github.com/pterodactyl/panel) | Commercial game server panels | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | Docker-based game server panel. |
 | [Rybbit](https://github.com/rybbit-io/rybbit) | Google Analytics | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Server | Cookie-free web analytics. |
 | [Saleor](https://github.com/saleor/saleor) | Shopify Plus | OSI<br><sub>BSD-3</sub> | Server | GraphQL-based e-commerce. |
-| [Shlink](https://github.com/shlinkio/shlink) | Bitly | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
+| [Shlink](https://github.com/getshlink/shlink) | Bitly | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | 🧩 Open-core<br><sub>MIT</sub> | Server | OpenTelemetry-based logs, metrics and traces. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Server, Docker | Monitors website availability, response times, TLS certificates and domain expiry. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Asset tracking | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Device and license inventory. |

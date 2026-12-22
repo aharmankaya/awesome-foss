@@ -17,7 +17,7 @@
 | [caveman](https://github.com/JuliusBrussee/caveman) | Token maliyeti | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Repo, CLI | Ajan yanıtlarını kısaltıp token harcamasını düşürür. |
 | [CC Switch](https://github.com/farion1231/cc-switch) | Ajan yapılandırma araçları | OSI · 🔥 Trend<br><sub>MIT</sub> | Masaüstü | Claude Code, Codex ve OpenCode sağlayıcı ayarlarını tek yerden değiştirme. |
 | [ChatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | Sider / Monica | OSI<br><sub>MIT</sub> | Tarayıcı eklentisi | Her sayfada AI asistanı, birçok sağlayıcıyla. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Ticari tarayıcı ajanları | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | MCP sunucusu | Ajanlara Chrome DevTools ile sayfa hata ayıklama. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Ticari tarayıcı ajanları | OSI · 🔥 Trend<br><sub>BSD-3-Clause</sub> | MCP sunucusu | Ajanlara Chrome DevTools ile sayfa hata ayıklama. |
 | [Claude Code resmi plugin dizini](https://github.com/anthropics/claude-plugins-official) | Ajan eklentileri | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Repo | Anthropic'in yönettiği Claude Code plugin dizini. |
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Ajan sağlayıcı yönlendirme | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Claude Code isteklerini farklı modellere yönlendirme. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Ajan eklentileri | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Agent, komut, hook ve MCP bileşenlerini kuran CLI. |

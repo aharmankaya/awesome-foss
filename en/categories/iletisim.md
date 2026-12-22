@@ -20,7 +20,7 @@
 | [Mastodon](https://github.com/mastodon/mastodon) | X (Twitter) | OSI<br><sub>AGPL-3.0</sub> | Server, Web | Federated microblogging network. |
 | [Mattermost](https://github.com/mattermost/mattermost) | Slack | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Desktop, Mobile | Team chat. |
 | [Mautic](https://github.com/mautic/mautic) | HubSpot Marketing | OSI<br><sub>GPL-3.0</sub> | Web | Marketing automation (PHP/Symfony). |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Social media scheduling. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Social media scheduling. |
 | [Owncast](https://github.com/owncast/owncast) | Twitch | OSI<br><sub>MIT</sub> | Server | Your own live streaming server with chat. |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) | Instagram | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web, Mobile | Fediverse photo sharing. |
 | [Postal](https://github.com/postalserver/postal) | SendGrid / Mailgun | OSI<br><sub>MIT</sub> | Server | Bulk and transactional email delivery server. |

@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-34 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+35 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | Parsec | OSI<br><sub>GPL-3.0</sub> | All | Client that connects to a Sunshine stream. |
 | [Node-RED](https://github.com/node-red/node-red) | IFTTT | OSI<br><sub>Apache-2.0</sub> | Server | Flow-based automation and IoT. |
 | [openHAB](https://github.com/openhab/openhab-core) | SmartThings | OSI<br><sub>EPL-2.0</sub> | Server | Vendor-neutral smart home platform. |
+| [OpenLogi](https://github.com/AprilNEA/OpenLogi) | Logitech Options+ | OSI · 🔥 Trending<br><sub>Apache-2.0 / MIT</sub> | Windows, macOS, Linux | Local-first Rust app for remapping buttons, DPI and SmartShift on Logitech mice and keyboards over HID++, with no account and no telemetry. |
 | [Organic Maps](https://organicmaps.app) | Google Maps (offline) | OSI<br><sub>Apache-2.0</sub> | Android, iOS | Offline maps for camping and hiking. |
 | [OsmAnd](https://github.com/osmandapp/OsmAnd) | Google Maps (detailed) | OSI<br><sub>GPL-3.0</sub> | Android, iOS | Topography and track recording. |
 | [RetroArch](https://github.com/libretro/RetroArch) | Commercial emulator front ends | OSI<br><sub>GPL-3.0</sub> | All | Front end that brings many emulators into one interface. |

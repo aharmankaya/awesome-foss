@@ -24,6 +24,7 @@
 | [Continue](https://github.com/continuedev/continue) | GitHub Copilot | OSI<br><sub>Apache-2.0</sub> | VS Code, JetBrains | Code completion with local models. |
 | [DBeaver CE](https://github.com/dbeaver/dbeaver) | TablePlus / DataGrip | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Connects to almost any database. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | OSI<br><sub>GPL-3.0</sub> | Desktop, Web | SQL and NoSQL database client. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server. |
 | [DevToys](https://github.com/DevToys-app/DevToys) | Online converters | OSI<br><sub>MIT</sub> | Desktop | Developer tools like JSON, Base64 and JWT in one app. |
 | [Directus](https://github.com/directus/directus) | Contentful | ⚠️ Restricted<br><sub>BSL-1.1</sub> | Server | Instant API and admin panel on top of an existing SQL database. |
 | [dive](https://github.com/wagoodman/dive) | Docker image analysis tools | OSI<br><sub>MIT</sub> | CLI | Inspect Docker image layers. |
@@ -68,7 +69,6 @@
 | [Strapi](https://github.com/strapi/strapi) | Contentful | 🧩 Open-core<br><sub>MIT</sub> | Server | Headless CMS. |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | OSI<br><sub>Apache-2.0</sub> | Server | Postgres + auth + storage + realtime. |
 | [Tabby](https://github.com/Eugeny/tabby) | Termius | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | SSH profiles and serial connections. |
-| [Tabby (TabbyML)](https://github.com/TabbyML/tabby) | GitHub Copilot (server) | OSI<br><sub>Apache-2.0</sub> | Server | Self-hosted code completion. |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Retool | OSI<br><sub>AGPL-3.0</sub> | Web | Internal tool and admin panel builder. |
 | [Typesense](https://github.com/typesense/typesense) | Algolia | OSI<br><sub>GPL-3.0</sub> | Server | Typo-tolerant search with Scout support. |
 | [Univer](https://github.com/dream-num/univer) | Excel (embedded) | OSI<br><sub>Apache-2.0</sub> | Web | Spreadsheet/document engine you can embed in apps. |

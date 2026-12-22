@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-26 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+25 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | [Navidrome](https://github.com/navidrome/navidrome) | Spotify (your own library) | OSI<br><sub>GPL-3.0</sub> | Server | Music server, Subsonic-compatible. |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | YouTube | OSI<br><sub>AGPL-3.0</sub> | Server | Federated video hosting platform. |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | Google Photos | OSI<br><sub>AGPL-3.0</sub> | Server | Photo archive with AI tagging. |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat) | YouTube Premium (downloads) | OSI<br><sub>AGPL-3.0</sub> | Server | Automatically download channels into your media server. |
 | [qBittorrent](https://github.com/qbittorrent/qBittorrent) | µTorrent / BitTorrent | OSI<br><sub>GPL-2.0</sub> | Desktop | Ad-free BitTorrent client. |
 | [Seal](https://github.com/JunkFood02/Seal) | 4K Video Downloader | OSI<br><sub>GPL-3.0</sub> | Android | Android front end for yt-dlp. |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | iTunes / MusicBee | OSI<br><sub>GPL-3.0</sub> | Desktop | Player for local music collections. |

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-77 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+79 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [Codex CLI](https://github.com/openai/codex) | Claude Code / Cursor | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI | OpenAI'ın terminal kodlama ajanı. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (bulut) | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>Apache-2.0</sub> | CLI, Sunucu | LLM'ler için web tarama ve içerik çıkarma. |
 | [croc](https://github.com/schollz/croc) | WeTransfer | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | İki bilgisayar arasında şifreli dosya gönderme. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu. |
 | [delta](https://github.com/dandavison/delta) | Beyond Compare (terminal) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | git diff için sözdizimi renklendirmeli görüntüleyici. |
 | [dive](https://github.com/wagoodman/dive) | Docker imaj analiz araçları | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Docker imaj katmanlarını inceleme. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | PDF ve ofis belgelerini Markdown/JSON'a çevirme. |
@@ -78,6 +79,7 @@
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, CLI | Microsoft'un açık ses modelleri: 50+ dilde konuşma tanıma ve gerçek zamanlı TTS. |
 | [Whisper (faster-whisper)](https://github.com/SYSTRAN/faster-whisper) | Otter.ai / Rev | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Yerel konuşmayı yazıya çevirme ve altyazı. |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Whisper modelinin CPU'da hızlı çalışan C++ portu. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | Bir sürecin, portun, konteynerin veya dosyanın neyin tarafından başlatıldığını geriye doğru izleyen CLI + TUI aracı ("why is this running?"). |
 | [yazi](https://github.com/sxyazi/yazi) | Dolphin (terminal) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Önizlemeli hızlı dosya yöneticisi. |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | YouTube Premium (indirme) | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>Unlicense</sub> | CLI | Video ve ses indirme. |
 | [Zellij](https://github.com/zellij-org/zellij) | tmux | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Paneli ve eklentisi hazır terminal çalışma alanı. |

@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-31 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+30 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@
 | [digiKam](https://www.digikam.org) | Lightroom Classic (catalog) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Managing large photo libraries. |
 | [FigCraft](https://github.com/storytold/figcraft) | Figma | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Interface design and prototyping (ArtCraft, early alpha). |
 | [FontForge](https://github.com/fontforge/fontforge) | Glyphs / FontLab | OSI<br><sub>GPL-3.0</sub> | Desktop | Font design and editing. |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Midjourney | OSI<br><sub>GPL-3.0</sub> | Desktop | Local image generation with no settings to tweak. |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Fusion 360 / SolidWorks | OSI<br><sub>LGPL-2.1</sub> | Linux, Windows, macOS | Parametric 3D CAD, matured with the 1.0 release. |
 | [GIMP 3](https://www.gimp.org) | Photoshop | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Photo editing. |
 | [Graphite](https://github.com/GraphiteEditor/Graphite) | Photoshop / Illustrator | OSI<br><sub>Apache-2.0</sub> | Web | Node-based, procedural 2D graphics editor. |

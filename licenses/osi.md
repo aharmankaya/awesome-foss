@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
+MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 627 araç.
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [Bagisto](https://github.com/bagisto/bagisto) | Shopify | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | E-ticaret platformu. |
 | [bat](https://github.com/sharkdp/bat) | cat / less | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT / Apache</sub> | CLI | Söz dizimi renklendirmeli cat. |
 | [Beekeeper Studio CE](https://github.com/beekeeper-studio/beekeeper-studio) | TablePlus | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Sade ve hızlı SQL istemcisi. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Dosyaları sunucuya yüklemeden tarayıcıda çalışan, birleştirme, bölme, sıkıştırma ve dönüştürme gibi onlarca araç içeren PDF araç seti. |
 | [Beszel](https://github.com/henrygd/beszel) | Datadog (basit) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Hafif sunucu ve Docker izleme. |
 | [Bevy](https://github.com/bevyengine/bevy) | Unity (kodla) | [Oyun Geliştirme](../categories/oyun-gelistirme.md) | OSI<br><sub>MIT / Apache</sub> | Linux, Windows, macOS | Rust ECS oyun motoru. |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | Zoom (eğitim) | [İletişim](../categories/iletisim.md) | OSI<br><sub>LGPL-3.0</sub> | Sunucu | Çevrimiçi ders ve toplantı sistemi. |
@@ -79,7 +80,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [ChatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | Sider / Monica | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | Tarayıcı eklentisi | Her sayfada AI asistanı, birçok sağlayıcıyla. |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | ElevenLabs | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Sunucu | Ses klonlayabilen yerel metinden konuşma modeli. |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ChatGPT masaüstü | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>AGPL-3.0</sub> | Masaüstü | Birçok model sağlayıcısını tek arayüzde toplayan istemci. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Ticari tarayıcı ajanları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | MCP sunucusu | Ajanlara Chrome DevTools ile sayfa hata ayıklama. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Ticari tarayıcı ajanları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>BSD-3-Clause</sub> | MCP sunucusu | Ajanlara Chrome DevTools ile sayfa hata ayıklama. |
 | [Claude Code resmi plugin dizini](https://github.com/anthropics/claude-plugins-official) | Ajan eklentileri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Repo | Anthropic'in yönettiği Claude Code plugin dizini. |
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Ajan sağlayıcı yönlendirme | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Claude Code isteklerini farklı modellere yönlendirme. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Ajan eklentileri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Agent, komut, hook ve MCP bileşenlerini kuran CLI. |
@@ -113,6 +114,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [Dawarich](https://github.com/Freika/dawarich) | Google Zaman Çizelgesi | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Konum geçmişini kaydedip haritada gösterme. |
 | [DBeaver CE](https://github.com/dbeaver/dbeaver) | TablePlus / DataGrip | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Neredeyse her veritabanına bağlanıyor. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü, Web | SQL ve NoSQL veritabanı istemcisi. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında). |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ChatGPT Deep Research | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Sunucu, Docker | Araştırma, kod yazma ve içerik üretimi için uzun soluklu ajan sistemi. |
 | [delta](https://github.com/dandavison/delta) | Beyond Compare (terminal) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | git diff için sözdizimi renklendirmeli görüntüleyici. |
@@ -160,6 +162,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [FigCraft](https://github.com/storytold/figcraft) | Figma | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Arayüz tasarımı ve prototipleme (ArtCraft, erken alfa). |
 | [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) | Figma Dev Mode | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Figma tasarımlarını kodlama ajanlarına aktarır. |
 | [Filament](https://github.com/filamentphp/filament) | Laravel Nova | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Laravel paketi | Admin paneli ve form/tablo bileşenleri. |
+| [Filee](https://github.com/KnifeLemon/Filee) | CloudConvert / online dönüştürücüler | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Windows, macOS, Linux | Görsel, PDF, Office, video, ses, e-kitap ve arşiv dahil 300+ biçimi dosya yüklemeden, çevrimdışı dönüştüren masaüstü uygulaması. |
 | [Files](https://github.com/files-community/Files) | Dosya Gezgini | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Sekmeli modern dosya yöneticisi. |
 | [FilmCraft](https://github.com/storytold/filmcraft) | Premiere Pro / DaVinci Resolve | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS | Rust ile sıfırdan yazılmış doğrusal olmayan video editörü (ArtCraft, geliştirme aşamasında). |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | Bütçe uygulamaları | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Kişisel finans ve kredi kartı takibi. |
@@ -172,7 +175,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Alfred / Raycast | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Klavye ile uygulama ve dosya başlatıcı. |
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Sade ve şık e-kitap okuyucu. |
 | [FontForge](https://github.com/fontforge/fontforge) | Glyphs / FontLab | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Yazı tipi tasarımı ve düzenleme. |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Midjourney | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Ayarsız yerel görsel üretimi. |
 | [Forgejo](https://codeberg.org/forgejo/forgejo) | GitHub | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | Gitea'nın topluluk fork'u. |
 | [Fossify](https://github.com/FossifyOrg) | Google Galeri / Takvim / Dosyalar | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Reklamsız temel uygulama paketi. |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Fusion 360 / SolidWorks | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>LGPL-2.1</sub> | Linux, Windows, macOS | Parametrik 3D CAD, 1.0 sürümüyle olgunlaştı. |
@@ -224,6 +226,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | HackMD | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Ortak, gerçek zamanlı Markdown düzenleme. |
 | [HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) | Navicat | [Windows](../categories/windows.md) | OSI<br><sub>GPL-2.0</sub> | Windows | MySQL, PostgreSQL ve SQL Server istemcisi. |
 | [HeliBoard](https://github.com/HeliBorg/HeliBoard) | Gboard | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | İnternete bağlanmayan klavye. |
+| [Helium](https://github.com/imputnet/helium) | Google Chrome | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | ungoogled-chromium tabanlı, reklam engelleyici yerleşik, telemetrisiz ve hızlı tarayıcı. |
 | [Helix](https://github.com/helix-editor/helix) | PhpStorm (terminal) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MPL-2.0</sub> | CLI | LSP ve tree-sitter hazır gelen, ayarsız çalışan modal editör. |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Ticari AI ajanları | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Deneyimden skill üreten ve kullandıkça gelişen, her modelle çalışan AI ajanı. |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | Steam (diğer mağazalar) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Epic, GOG ve Amazon oyunları için başlatıcı. |
@@ -349,7 +352,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [Miniflux](https://github.com/miniflux/v2) | Feedly | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Minimalist RSS okuyucu. |
 | [miniPaint](https://github.com/viliusle/miniPaint) | Photopea | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Web | Tarayıcıda çalışan resim editörü. |
 | [mise](https://github.com/jdx/mise) | nvm / pyenv / asdf | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | PHP/Node/Python sürümlerini proje bazında yönetme. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Sosyal medya planlama. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Sosyal medya planlama. |
 | [Mixxx](https://github.com/mixxxdj/mixxx) | Serato / Traktor | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü | DJ yazılımı. |
 | [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance-src) | Web best-practice rehberleri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Repo | Kodlama ajanlarına güncel web pratiklerini öğreten Chrome rehberi. |
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | [macOS](../categories/macos.md) | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | macOS, Windows | Önbellek ve gereksiz dosya temizleyici. |
@@ -403,6 +406,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [openHAB](https://github.com/openhab/openhab-core) | SmartThings | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>EPL-2.0</sub> | Sunucu | Üretici bağımsız akıllı ev platformu. |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Sunucu, CLI | Otonom yazılım geliştirme ajanı. |
 | [OpenList](https://github.com/OpenListTeam/OpenList) | Bulut sürücü birleştiriciler | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Sunucu | Farklı bulut depolamaları tek arayüzde listeleme. |
+| [OpenLogi](https://github.com/AprilNEA/OpenLogi) | Logitech Options+ | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trend<br><sub>Apache-2.0 / MIT</sub> | Windows, macOS, Linux | Logitech fare ve klavyelerde tuş atama, DPI ve SmartShift ayarlarını HID++ üzerinden yapan, hesapsız ve telemetrisiz Rust uygulaması. |
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian tabanlı NAS işletim sistemi. |
 | [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | [Windows](../categories/windows.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Farklı markaların oyuncu farelerinde DPI, polling rate ve sensör ayarlarını tarayıcıdan değiştiren panel. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Log, metrik ve trace için düşük maliyetli gözlemlenebilirlik. |
@@ -434,7 +438,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [PhotoPrism](https://github.com/photoprism/photoprism) | Google Photos | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | AI etiketlemeli foto arşivi. |
 | [pi](https://github.com/earendil-works/pi) | Claude Code / Cursor | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Eklentilerle genişletilen minimal terminal kodlama ajanı ve LLM araç seti. |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | NextDNS | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>EUPL-1.2</sub> | Sunucu | Ağ genelinde reklam ve izleyici engelleme. |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat) | YouTube Premium (indirme) | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kanalları otomatik indirip medya sunucusuna aktarma. |
 | [Pinta](https://github.com/PintaProject/Pinta) | Paint.NET | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Masaüstü | Basit ve hızlı resim düzenleyici. |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) | Instagram | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web, Mobil | Fediverse fotoğraf paylaşımı. |
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Aseprite | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Piksel sanatı, perler bead desenleri için de uygun. |
@@ -498,7 +501,7 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus (MySQL) | [macOS](../categories/macos.md) | OSI<br><sub>MIT</sub> | macOS | MySQL ve MariaDB istemcisi. |
 | [Serena](https://github.com/oraios/serena) | Cursor (kod anlama) | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>GPL-3.0 / MIT</sub> | MCP sunucusu | LSP tabanlı anlamsal kod arama ve düzenleme. |
 | [ShareX](https://github.com/ShareX/ShareX) | Snagit | [Windows](../categories/windows.md) | OSI<br><sub>GPL-3.0</sub> | Windows | Ekran görüntüsü, GIF, OCR, yükleme. |
-| [Shlink](https://github.com/shlinkio/shlink) | Bitly | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
+| [Shlink](https://github.com/getshlink/shlink) | Bitly | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
 | [Shotcut](https://github.com/mltframework/shotcut) | CapCut / iMovie | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Basit ve hızlı kurgu. |
 | [Signal](https://github.com/signalapp) | WhatsApp | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Masaüstü, Mobil | Uçtan uca şifreli. |
 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | WhatsApp / Telegram | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Mobil, Masaüstü | Kullanıcı kimliği olmayan şifreli mesajlaşma. |
@@ -533,7 +536,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [System Informer](https://github.com/winsiderss/systeminformer) | Process Explorer | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Gelişmiş görev yöneticisi. |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Ajanlara uzaktan erişim | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Masaüstü, Web | Claude Code ve Codex'i her cihazdan kontrol etme. |
 | [Tabby](https://github.com/Eugeny/tabby) | Termius | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | SSH profilleri ve serial bağlantı. |
-| [Tabby (TabbyML)](https://github.com/TabbyML/tabby) | GitHub Copilot (sunucu) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Kendi sunucunda kod tamamlama. |
 | [Tasks.org](https://github.com/tasks/tasks) | Todoist | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | CalDAV senkronlu görev yöneticisi. |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Ajanların ürettiği arayüzlere sanat yönetimi ve görsel kontrol. |
 | [Tauri](https://github.com/tauri-apps/tauri) | Electron | [Oyun Geliştirme](../categories/oyun-gelistirme.md) | OSI<br><sub>MIT / Apache</sub> | Linux, Windows, macOS, Mobil | Çok daha küçük masaüstü paketleri. |
@@ -601,11 +603,13 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 623 araç.
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Whisper modelinin CPU'da hızlı çalışan C++ portu. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Git ile senkron, markdown tabanlı. |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | Ticari debloat araçları | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Hazır uygulamaları ve telemetriyi kaldıran betik. |
+| [WinBoat](https://github.com/winboat-org/winboat) | Parallels / CrossOver | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux | Windows uygulamalarını konteynerdeki bir Windows üzerinden Linux masaüstüne pencere olarak entegre eden araç. |
 | [Windhawk](https://github.com/ramensoftware/windhawk) | Windows mod araçları | [Windows](../categories/windows.md) | OSI<br><sub>GPL-3.0</sub> | Windows | Görev çubuğu ve sistem davranışı modları. |
 | [Windows Terminal](https://github.com/microsoft/terminal) | ConEmu Pro / ticari terminaller | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Sekmeli, GPU hızlandırmalı terminal. |
 | [WinMerge](https://github.com/WinMerge/winmerge) | Beyond Compare | [Windows](../categories/windows.md) | OSI<br><sub>GPL-2.0</sub> | Windows | Dosya ve klasör karşılaştırma. |
 | [WinUtil](https://github.com/ChrisTitusTech/winutil) | Ninite | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Uygulama kurma ve sistem ayarları tek arayüzde. |
 | [Wireshark](https://www.wireshark.org) | Paketli analiz araçları | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Ağ trafiği analizi. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | Bir sürecin, portun, konteynerin veya dosyanın neyin tarafından başlatıldığını geriye doğru izleyen CLI + TUI aracı ("why is this running?"). |
 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | GitHub Actions / CircleCI | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Hafif CI/CD. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış kelime işlemci (ArtCraft, geliştirme aşamasında). |
 | [WordPress](https://github.com/WordPress/wordpress-develop) | Wix / Squarespace | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | Sunucu | En yaygın site ve blog sistemi. |

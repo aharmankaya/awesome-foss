@@ -932,7 +932,7 @@
     "name": "Mixpost",
     "url": "https://github.com/inovector/mixpost",
     "license_type": "osi",
-    "license": "MIT",
+    "license": "AGPL-3.0",
     "platforms": [
       "Web"
     ],
@@ -2942,23 +2942,6 @@
   {
     "category": "Geliştirici Araçları",
     "category_slug": "gelistirici-araclari",
-    "replaces": "GitHub Copilot (sunucu)",
-    "replaces_en": "GitHub Copilot (server)",
-    "name": "Tabby (TabbyML)",
-    "url": "https://github.com/TabbyML/tabby",
-    "license_type": "osi",
-    "license": "Apache-2.0",
-    "platforms": [
-      "Sunucu"
-    ],
-    "description": "Kendi sunucunda kod tamamlama.",
-    "description_en": "Self-hosted code completion.",
-    "laravel": false,
-    "trending": false
-  },
-  {
-    "category": "Geliştirici Araçları",
-    "category_slug": "gelistirici-araclari",
     "replaces": "Claude Code / Cursor",
     "name": "OpenCode",
     "url": "https://github.com/anomalyco/opencode",
@@ -4094,7 +4077,7 @@
     "category_slug": "self-hosted-ve-sunucu",
     "replaces": "Bitly",
     "name": "Shlink",
-    "url": "https://github.com/shlinkio/shlink",
+    "url": "https://github.com/getshlink/shlink",
     "license_type": "osi",
     "license": "MIT",
     "platforms": [
@@ -6386,23 +6369,6 @@
   {
     "category": "Medya Sunucu",
     "category_slug": "medya-sunucu",
-    "replaces": "YouTube Premium (indirme)",
-    "replaces_en": "YouTube Premium (downloads)",
-    "name": "Pinchflat",
-    "url": "https://github.com/kieraneglin/pinchflat",
-    "license_type": "osi",
-    "license": "AGPL-3.0",
-    "platforms": [
-      "Sunucu"
-    ],
-    "description": "Kanalları otomatik indirip medya sunucusuna aktarma.",
-    "description_en": "Automatically download channels into your media server.",
-    "laravel": false,
-    "trending": false
-  },
-  {
-    "category": "Medya Sunucu",
-    "category_slug": "medya-sunucu",
     "replaces": "Kindle bulut kütüphanesi",
     "replaces_en": "Kindle cloud library",
     "name": "Calibre-Web",
@@ -6545,22 +6511,6 @@
     ],
     "description": "Yerel görsel üretim için arayüz.",
     "description_en": "Interface for local image generation.",
-    "laravel": false,
-    "trending": false
-  },
-  {
-    "category": "Tasarım ve Grafik",
-    "category_slug": "tasarim-ve-grafik",
-    "replaces": "Midjourney",
-    "name": "Fooocus",
-    "url": "https://github.com/lllyasviel/Fooocus",
-    "license_type": "osi",
-    "license": "GPL-3.0",
-    "platforms": [
-      "Masaüstü"
-    ],
-    "description": "Ayarsız yerel görsel üretimi.",
-    "description_en": "Local image generation with no settings to tweak.",
     "laravel": false,
     "trending": false
   },
@@ -8548,6 +8498,24 @@
     "trending": false
   },
   {
+    "category": "Kişisel ve Ev",
+    "category_slug": "kisisel-ve-ev",
+    "replaces": "Logitech Options+",
+    "name": "OpenLogi",
+    "url": "https://github.com/AprilNEA/OpenLogi",
+    "license_type": "osi",
+    "license": "Apache-2.0 / MIT",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Logitech fare ve klavyelerde tuş atama, DPI ve SmartShift ayarlarını HID++ üzerinden yapan, hesapsız ve telemetrisiz Rust uygulaması.",
+    "description_en": "Local-first Rust app for remapping buttons, DPI and SmartShift on Logitech mice and keyboards over HID++, with no account and no telemetry.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Windows",
     "category_slug": "windows",
     "replaces": "Steam / GOG Galaxy kütüphanesi",
@@ -8794,6 +8762,41 @@
     "description_en": "Use one keyboard and mouse across multiple computers.",
     "laravel": false,
     "trending": false
+  },
+  {
+    "category": "Linux ve Terminal",
+    "category_slug": "linux-ve-terminal",
+    "replaces": "Parallels / CrossOver",
+    "name": "WinBoat",
+    "url": "https://github.com/winboat-org/winboat",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Windows uygulamalarını konteynerdeki bir Windows üzerinden Linux masaüstüne pencere olarak entegre eden araç.",
+    "description_en": "Runs Windows apps on Linux with seamless desktop integration, backed by Windows in a container.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Linux ve Terminal",
+    "category_slug": "linux-ve-terminal",
+    "replaces": "ps / lsof / netstat",
+    "name": "witr",
+    "url": "https://github.com/pranshuparmar/witr",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows",
+      "CLI"
+    ],
+    "description": "Bir sürecin, portun, konteynerin veya dosyanın neyin tarafından başlatıldığını geriye doğru izleyen CLI + TUI aracı (\"why is this running?\").",
+    "description_en": "CLI + TUI that traces any process, port, container or file back to what started it (\"why is this running?\").",
+    "laravel": false,
+    "trending": true
   },
   {
     "category": "Windows",
@@ -10001,7 +10004,7 @@
     "name": "Chrome DevTools MCP",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "license_type": "osi",
-    "license": "Apache-2.0",
+    "license": "BSD-3-Clause",
     "platforms": [
       "MCP sunucusu"
     ],
@@ -10915,6 +10918,27 @@
     "trending": true
   },
   {
+    "category": "Geliştirici Araçları",
+    "category_slug": "gelistirici-araclari",
+    "replaces": "TablePlus / DataGrip",
+    "name": "dbx",
+    "url": "https://github.com/t8y2/dbx",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web",
+      "Docker",
+      "CLI"
+    ],
+    "description": "MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu.",
+    "description_en": "Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Güvenlik ve Gizlilik",
     "category_slug": "guvenlik-ve-gizlilik",
     "replaces": "Ticari pentest servisleri",
@@ -10929,6 +10953,24 @@
     ],
     "description": "Uygulamandaki açıkları bulup doğrulayan AI sızma testi aracı.",
     "description_en": "AI penetration testing tool that finds and validates vulnerabilities in your app.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Güvenlik ve Gizlilik",
+    "category_slug": "guvenlik-ve-gizlilik",
+    "replaces": "Google Chrome",
+    "name": "Helium",
+    "url": "https://github.com/imputnet/helium",
+    "license_type": "osi",
+    "license": "GPL-3.0",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "ungoogled-chromium tabanlı, reklam engelleyici yerleşik, telemetrisiz ve hızlı tarayıcı.",
+    "description_en": "Fast, private browser based on ungoogled-chromium, with a built-in ad blocker and no telemetry.",
     "laravel": false,
     "trending": true
   },
@@ -11005,6 +11047,42 @@
     ],
     "description": "Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında).",
     "description_en": "Presentation app written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "CloudConvert / online dönüştürücüler",
+    "replaces_en": "CloudConvert / online converters",
+    "name": "Filee",
+    "url": "https://github.com/KnifeLemon/Filee",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Görsel, PDF, Office, video, ses, e-kitap ve arşiv dahil 300+ biçimi dosya yüklemeden, çevrimdışı dönüştüren masaüstü uygulaması.",
+    "description_en": "Desktop app that converts 300+ formats (images, PDF, Office, video, audio, e-books, archives) offline, without uploading anything.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "iLovePDF / Adobe Acrobat",
+    "name": "BentoPDF",
+    "url": "https://github.com/alam00000/bentopdf",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "Dosyaları sunucuya yüklemeden tarayıcıda çalışan, birleştirme, bölme, sıkıştırma ve dönüştürme gibi onlarca araç içeren PDF araç seti.",
+    "description_en": "Privacy-first PDF toolkit that runs in the browser without uploading files: merge, split, compress, convert and dozens more tools.",
     "laravel": false,
     "trending": true
   },

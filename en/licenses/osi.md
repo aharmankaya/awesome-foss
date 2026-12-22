@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
+OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 627 tools.
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [Bagisto](https://github.com/bagisto/bagisto) | Shopify | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | E-commerce platform. |
 | [bat](https://github.com/sharkdp/bat) | cat / less | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT / Apache</sub> | CLI | cat with syntax highlighting. |
 | [Beekeeper Studio CE](https://github.com/beekeeper-studio/beekeeper-studio) | TablePlus | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Clean and fast SQL client. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Privacy-first PDF toolkit that runs in the browser without uploading files: merge, split, compress, convert and dozens more tools. |
 | [Beszel](https://github.com/henrygd/beszel) | Datadog (simple) | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Lightweight server and Docker monitoring. |
 | [Bevy](https://github.com/bevyengine/bevy) | Unity (code-first) | [Game Development](../categories/oyun-gelistirme.md) | OSI<br><sub>MIT / Apache</sub> | Linux, Windows, macOS | Rust ECS game engine. |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | Zoom (education) | [Communication](../categories/iletisim.md) | OSI<br><sub>LGPL-3.0</sub> | Server | Online classes and meetings. |
@@ -79,7 +80,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [ChatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | Sider / Monica | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | Browser extension | AI assistant on every page, with many providers. |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | ElevenLabs | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Server | Local text-to-speech model with voice cloning. |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ChatGPT desktop | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>AGPL-3.0</sub> | Desktop | Client that brings many model providers into one interface. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Commercial browser agents | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | MCP server | Page debugging for agents through Chrome DevTools. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Commercial browser agents | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>BSD-3-Clause</sub> | MCP server | Page debugging for agents through Chrome DevTools. |
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Agent provider routing | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Route Claude Code requests to different models. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Agent plugins | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | CLI that installs agent, command, hook and MCP components. |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | Agent memory | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Repo | Persistent context across sessions. |
@@ -112,6 +113,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [Dawarich](https://github.com/Freika/dawarich) | Google Timeline | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Record your location history and show it on a map. |
 | [DBeaver CE](https://github.com/dbeaver/dbeaver) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Connects to almost any database. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Desktop, Web | SQL and NoSQL database client. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Presentation app written from scratch in Rust (ArtCraft, in development). |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ChatGPT Deep Research | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Server, Docker | Long-horizon agent harness for research, coding and content creation. |
 | [delta](https://github.com/dandavison/delta) | Beyond Compare (terminal) | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Syntax-highlighting viewer for git diff. |
@@ -159,6 +161,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [FigCraft](https://github.com/storytold/figcraft) | Figma | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Interface design and prototyping (ArtCraft, early alpha). |
 | [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) | Figma Dev Mode | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | Passes Figma designs to coding agents. |
 | [Filament](https://github.com/filamentphp/filament) | Laravel Nova | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Laravel package | Admin panels and form/table components. |
+| [Filee](https://github.com/KnifeLemon/Filee) | CloudConvert / online converters | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Windows, macOS, Linux | Desktop app that converts 300+ formats (images, PDF, Office, video, audio, e-books, archives) offline, without uploading anything. |
 | [Files](https://github.com/files-community/Files) | File Explorer | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Modern tabbed file manager. |
 | [FilmCraft](https://github.com/storytold/filmcraft) | Premiere Pro / DaVinci Resolve | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS | Nonlinear video editor written from scratch in Rust (ArtCraft, in development). |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | Budgeting apps | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Personal finance and credit card tracking. |
@@ -171,7 +174,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Alfred / Raycast | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Keyboard-driven app and file launcher. |
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Clean and elegant e-book reader. |
 | [FontForge](https://github.com/fontforge/fontforge) | Glyphs / FontLab | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Font design and editing. |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Midjourney | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Local image generation with no settings to tweak. |
 | [Forgejo](https://codeberg.org/forgejo/forgejo) | GitHub | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Server | Community fork of Gitea. |
 | [Fossify](https://github.com/FossifyOrg) | Google Gallery / Calendar / Files | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Ad-free suite of essential apps. |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Fusion 360 / SolidWorks | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>LGPL-2.1</sub> | Linux, Windows, macOS | Parametric 3D CAD, matured with the 1.0 release. |
@@ -223,6 +225,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | HackMD | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Collaborative real-time Markdown editing. |
 | [HeidiSQL](https://github.com/HeidiSQL/HeidiSQL) | Navicat | [Windows](../categories/windows.md) | OSI<br><sub>GPL-2.0</sub> | Windows | Client for MySQL, PostgreSQL and SQL Server. |
 | [HeliBoard](https://github.com/HeliBorg/HeliBoard) | Gboard | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Keyboard that never connects to the internet. |
+| [Helium](https://github.com/imputnet/helium) | Google Chrome | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | Fast, private browser based on ungoogled-chromium, with a built-in ad blocker and no telemetry. |
 | [Helix](https://github.com/helix-editor/helix) | PhpStorm (terminal) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MPL-2.0</sub> | CLI | Modal editor with LSP and tree-sitter out of the box, no config needed. |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Commercial AI agents | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | AI agent that creates skills from experience and improves with use, working with any model. |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | Steam (other stores) | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Launcher for Epic, GOG and Amazon games. |
@@ -348,7 +351,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [Miniflux](https://github.com/miniflux/v2) | Feedly | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>Apache-2.0</sub> | Server | Minimalist RSS reader. |
 | [miniPaint](https://github.com/viliusle/miniPaint) | Photopea | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Web | Image editor that runs in the browser. |
 | [mise](https://github.com/jdx/mise) | nvm / pyenv / asdf | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Manage PHP/Node/Python versions per project. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Social media scheduling. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Social media scheduling. |
 | [Mixxx](https://github.com/mixxxdj/mixxx) | Serato / Traktor | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Desktop | DJ software. |
 | [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance-src) | Web best-practice guides | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Repo | Chrome guide that teaches coding agents current web practices. |
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | [macOS](../categories/macos.md) | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | macOS, Windows | Cache and junk file cleaner. |
@@ -403,6 +406,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [openHAB](https://github.com/openhab/openhab-core) | SmartThings | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>EPL-2.0</sub> | Server | Vendor-neutral smart home platform. |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Server, CLI | Autonomous software development agent. |
 | [OpenList](https://github.com/OpenListTeam/OpenList) | Cloud drive aggregators | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Server | List different cloud storages in one interface. |
+| [OpenLogi](https://github.com/AprilNEA/OpenLogi) | Logitech Options+ | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trending<br><sub>Apache-2.0 / MIT</sub> | Windows, macOS, Linux | Local-first Rust app for remapping buttons, DPI and SmartShift on Logitech mice and keyboards over HID++, with no account and no telemetry. |
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian-based NAS operating system. |
 | [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | [Windows](../categories/windows.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Panel for changing DPI, polling rate and sensor settings on gaming mice from many brands, right in the browser. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Low-cost observability for logs, metrics and traces. |
@@ -434,7 +438,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [PhotoPrism](https://github.com/photoprism/photoprism) | Google Photos | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Photo archive with AI tagging. |
 | [pi](https://github.com/earendil-works/pi) | Claude Code / Cursor | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Minimal, extensible terminal coding agent and LLM toolkit. |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | NextDNS | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>EUPL-1.2</sub> | Server | Network-wide ad and tracker blocking. |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat) | YouTube Premium (downloads) | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Automatically download channels into your media server. |
 | [Pinta](https://github.com/PintaProject/Pinta) | Paint.NET | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Desktop | Simple and fast image editor. |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) | Instagram | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web, Mobile | Fediverse photo sharing. |
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Aseprite | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Pixel art, also suitable for perler bead patterns. |
@@ -498,7 +501,7 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus (MySQL) | [macOS](../categories/macos.md) | OSI<br><sub>MIT</sub> | macOS | MySQL and MariaDB client. |
 | [Serena](https://github.com/oraios/serena) | Cursor (code understanding) | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>GPL-3.0 / MIT</sub> | MCP server | LSP-based semantic code search and editing. |
 | [ShareX](https://github.com/ShareX/ShareX) | Snagit | [Windows](../categories/windows.md) | OSI<br><sub>GPL-3.0</sub> | Windows | Screenshots, GIFs, OCR and uploads. |
-| [Shlink](https://github.com/shlinkio/shlink) | Bitly | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
+| [Shlink](https://github.com/getshlink/shlink) | Bitly | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
 | [Shotcut](https://github.com/mltframework/shotcut) | CapCut / iMovie | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Simple and fast video editing. |
 | [Signal](https://github.com/signalapp) | WhatsApp | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Desktop, Mobile | End-to-end encrypted. |
 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | WhatsApp / Telegram | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Mobile, Desktop | Encrypted messaging with no user identifiers. |
@@ -533,7 +536,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [System Informer](https://github.com/winsiderss/systeminformer) | Process Explorer | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Advanced task manager. |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Remote access to agents | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Desktop, Web | Control Claude Code and Codex from any device. |
 | [Tabby](https://github.com/Eugeny/tabby) | Termius | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | SSH profiles and serial connections. |
-| [Tabby (TabbyML)](https://github.com/TabbyML/tabby) | GitHub Copilot (server) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Server | Self-hosted code completion. |
 | [Tasks.org](https://github.com/tasks/tasks) | Todoist | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Task manager with CalDAV sync. |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Art direction and visual checks for agent-generated UIs. |
 | [Tauri](https://github.com/tauri-apps/tauri) | Electron | [Game Development](../categories/oyun-gelistirme.md) | OSI<br><sub>MIT / Apache</sub> | Linux, Windows, macOS, Mobile | Much smaller desktop bundles. |
@@ -601,11 +603,13 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 623 tools.
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Fast C++ port of the Whisper model that runs on CPU. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Markdown-based, syncs with Git. |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | Commercial debloat tools | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Script that removes preinstalled apps and telemetry. |
+| [WinBoat](https://github.com/winboat-org/winboat) | Parallels / CrossOver | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux | Runs Windows apps on Linux with seamless desktop integration, backed by Windows in a container. |
 | [Windhawk](https://github.com/ramensoftware/windhawk) | Windows mod tools | [Windows](../categories/windows.md) | OSI<br><sub>GPL-3.0</sub> | Windows | Mods for taskbar and system behavior. |
 | [Windows Terminal](https://github.com/microsoft/terminal) | ConEmu Pro / commercial terminals | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Tabbed, GPU-accelerated terminal. |
 | [WinMerge](https://github.com/WinMerge/winmerge) | Beyond Compare | [Windows](../categories/windows.md) | OSI<br><sub>GPL-2.0</sub> | Windows | File and folder comparison. |
 | [WinUtil](https://github.com/ChrisTitusTech/winutil) | Ninite | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | App installation and system settings in one interface. |
 | [Wireshark](https://www.wireshark.org) | Commercial packet analyzers | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Network traffic analysis. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | CLI + TUI that traces any process, port, container or file back to what started it ("why is this running?"). |
 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | GitHub Actions / CircleCI | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Server | Lightweight CI/CD. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Word processor written from scratch in Rust (ArtCraft, in development). |
 | [WordPress](https://github.com/WordPress/wordpress-develop) | Wix / Squarespace | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | Server | The most widely used website and blog system. |
