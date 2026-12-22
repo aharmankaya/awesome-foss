@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 649 araç.
+MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 646 araç.
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -134,7 +134,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 649 araç.
 | [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Google Workspace e-posta | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Docker | Tek konteynerde tam e-posta sunucusu. |
 | [Dockge](https://github.com/louislam/dockge) | Portainer (compose) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | docker-compose dosyalarını web'den yönetme. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | PDF ve ofis belgelerini Markdown/JSON'a çevirme. |
-| [Docmost](https://github.com/docmost/docmost) | Confluence | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Ekip wikisi. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | PDF belgeleri doldurma ve e-imza. |
 | [Dokku](https://github.com/dokku/dokku) | Heroku | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | git push ile dağıtım yapan mini PaaS. |
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | Nintendo GameCube / Wii | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü, Android | GameCube ve Wii emülatörü. |
@@ -142,7 +141,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 649 araç.
 | [drawDB](https://github.com/drawdb-io/drawdb) | dbdiagram.io | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Tarayıcıda ER diyagramı, SQL çıktı. |
 | [Droid-ify](https://github.com/Droid-ify/client) | Google Play | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Modern F-Droid istemcisi. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Benzer adlı veya içerikli kopya dosyaları bulma. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
 | [dust](https://github.com/bootandy/dust) | du / ncdu | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Disk kullanımını görsel ağaçla gösterme. |
 | [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Ses mikseri | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Uygulama başına ses kontrolü. |
 | [Edit](https://github.com/microsoft/edit) | nano | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü. |
@@ -341,7 +339,6 @@ MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. 649 araç.
 | [Material Maker](https://github.com/RodZill4/material-maker) | Substance Designer | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Prosedürel doku üretimi. |
 | [MaterialCraft](https://github.com/storytold/materialcraft) | Substance Designer | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Düğüm tabanlı prosedürel malzeme tasarımı (ArtCraft, geliştirme aşamasında). |
 | [Matomo](https://github.com/matomo-org/matomo) | Google Analytics | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | GA'ya en yakın özellik seti (PHP). |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Küçük, birleştirilebilir ajan skill'leri. |
 | [Mautic](https://github.com/mautic/mautic) | HubSpot Marketing | [İletişim](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | Web | Pazarlama otomasyonu (PHP/Symfony). |
 | [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) | Atlassian Rovo | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | MCP sunucusu | Jira ve Confluence için MCP sunucusu. |

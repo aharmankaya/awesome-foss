@@ -18,7 +18,7 @@
 | [Lemmy](https://github.com/LemmyNet/lemmy) | Reddit | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Federe bağlantı paylaşım ve tartışma platformu. |
 | [Listmonk](https://github.com/knadh/listmonk) | Mailchimp | OSI<br><sub>AGPL-3.0</sub> | Web | Bülten ve mail listesi. |
 | [Mastodon](https://github.com/mastodon/mastodon) | X (Twitter) | OSI<br><sub>AGPL-3.0</sub> | Sunucu, Web | Federe mikroblog ağı. |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
 | [Mautic](https://github.com/mautic/mautic) | HubSpot Marketing | OSI<br><sub>GPL-3.0</sub> | Web | Pazarlama otomasyonu (PHP/Symfony). |
 | [Mixpost](https://github.com/inovector/mixpost) | Buffer | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Sosyal medya planlama. |
 | [Owncast](https://github.com/owncast/owncast) | Twitch | OSI<br><sub>MIT</sub> | Sunucu | Kendi canlı yayın sunucun ve sohbeti. |

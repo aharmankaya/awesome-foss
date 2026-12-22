@@ -42,6 +42,6 @@ Yeni bir platform değeri eklersen `scripts/build.mjs` içindeki `PLATFORM_MAP`'
 ## Kabul kriterleri
 
 - Proje aktif olmalı (son 12 ayda commit).
-- Lisans projenin kendi LICENSE dosyasından kontrol edilmeli. Repo kökünde `ee/`, `enterprise/` veya `premium/` klasörü varsa `open-core` seç.
+- Lisans projenin kendi LICENSE dosyasından kontrol edilmeli. Repo içinde herhangi bir yerde (yalnız kökte değil; ör. `packages/ee`, `server/enterprise`, `proprietary/`) ticari lisanslı bir klasör varsa `open-core` seç. Yalnızca adı öyle olan ama içi görsel, doküman ya da OSI lisanslı stub olan klasörler sayılmaz; klasördeki LICENSE dosyasına ve dosya başlıklarına bak.
 - Birden fazla uygulamayı tek kayıtta birleştirme; her uygulama kendi linkiyle ayrı kayıt olsun.
 - Açıklama tek cümle ve pazarlama dili olmadan yazılmalı; Türkçesi `description`, İngilizcesi `description_en` alanına.

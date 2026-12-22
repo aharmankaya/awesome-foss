@@ -14,7 +14,7 @@
 | [croc](https://github.com/schollz/croc) | WeTransfer | OSI<br><sub>MIT</sub> | CLI | Send encrypted files between two computers. |
 | [Czkawka](https://github.com/qarmin/czkawka) | CCleaner (duplicate finder) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Finds duplicate files, similar photos and empty folders. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | OSI<br><sub>GPL-3.0</sub> | Desktop | Find duplicate files with similar names or content. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Backups with a web interface. |
+| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | 🧩 Open-core<br><sub>MIT + proprietary (proprietary/)</sub> | Linux, Windows, macOS | Backups with a web interface. |
 | [Garage](https://garagehq.deuxfleurs.fr) | AWS S3 | OSI<br><sub>AGPL-3.0</sub> | Server | Lightweight S3-compatible storage. The MinIO community edition was restricted. |
 | [Kopia](https://github.com/kopia/kopia) | Backblaze | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Similar to Restic but with a GUI. |
 | [LocalSend](https://github.com/localsend/localsend) | AirDrop | OSI<br><sub>Apache-2.0</sub> | All | Send files over the local network. |

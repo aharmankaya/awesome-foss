@@ -53,7 +53,7 @@
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | Nintendo GameCube / Wii | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü, Android | GameCube ve Wii emülatörü. |
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diyagram çizimi. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Benzer adlı veya içerikli kopya dosyaları bulma. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
+| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | 🧩 Open-core<br><sub>MIT + proprietary (proprietary/)</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
 | [Dyad](https://github.com/dyad-sh/dyad) | Lovable / Bolt / v0 | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core · 🔥 Trend<br><sub>Apache-2.0 + Pro</sub> | Masaüstü | Yerel çalışan AI uygulama oluşturucu. |
 | [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Ses mikseri | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Uygulama başına ses kontrolü. |
 | [Edit](https://github.com/microsoft/edit) | nano | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü. |
@@ -132,7 +132,7 @@
 | [MarkText](https://github.com/marktext/marktext) | Typora | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Masaüstü | Yazarken biçimlendirmeyi gösteren Markdown editörü. |
 | [Material Maker](https://github.com/RodZill4/material-maker) | Substance Designer | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Prosedürel doku üretimi. |
 | [MaterialCraft](https://github.com/storytold/materialcraft) | Substance Designer | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Düğüm tabanlı prosedürel malzeme tasarımı (ArtCraft, geliştirme aşamasında). |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [İletişim](../categories/iletisim.md) | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai / Fireflies | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | Masaüstü | Toplantıları cihazda yazıya döküp özetleme. |
 | [Meshroom](https://github.com/alicevision/Meshroom) | RealityCapture | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MPL-2.0</sub> | Linux, Windows | Fotoğraflardan 3D model üreten fotogrametri. |
 | [Mixxx](https://github.com/mixxxdj/mixxx) | Serato / Traktor | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü | DJ yazılımı. |

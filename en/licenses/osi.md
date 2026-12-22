@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 649 tools.
+OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 646 tools.
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -133,7 +133,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 649 tools.
 | [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Google Workspace email | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Docker | Full mail server in a single container. |
 | [Dockge](https://github.com/louislam/dockge) | Portainer (compose) | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Manage docker-compose files from the web. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | Convert PDF and office documents to Markdown/JSON. |
-| [Docmost](https://github.com/docmost/docmost) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Team wiki. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Fill in PDF documents and sign electronically. |
 | [Dokku](https://github.com/dokku/dokku) | Heroku | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Mini PaaS that deploys with git push. |
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | Nintendo GameCube / Wii | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-2.0</sub> | Desktop, Android | GameCube and Wii emulator. |
@@ -141,7 +140,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 649 tools.
 | [drawDB](https://github.com/drawdb-io/drawdb) | dbdiagram.io | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | ER diagrams in the browser with SQL export. |
 | [Droid-ify](https://github.com/Droid-ify/client) | Google Play | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Modern F-Droid client. |
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Desktop | Find duplicate files with similar names or content. |
-| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Backups with a web interface. |
 | [dust](https://github.com/bootandy/dust) | du / ncdu | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Shows disk usage as a visual tree. |
 | [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Volume mixer | [Windows](../categories/windows.md) | OSI<br><sub>MIT</sub> | Windows | Per-app volume control. |
 | [Edit](https://github.com/microsoft/edit) | nano | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Simple, mouse-friendly terminal text editor written in Rust by Microsoft. |
@@ -340,7 +338,6 @@ OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. 649 tools.
 | [Material Maker](https://github.com/RodZill4/material-maker) | Substance Designer | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Procedural texture generation. |
 | [MaterialCraft](https://github.com/storytold/materialcraft) | Substance Designer | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Node-based procedural material designer (ArtCraft, in development). |
 | [Matomo](https://github.com/matomo-org/matomo) | Google Analytics | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Server | The feature set closest to GA (PHP). |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Desktop, Mobile | Team chat. |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Small, composable agent skills. |
 | [Mautic](https://github.com/mautic/mautic) | HubSpot Marketing | [Communication](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | Web | Marketing automation (PHP/Symfony). |
 | [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) | Atlassian Rovo | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | MCP server | MCP server for Jira and Confluence. |

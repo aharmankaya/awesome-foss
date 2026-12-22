@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. 28 tools.
+Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. 31 tools.
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -15,13 +15,16 @@ Projects with an OSI-licensed core and some folders or files (enterprise/premium
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Intercom / Zendesk | [Communication](../categories/iletisim.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | Customer support inbox and live chat. |
 | [cmux](https://github.com/manaflow-ai/cmux) | Agent terminals | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | 🧩 Open-core · 🔥 Trending<br><sub>GPL-3.0 + BSL (server)</sub> | macOS | Terminal with vertical tabs for coding agents. |
 | [Coder](https://github.com/coder/coder) | GitHub Codespaces / Gitpod | [Developer Tools](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Development environments on your own infrastructure. |
+| [Docmost](https://github.com/docmost/docmost) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>AGPL-3.0 + EE (packages/ee)</sub> | Web | Team wiki. |
 | [Documenso](https://github.com/documenso/documenso) | DocuSign | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>AGPL-3.0 + EE</sub> | Server | E-signature platform. |
 | [Dokploy](https://github.com/Dokploy/dokploy) | Vercel / Heroku | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>Apache-2.0 + proprietary</sub> | Server | PaaS based on Docker Swarm. |
+| [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Storage and Backup](../categories/depolama-ve-yedek.md) | 🧩 Open-core<br><sub>MIT + proprietary (proprietary/)</sub> | Linux, Windows, macOS | Backups with a web interface. |
 | [Dyad](https://github.com/dyad-sh/dyad) | Lovable / Bolt / v0 | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Pro</sub> | Desktop | AI app builder that runs locally. |
 | [Formbricks](https://github.com/formbricks/formbricks) | Typeform / Google Forms | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>AGPL-3.0</sub> | Web | Surveys and forms. |
 | [Infisical](https://github.com/Infisical/infisical) | Doppler / Vault | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | .env and secret management. |
 | [Langfuse](https://github.com/langfuse/langfuse) | LangSmith | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core<br><sub>MIT + EE</sub> | Server | Tracing and evaluation for LLM apps. |
 | [LiteLLM](https://github.com/BerriAI/litellm) | OpenRouter (self-host) | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | Puts 100+ models behind a single OpenAI-compatible API. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [Communication](../categories/iletisim.md) | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Desktop, Mobile | Team chat. |
 | [Medusa](https://github.com/medusajs/medusa) | Shopify | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT + Enterprise</sub> | Server | Modular headless e-commerce. |
 | [Metabase](https://github.com/metabase/metabase) | Tableau / Power BI | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Commercial</sub> | Server | Query data and build dashboards without knowing SQL. |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Build forms without code. |

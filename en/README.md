@@ -4,7 +4,7 @@
 
 > Open source alternatives to paid or closed source apps, organized by field, operating system and license.
 
-**698 tools · 17 categories · 649 OSI-licensed**
+**698 tools · 17 categories · 646 OSI-licensed**
 
 **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
@@ -57,8 +57,8 @@
 
 | License type | Tools | Description |
 | --- | --- | --- |
-| [OSI-approved open source](licenses/osi.md) | 649 | OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. |
-| [Open-core](licenses/open-core.md) | 28 | Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. |
+| [OSI-approved open source](licenses/osi.md) | 646 | OSI-approved licenses such as MIT, GPL, AGPL, Apache, MPL and BSD. |
+| [Open-core](licenses/open-core.md) | 31 | Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. |
 | [Other open licenses](licenses/other.md) | 4 | Licenses that permit free use but are not on the OSI list (CC0, Creative Commons, TrueCrypt License, etc.). |
 | [Restricted license](licenses/restricted.md) | 17 | Source-available or fair-code (BSL, FSL, Sustainable Use, Elastic, etc.). You can read and self-host the code, but commercial use may be limited. |
 

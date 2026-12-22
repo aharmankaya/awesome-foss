@@ -19,7 +19,7 @@
 | [Collabora Online](https://www.collaboraonline.com) | Google Docs (server) | OSI<br><sub>MPL-2.0</sub> | Web | Based on LibreOffice, often used together with Nextcloud. |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | OSI<br><sub>AGPL-3.0</sub> | Server, Web | Encrypted office suite whose server cannot see your content. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Presentation app written from scratch in Rust (ArtCraft, in development). |
-| [Docmost](https://github.com/docmost/docmost) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Team wiki. |
+| [Docmost](https://github.com/docmost/docmost) | Confluence | 🧩 Open-core<br><sub>AGPL-3.0 + EE (packages/ee)</sub> | Web | Team wiki. |
 | [Documenso](https://github.com/documenso/documenso) | DocuSign | 🧩 Open-core<br><sub>AGPL-3.0 + EE</sub> | Server | E-signature platform. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | OSI<br><sub>AGPL-3.0</sub> | Server | Fill in PDF documents and sign electronically. |
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diagramming. |

@@ -174,8 +174,8 @@
     "replaces": "Confluence",
     "name": "Docmost",
     "url": "https://github.com/docmost/docmost",
-    "license_type": "osi",
-    "license": "AGPL-3.0",
+    "license_type": "open-core",
+    "license": "AGPL-3.0 + EE (packages/ee)",
     "platforms": [
       "Web"
     ],
@@ -745,8 +745,8 @@
     "replaces": "Slack",
     "name": "Mattermost",
     "url": "https://github.com/mattermost/mattermost",
-    "license_type": "osi",
-    "license": "AGPL-3.0 / Apache",
+    "license_type": "open-core",
+    "license": "AGPL-3.0 / Apache + source-available (enterprise)",
     "platforms": [
       "Web",
       "Masaüstü",
@@ -1545,8 +1545,8 @@
     "replaces": "Acronis",
     "name": "Duplicati",
     "url": "https://github.com/duplicati/duplicati",
-    "license_type": "osi",
-    "license": "MIT",
+    "license_type": "open-core",
+    "license": "MIT + proprietary (proprietary/)",
     "platforms": [
       "Linux",
       "Windows",

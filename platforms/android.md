@@ -55,7 +55,7 @@
 | [Logseq](https://github.com/logseq/logseq) | Roam Research | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Mobil | Outliner yapısında, markdown dosyalarla çalışıyor. |
 | [Markor](https://github.com/gsantner/markor) | Obsidian mobil | [Android](../categories/android.md) | OSI<br><sub>Apache-2.0</sub> | Android | Markdown not ve yapılacaklar editörü. |
 | [Material Files](https://github.com/zhanghai/MaterialFiles) | ES File Explorer | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Reklamsız dosya yöneticisi. |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | [İletişim](../categories/iletisim.md) | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Masaüstü, Mobil | Ekip sohbeti. |
 | [Metrolist](https://github.com/MetrolistGroup/Metrolist) | YouTube Music | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Reklamsız YouTube Music istemcisi. |
 | [Mihon](https://github.com/mihonapp/mihon) | Manga uygulamaları | [Android](../categories/android.md) | OSI<br><sub>Apache-2.0</sub> | Android | Tachiyomi'nin devamı. |
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | Parsec | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-3.0</sub> | Tümü | Sunshine yayınına bağlanan istemci. |

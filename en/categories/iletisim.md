@@ -18,7 +18,7 @@
 | [Lemmy](https://github.com/LemmyNet/lemmy) | Reddit | OSI<br><sub>AGPL-3.0</sub> | Server | Federated link sharing and discussion platform. |
 | [Listmonk](https://github.com/knadh/listmonk) | Mailchimp | OSI<br><sub>AGPL-3.0</sub> | Web | Newsletters and mailing lists. |
 | [Mastodon](https://github.com/mastodon/mastodon) | X (Twitter) | OSI<br><sub>AGPL-3.0</sub> | Server, Web | Federated microblogging network. |
-| [Mattermost](https://github.com/mattermost/mattermost) | Slack | OSI<br><sub>AGPL-3.0 / Apache</sub> | Web, Desktop, Mobile | Team chat. |
+| [Mattermost](https://github.com/mattermost/mattermost) | Slack | 🧩 Open-core<br><sub>AGPL-3.0 / Apache + source-available (enterprise)</sub> | Web, Desktop, Mobile | Team chat. |
 | [Mautic](https://github.com/mautic/mautic) | HubSpot Marketing | OSI<br><sub>GPL-3.0</sub> | Web | Marketing automation (PHP/Symfony). |
 | [Mixpost](https://github.com/inovector/mixpost) | Buffer | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Social media scheduling. |
 | [Owncast](https://github.com/owncast/owncast) | Twitch | OSI<br><sub>MIT</sub> | Server | Your own live streaming server with chat. |
