@@ -6267,6 +6267,24 @@
     "trending": false
   },
   {
+    "category": "Depolama ve Yedek",
+    "category_slug": "depolama-ve-yedek",
+    "replaces": "Backblaze / bulut yedek arayüzleri",
+    "replaces_en": "Backblaze / cloud backup UIs",
+    "name": "Zerobyte",
+    "url": "https://github.com/nicotsx/zerobyte",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Sunucu",
+      "Docker"
+    ],
+    "description": "restic tabanlı, self-hoster'lar için zamanlanmış yedekleme otomasyonu ve web arayüzü.",
+    "description_en": "restic-based backup automation with a web UI for self-hosters.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Medya Sunucu",
     "category_slug": "medya-sunucu",
     "replaces": "Plex istemcisi / Apple TV",
@@ -8251,6 +8269,91 @@
     "trending": false
   },
   {
+    "category": "Self-hosted ve Sunucu",
+    "category_slug": "self-hosted-ve-sunucu",
+    "replaces": "Semrush / Ahrefs",
+    "name": "OpenSEO",
+    "url": "https://github.com/every-app/open-seo",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "Anahtar kelime, backlink ve site denetimi yapan self-hosted SEO aracı.",
+    "description_en": "Self-hosted SEO tool for keyword research, backlinks and site audits.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Self-hosted ve Sunucu",
+    "category_slug": "self-hosted-ve-sunucu",
+    "replaces": "Vercel / Heroku",
+    "name": "Openship",
+    "url": "https://github.com/oblien/openship",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Sunucu",
+      "Docker"
+    ],
+    "description": "Kendi sunucuna uygulama dağıtmak için self-hosted dağıtım platformu.",
+    "description_en": "Self-hosted deployment platform for shipping apps to your own servers.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Self-hosted ve Sunucu",
+    "category_slug": "self-hosted-ve-sunucu",
+    "replaces": "Portainer",
+    "name": "Arcane",
+    "url": "https://github.com/getarcaneapp/arcane",
+    "license_type": "osi",
+    "license": "BSD-3-Clause",
+    "platforms": [
+      "Sunucu",
+      "Docker"
+    ],
+    "description": "Konteyner, imaj, ağ ve compose yığınlarını yöneten modern Docker arayüzü.",
+    "description_en": "Modern Docker management UI for containers, images, networks and compose stacks.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Self-hosted ve Sunucu",
+    "category_slug": "self-hosted-ve-sunucu",
+    "replaces": "Wanderlog / TripIt",
+    "name": "TREK",
+    "url": "https://github.com/liketrek/TREK",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "Gerçek zamanlı ortak çalışma, rezervasyon, bütçe ve bavul listesi içeren self-hosted seyahat planlayıcı.",
+    "description_en": "Self-hosted travel planner with real-time collaboration, bookings, budgets and packing lists.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Self-hosted ve Sunucu",
+    "category_slug": "self-hosted-ve-sunucu",
+    "replaces": "Zapier / Make",
+    "name": "Sim",
+    "url": "https://github.com/simstudioai/sim",
+    "license_type": "open-core",
+    "license": "Apache-2.0 + Sim EE (ee/)",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "280+ entegrasyonla iş akışlarını arka planda çalışan AI ajanlarına çeviren platform.",
+    "description_en": "Platform that turns company workflows into background AI agents, with 280+ integrations.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Kişisel ve Ev",
     "category_slug": "kisisel-ve-ev",
     "replaces": "Strong / MyFitnessPal",
@@ -8512,6 +8615,23 @@
     ],
     "description": "Logitech fare ve klavyelerde tuş atama, DPI ve SmartShift ayarlarını HID++ üzerinden yapan, hesapsız ve telemetrisiz Rust uygulaması.",
     "description_en": "Local-first Rust app for remapping buttons, DPI and SmartShift on Logitech mice and keyboards over HID++, with no account and no telemetry.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Kişisel ve Ev",
+    "category_slug": "kisisel-ve-ev",
+    "replaces": "YNAB / Mint",
+    "name": "Sure",
+    "url": "https://github.com/we-promise/sure",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "Hesap, bütçe ve yatırımları takip eden, topluluk tarafından sürdürülen kişisel finans uygulaması.",
+    "description_en": "Community-maintained personal finance app for tracking accounts, budgets and investments.",
     "laravel": false,
     "trending": true
   },
@@ -9189,6 +9309,22 @@
     "trending": false
   },
   {
+    "category": "macOS",
+    "category_slug": "macos",
+    "replaces": "CleanMyMac",
+    "name": "PureMac",
+    "url": "https://github.com/momenbasel/PureMac",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "macOS"
+    ],
+    "description": "Telemetrisiz, SwiftUI ile yazılmış, zamanlanmış temizlik yapabilen macOS temizleyici.",
+    "description_en": "Telemetry-free macOS cleaner written in SwiftUI, with scheduled cleaning.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Android",
     "category_slug": "android",
     "replaces": "Google Play",
@@ -9481,6 +9617,25 @@
     "description_en": "Comprehensive image editing tools.",
     "laravel": false,
     "trending": false
+  },
+  {
+    "category": "Android",
+    "category_slug": "android",
+    "replaces": "Google Play / Obtainium",
+    "name": "Komi Store",
+    "url": "https://github.com/komi-store/komi-store",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Android",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "GitHub, Codeberg ve Forgejo sürümlerinden uygulama keşfedip kuran açık kaynak uygulama mağazası.",
+    "description_en": "Open-source app store for discovering and installing releases from GitHub, Codeberg and Forgejo.",
+    "laravel": false,
+    "trending": true
   },
   {
     "category": "AI Ajanları: Skill, MCP ve Eklentiler",
@@ -10619,6 +10774,59 @@
     "trending": false
   },
   {
+    "category": "AI Ajanları: Skill, MCP ve Eklentiler",
+    "category_slug": "ai-ajan-araclari",
+    "replaces": "Sourcegraph / ücretli kod indeksleri",
+    "replaces_en": "Sourcegraph / paid code indexes",
+    "name": "CodeGraph",
+    "url": "https://github.com/colbymchenry/codegraph",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "MCP sunucusu",
+      "CLI"
+    ],
+    "description": "Kod tabanını önceden indeksleyip sembol, çağrı yolu ve etki analizini AI ajanlarına MCP ile veren kod bilgi grafiği.",
+    "description_en": "Pre-indexed code knowledge graph that gives AI agents symbols, call paths and impact analysis over MCP.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "AI Ajanları: Skill, MCP ve Eklentiler",
+    "category_slug": "ai-ajan-araclari",
+    "replaces": "Ajan skill'leri",
+    "replaces_en": "Agent skills",
+    "name": "Ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Repo"
+    ],
+    "description": "AI kodlama ajanlarını en az kodla tam çözüm üretmeye yönlendiren skill paketi.",
+    "description_en": "Skill pack that steers AI coding agents toward the smallest complete change.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "AI Ajanları: Skill, MCP ve Eklentiler",
+    "category_slug": "ai-ajan-araclari",
+    "replaces": "Ücretli ajan yönetim platformları",
+    "replaces_en": "Paid agent management platforms",
+    "name": "Paperclip",
+    "url": "https://github.com/paperclipai/paperclip",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "description": "Ekipler için AI ajanlarını rol, skill ve rutinlerle yöneten, kendi sunucunda çalışan platform.",
+    "description_en": "Self-hostable platform for managing AI agents at work with roles, skills and routines.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Geliştirici Araçları",
     "category_slug": "gelistirici-araclari",
     "replaces": "Claude Code / Cursor",
@@ -10939,6 +11147,61 @@
     "trending": true
   },
   {
+    "category": "Geliştirici Araçları",
+    "category_slug": "gelistirici-araclari",
+    "replaces": "Claude Code / Cursor CLI",
+    "name": "Qwen Code",
+    "url": "https://github.com/QwenLM/qwen-code",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "CLI",
+      "VS Code"
+    ],
+    "description": "Terminal, IDE ve tarayıcıda çalışan, MCP, alt ajan ve skill destekli, çok modelli AI kodlama ajanı.",
+    "description_en": "Multi-model AI coding agent for the terminal, IDE and browser, with MCP, subagents and skills.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Geliştirici Araçları",
+    "category_slug": "gelistirici-araclari",
+    "replaces": "Conductor / Codex App",
+    "name": "Vibe Kanban",
+    "url": "https://github.com/BloopAI/vibe-kanban",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "CLI"
+    ],
+    "description": "Claude Code, Codex ve diğer kodlama ajanlarına görev dağıtıp paralel çalıştıran kanban panosu.",
+    "description_en": "Kanban board that assigns tasks to Claude Code, Codex and other coding agents and runs them in parallel.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Geliştirici Araçları",
+    "category_slug": "gelistirici-araclari",
+    "replaces": "nano",
+    "name": "Edit",
+    "url": "https://github.com/microsoft/edit",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "CLI"
+    ],
+    "description": "Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü.",
+    "description_en": "Simple, mouse-friendly terminal text editor written in Rust by Microsoft.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Güvenlik ve Gizlilik",
     "category_slug": "guvenlik-ve-gizlilik",
     "replaces": "Ticari pentest servisleri",
@@ -11087,6 +11350,41 @@
     "trending": true
   },
   {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "Evernote / Google Drive arşivi",
+    "replaces_en": "Evernote / Google Drive archive",
+    "name": "Papra",
+    "url": "https://github.com/papra-hq/papra",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "description": "Belgeleri yükleyip etiketleyen ve aranabilir hâle getiren minimal belge arşivi.",
+    "description_en": "Minimal document archive for uploading, tagging and searching documents.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "Gmail arayüzü / Superhuman",
+    "replaces_en": "Gmail web UI / Superhuman",
+    "name": "Zero",
+    "url": "https://github.com/Mail-0/Zero",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Web"
+    ],
+    "description": "Gizlilik odaklı, AI destekli, self-host edilebilen e-posta istemcisi.",
+    "description_en": "Privacy-focused, AI-assisted email client you can self-host.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Video, Ses ve 3D",
     "category_slug": "video-ses-ve-3d",
     "replaces": "Premiere Pro / DaVinci Resolve",
@@ -11200,6 +11498,61 @@
     "trending": false
   },
   {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "CapCut",
+    "name": "Concat",
+    "url": "https://github.com/jub0t/Concat",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Android"
+    ],
+    "description": "MCP destekli, çok platformlu video düzenleyici.",
+    "description_en": "Cross-platform video editor with MCP support.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Wispr Flow / Dragon",
+    "name": "OpenWhispr",
+    "url": "https://github.com/OpenWhispr/openwhispr",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Yerel (Parakeet/Whisper) veya kendi anahtarınla bulut modelleri kullanan sesle yazdırma uygulaması.",
+    "description_en": "Voice dictation app using local (Parakeet/Whisper) or bring-your-own-key cloud models.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Dragon / Wispr Flow",
+    "name": "Hex",
+    "url": "https://github.com/anomalyco/hex",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Tamamen yerel çalışan sesle yazdırma uygulaması.",
+    "description_en": "Fully local voice dictation app.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "Tasarım ve Grafik",
     "category_slug": "tasarim-ve-grafik",
     "replaces": "Lightroom",
@@ -11295,6 +11648,42 @@
     "trending": true
   },
   {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "Fusion 360 / SolidWorks",
+    "name": "SolidCraft",
+    "url": "https://github.com/tangency-labs/solidcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile yazılmış parametrik 3D CAD uygulaması; masaüstü, web ve otomasyon desteği.",
+    "description_en": "Parametric 3D CAD app written in Rust, for desktop, web and automation.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "Revit / SketchUp",
+    "name": "Pascal Editor",
+    "url": "https://github.com/pascalorg/editor",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Web",
+      "CLI"
+    ],
+    "description": "Tarayıcıda çalışan, MCP ve CLI destekli 3D mimari tasarım ve scan-to-BIM aracı.",
+    "description_en": "Browser-first 3D architecture and scan-to-BIM tool with MCP and CLI.",
+    "laravel": false,
+    "trending": true
+  },
+  {
     "category": "AI ve Yerel Modeller",
     "category_slug": "ai-ve-yerel-modeller",
     "replaces": "Lovable / Bolt",
@@ -11310,6 +11699,45 @@
     ],
     "description": "Bir sitenin, uygulamanın veya oyunun nasıl çalıştığını inceleyip kodlama ajanıyla benzerini kuran araç (ArtCraft, erken alfa).",
     "description_en": "Studies how a website, app or game works and has a coding agent build your own version (ArtCraft, early alpha).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "AI ve Yerel Modeller",
+    "category_slug": "ai-ve-yerel-modeller",
+    "replaces": "Elle model seçimi",
+    "replaces_en": "Picking models by hand",
+    "name": "llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "license_type": "osi",
+    "license": "MIT",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "CLI"
+    ],
+    "description": "Donanımını tarayıp yüzlerce model arasından bilgisayarında çalışabilecek olanları gösteren komut satırı aracı.",
+    "description_en": "CLI that scans your hardware and shows which of hundreds of models will run on it.",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "AI ve Yerel Modeller",
+    "category_slug": "ai-ve-yerel-modeller",
+    "replaces": "Gamma / Beautiful.ai",
+    "name": "Presenton",
+    "url": "https://github.com/presenton/presenton",
+    "license_type": "osi",
+    "license": "Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Docker"
+    ],
+    "description": "Yerel veya bulut modellerle sunum hazırlayan, API'si de olan AI sunum üreticisi.",
+    "description_en": "AI presentation generator with an API that works with local or cloud models.",
     "laravel": false,
     "trending": true
   },

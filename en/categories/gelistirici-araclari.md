@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-75 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+78 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [Directus](https://github.com/directus/directus) | Contentful | ⚠️ Restricted<br><sub>BSL-1.1</sub> | Server | Instant API and admin panel on top of an existing SQL database. |
 | [dive](https://github.com/wagoodman/dive) | Docker image analysis tools | OSI<br><sub>MIT</sub> | CLI | Inspect Docker image layers. |
 | [drawDB](https://github.com/drawdb-io/drawdb) | dbdiagram.io | OSI<br><sub>AGPL-3.0</sub> | Web | ER diagrams in the browser with SQL export. |
+| [Edit](https://github.com/microsoft/edit) | nano | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Simple, mouse-friendly terminal text editor written in Rust by Microsoft. |
 | [Filament](https://github.com/filamentphp/filament) | Laravel Nova | OSI · 🟥 Laravel<br><sub>MIT</sub> | Laravel package | Admin panels and form/table components. |
 | [Forgejo](https://codeberg.org/forgejo/forgejo) | GitHub | OSI<br><sub>GPL-3.0</sub> | Server | Community fork of Gitea. |
 | [Freelens](https://github.com/freelensapp/freelens) | Lens | OSI<br><sub>MIT</sub> | Desktop | Kubernetes desktop IDE. |
@@ -63,6 +64,7 @@
 | [PocketBase](https://ganigeorgiev.com/pocketbase/pocketbase) | Firebase | OSI<br><sub>MIT</sub> | Server | Backend in a single file (SQLite). |
 | [Podman Desktop](https://github.com/podman-desktop/podman-desktop) | Docker Desktop | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Same Podman base as Lerd. |
 | [Pulsar](https://github.com/pulsar-edit/pulsar) | Sublime Text | OSI<br><sub>MIT</sub> | Desktop | Community continuation of the Atom editor. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI, VS Code | Multi-model AI coding agent for the terminal, IDE and browser, with MCP, subagents and skills. |
 | [Rancher Desktop](https://github.com/rancher-sandbox/rancher-desktop) | Docker Desktop | OSI<br><sub>Apache-2.0</sub> | Desktop | Containers and local Kubernetes. |
 | [Renovate](https://github.com/renovatebot/renovate) | Dependabot | OSI<br><sub>AGPL-3.0</sub> | CLI, Server | Dependency update PRs for Composer/npm. |
 | [SourceGit](https://github.com/sourcegit-org/sourcegit) | GitKraken / Fork | OSI<br><sub>MIT</sub> | Desktop | Git GUI. |
@@ -73,6 +75,7 @@
 | [Typesense](https://github.com/typesense/typesense) | Algolia | OSI<br><sub>GPL-3.0</sub> | Server | Typo-tolerant search with Scout support. |
 | [Univer](https://github.com/dream-num/univer) | Excel (embedded) | OSI<br><sub>Apache-2.0</sub> | Web | Spreadsheet/document engine you can embed in apps. |
 | [Valkey](https://github.com/valkey-io/valkey) | Redis | OSI<br><sub>BSD-3</sub> | Server | Linux Foundation fork created after Redis changed its license. |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | Conductor / Codex App | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Kanban board that assigns tasks to Claude Code, Codex and other coding agents and runs them in parallel. |
 | [VSCodium](https://github.com/VSCodium/vscodium) | VS Code (with telemetry) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | VS Code with telemetry removed. |
 | [Warp](https://github.com/warpdotdev/warp) | Commercial AI terminals | OSI<br><sub>AGPL-3.0</sub> | Desktop | AI-powered terminal. |
 | [Wave Terminal](https://github.com/wavetermdev/waveterm) | Warp (AI) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Terminal + file previews + AI. |

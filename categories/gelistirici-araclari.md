@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-75 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+78 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [Directus](https://github.com/directus/directus) | Contentful | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Sunucu | Var olan SQL veritabanına anında API ve panel. |
 | [dive](https://github.com/wagoodman/dive) | Docker imaj analiz araçları | OSI<br><sub>MIT</sub> | CLI | Docker imaj katmanlarını inceleme. |
 | [drawDB](https://github.com/drawdb-io/drawdb) | dbdiagram.io | OSI<br><sub>AGPL-3.0</sub> | Web | Tarayıcıda ER diyagramı, SQL çıktı. |
+| [Edit](https://github.com/microsoft/edit) | nano | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü. |
 | [Filament](https://github.com/filamentphp/filament) | Laravel Nova | OSI · 🟥 Laravel<br><sub>MIT</sub> | Laravel paketi | Admin paneli ve form/tablo bileşenleri. |
 | [Forgejo](https://codeberg.org/forgejo/forgejo) | GitHub | OSI<br><sub>GPL-3.0</sub> | Sunucu | Gitea'nın topluluk fork'u. |
 | [Freelens](https://github.com/freelensapp/freelens) | Lens | OSI<br><sub>MIT</sub> | Masaüstü | Kubernetes masaüstü IDE'si. |
@@ -63,6 +64,7 @@
 | [PocketBase](https://ganigeorgiev.com/pocketbase/pocketbase) | Firebase | OSI<br><sub>MIT</sub> | Sunucu | Tek dosyada backend (SQLite). |
 | [Podman Desktop](https://github.com/podman-desktop/podman-desktop) | Docker Desktop | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Lerd ile aynı Podman tabanı. |
 | [Pulsar](https://github.com/pulsar-edit/pulsar) | Sublime Text | OSI<br><sub>MIT</sub> | Masaüstü | Atom editörünün topluluk devamı. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI, VS Code | Terminal, IDE ve tarayıcıda çalışan, MCP, alt ajan ve skill destekli, çok modelli AI kodlama ajanı. |
 | [Rancher Desktop](https://github.com/rancher-sandbox/rancher-desktop) | Docker Desktop | OSI<br><sub>Apache-2.0</sub> | Masaüstü | Konteyner ve yerel Kubernetes. |
 | [Renovate](https://github.com/renovatebot/renovate) | Dependabot | OSI<br><sub>AGPL-3.0</sub> | CLI, Sunucu | Composer/npm bağımlılık güncelleme PR'ları. |
 | [SourceGit](https://github.com/sourcegit-org/sourcegit) | GitKraken / Fork | OSI<br><sub>MIT</sub> | Masaüstü | Git grafik arayüzü. |
@@ -73,6 +75,7 @@
 | [Typesense](https://github.com/typesense/typesense) | Algolia | OSI<br><sub>GPL-3.0</sub> | Sunucu | Typo toleranslı arama, Scout desteği var. |
 | [Univer](https://github.com/dream-num/univer) | Excel (gömülü) | OSI<br><sub>Apache-2.0</sub> | Web | Uygulamalara gömülebilir tablo/belge motoru. |
 | [Valkey](https://github.com/valkey-io/valkey) | Redis | OSI<br><sub>BSD-3</sub> | Sunucu | Redis lisans değişikliği sonrası Linux Foundation fork'u. |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | Conductor / Codex App | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Claude Code, Codex ve diğer kodlama ajanlarına görev dağıtıp paralel çalıştıran kanban panosu. |
 | [VSCodium](https://github.com/VSCodium/vscodium) | VS Code (telemetrili) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Telemetrisi kaldırılmış VS Code. |
 | [Warp](https://github.com/warpdotdev/warp) | Ticari AI terminalleri | OSI<br><sub>AGPL-3.0</sub> | Masaüstü | Yapay zekâ destekli terminal. |
 | [Wave Terminal](https://github.com/wavetermdev/waveterm) | Warp (AI) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Terminal + dosya önizleme + AI. |

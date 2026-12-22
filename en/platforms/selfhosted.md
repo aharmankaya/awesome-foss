@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-202 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+211 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [Apache Superset](https://github.com/apache/superset) | Tableau / Looker | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>Apache-2.0</sub> | Server | Data exploration and visualization platform. |
 | [Appsmith](https://github.com/appsmithorg/appsmith) | Retool | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Server | Drag-and-drop internal tool builder. |
 | [Appwrite](https://github.com/appwrite/appwrite) | Firebase | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>BSD-3</sub> | Server | Auth, database and functions. |
+| [Arcane](https://github.com/getarcaneapp/arcane) | Portainer | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>BSD-3-Clause</sub> | Server, Docker | Modern Docker management UI for containers, images, networks and compose stacks. |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf) | Audible | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Server, Mobile | Audiobook and podcast server. |
 | [AureusERP](https://github.com/aureuserp/aureuserp) | SAP Business One | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel · 🔥 Trending<br><sub>MIT</sub> | Server | Modular ERP built on Filament. |
 | [Authelia](https://github.com/authelia/authelia) | Cloudflare Access | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | Server | SSO and 2FA in front of a reverse proxy. |
@@ -142,9 +143,12 @@
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian-based NAS operating system. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Low-cost observability for logs, metrics and traces. |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | Mixpanel | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Product and web analytics. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Docker | Self-hosted SEO tool for keyword research, backlinks and site audits. |
+| [Openship](https://github.com/oblien/openship) | Vercel / Heroku | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Server, Docker | Self-hosted deployment platform for shipping apps to your own servers. |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Build forms without code. |
 | [Owncast](https://github.com/owncast/owncast) | Twitch | [Communication](../categories/iletisim.md) | OSI<br><sub>MIT</sub> | Server | Your own live streaming server with chat. |
 | [Pangolin](https://github.com/fosrl/pangolin) | Cloudflare Tunnel | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Fossorial Commercial</sub> | Server | Tunneled reverse proxy using your own VPS. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive archive | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Minimal document archive for uploading, tagging and searching documents. |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 1Password Teams | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Password sharing for teams. |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | YouTube | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Federated video hosting platform. |
 | [Pelican Panel](https://github.com/pelican/panel) | Commercial game server panels | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Game server management panel. |
@@ -156,6 +160,7 @@
 | [Portainer CE](https://github.com/portainer/portainer) | Docker Desktop (server) | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>zlib</sub> | Server | Web interface for managing containers. |
 | [Postal](https://github.com/postalserver/postal) | SendGrid / Mailgun | [Communication](../categories/iletisim.md) | OSI<br><sub>MIT</sub> | Server | Bulk and transactional email delivery server. |
 | [PostHog](https://github.com/PostHog/posthog) | Mixpanel / Hotjar | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | Product analytics, session recording and A/B testing. |
+| [Presenton](https://github.com/presenton/presenton) | Gamma / Beautiful.ai | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Docker | AI presentation generator with an API that works with local or cloud models. |
 | [Prometheus](https://github.com/prometheus/prometheus) | Datadog / New Relic | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>Apache-2.0</sub> | Server | Time series metrics collection and alerting. |
 | [Proxmox VE](https://www.proxmox.com) | VMware / Hyper-V | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Bare metal | Virtualization and LXC. |
 | [Pterodactyl](https://github.com/pterodactyl/panel) | Commercial game server panels | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | Docker-based game server panel. |
@@ -168,6 +173,7 @@
 | [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | AWS S3 | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Server | Scalable file and object storage. |
 | [Shlink](https://github.com/getshlink/shlink) | Bitly | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | OpenTelemetry-based logs, metrics and traces. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | Platform that turns company workflows into background AI agents, with 280+ integrations. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server, Docker | Monitors website availability, response times, TLS certificates and domain expiry. |
 | [SnappyMail](https://github.com/the-djmaze/snappymail) | Gmail web interface | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Fast and lightweight webmail client. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Asset tracking | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Device and license inventory. |
@@ -177,12 +183,14 @@
 | [Strapi](https://github.com/strapi/strapi) | Contentful | [Developer Tools](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | Headless CMS. |
 | [Strix](https://github.com/usestrix/strix) | Commercial pentest services | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI, Docker | AI penetration testing tool that finds and validates vulnerabilities in your app. |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Server | Postgres + auth + storage + realtime. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Community-maintained personal finance app for tracking accounts, budgets and investments. |
 | [Synapse](https://github.com/element-hq/synapse) | Discord / WhatsApp | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Reference server for running your own Matrix homeserver. |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Paprika | [Personal and Home](../categories/kisisel-ve-ev.md) | ⚠️ Restricted<br><sub>AGPL-3.0 + Commons Clause</sub> | Server | Recipes, meal plans and shopping lists. |
 | [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | NextDNS / Cloudflare Gateway | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Server, Windows | DNS server with blocklists and DoH support. |
 | [Traccar](https://github.com/traccar/traccar) | Commercial GPS tracking services | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>Apache-2.0</sub> | Server | GPS device and vehicle tracking. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Server | Reverse proxy that discovers containers automatically. |
 | [Transmission](https://github.com/transmission/transmission) | µTorrent | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0 / GPL-3.0</sub> | Desktop, Server | Lightweight BitTorrent client. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Self-hosted travel planner with real-time collaboration, bookings, budgets and packing lists. |
 | [Tube Archivist](https://github.com/tubearchivist/tubearchivist) | YouTube Premium (downloads) | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Server | Archive and watch YouTube channels. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Modern CRM. |
 | [Typesense](https://github.com/typesense/typesense) | Algolia | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Server | Typo-tolerant search with Scout support. |
@@ -206,5 +214,6 @@
 | [YunoHost](https://github.com/YunoHost/yunohost) | Synology DSM (apps) | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Bare metal | Operating system that installs apps on your server in one click. |
 | [Zabbix](https://github.com/zabbix/zabbix) | PRTG / SolarWinds | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Enterprise network and server monitoring. |
 | [Zammad](https://github.com/zammad/zammad) | Zendesk | [Communication](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Multichannel customer support system. |
+| [Zerobyte](https://github.com/nicotsx/zerobyte) | Backblaze / cloud backup UIs | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Server, Docker | restic-based backup automation with a web UI for self-hosters. |
 | [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | Philips Hue Bridge / Aqara hub | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-3.0</sub> | Server | Use Zigbee devices without the vendor's hub. |
 | [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Server | Multi-tenant identity management. |

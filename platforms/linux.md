@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-228 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+237 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ChatGPT masaüstü | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>AGPL-3.0</sub> | Masaüstü | Birçok model sağlayıcısını tek arayüzde toplayan istemci. |
 | [Colima](https://github.com/abiosoft/colima) | Docker Desktop | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | macOS, Linux | Minimum ayarla konteyner çalıştırma. |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Midjourney | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Yerel görsel üretimi, düğüm tabanlı. |
+| [Concat](https://github.com/jub0t/Concat) | CapCut | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Android | MCP destekli, çok platformlu video düzenleyici. |
 | [CopyQ](https://github.com/hluk/CopyQ) | Pano yöneticileri | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Gelişmiş pano geçmişi. |
 | [Craft Anything](https://github.com/storytold/craft-anything) | Lovable / Bolt | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Bir sitenin, uygulamanın veya oyunun nasıl çalıştığını inceleyip kodlama ajanıyla benzerini kuran araç (ArtCraft, erken alfa). |
 | [Cryptomator](https://github.com/cryptomator/cryptomator) | Boxcryptor | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Tümü | Bulut klasörlerini istemci tarafında şifreleme. |
@@ -56,6 +57,7 @@
 | [dupeGuru](https://github.com/arsenetar/dupeguru) | Duplicate Cleaner | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Benzer adlı veya içerikli kopya dosyaları bulma. |
 | [Duplicati](https://github.com/duplicati/duplicati) | Acronis | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Web arayüzlü yedekleme. |
 | [Dyad](https://github.com/dyad-sh/dyad) | Lovable / Bolt / v0 | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | 🧩 Open-core · 🔥 Trend<br><sub>Apache-2.0 + Pro</sub> | Masaüstü | Yerel çalışan AI uygulama oluşturucu. |
+| [Edit](https://github.com/microsoft/edit) | nano | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü. |
 | [EffectCraft](https://github.com/storytold/effectcraft) | After Effects | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Hareketli grafik ve compositing aracı (ArtCraft, geliştirme aşamasında). |
 | [Element](https://github.com/element-hq/element-web) | Discord / WhatsApp | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Masaüstü, Mobil | Matrix ağı için şifreli mesajlaşma istemcisi. |
 | [Ente Auth](https://github.com/ente/ente) | Authy / Google Authenticator | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Tümü | 2FA kodları, şifreli bulut yedek. |
@@ -92,6 +94,7 @@
 | [Helium](https://github.com/imputnet/helium) | Google Chrome | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | ungoogled-chromium tabanlı, reklam engelleyici yerleşik, telemetrisiz ve hızlı tarayıcı. |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Ticari AI ajanları | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Deneyimden skill üreten ve kullandıkça gelişen, her modelle çalışan AI ajanı. |
 | [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | Steam (diğer mağazalar) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Epic, GOG ve Amazon oyunları için başlatıcı. |
+| [Hex](https://github.com/anomalyco/hex) | Dragon / Wispr Flow | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Tamamen yerel çalışan sesle yazdırma uygulaması. |
 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | Postman (web) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Web, Masaüstü | REST, GraphQL, WebSocket. |
 | [Hydrogen](https://github.com/hydrogen-music/hydrogen) | Ticari davul makineleri | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü | Davul makinesi ve ritim programlama. |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Descript | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Kendi görüntülerinle ya da tarifle video üretip kare kare düzenlenebilen AI video editörü. |
@@ -107,6 +110,7 @@
 | [kitty](https://github.com/kovidgoyal/kitty) | iTerm2 | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Linux, macOS | GPU hızlandırmalı terminal. |
 | [Kiwix](https://github.com/kiwix) | Wikipedia (çevrimdışı) | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-3.0</sub> | Tümü | Vikipedi'yi internetsiz okumak. |
 | [Kodi](https://github.com/xbmc/xbmc) | Plex istemcisi / Apple TV | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | Tümü | Ev sineması medya merkezi. |
+| [Komi Store](https://github.com/komi-store/komi-store) | Google Play / Obtainium | [Android](../categories/android.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Android, Linux, Windows, macOS | GitHub, Codeberg ve Forgejo sürümlerinden uygulama keşfedip kuran açık kaynak uygulama mağazası. |
 | [Kopia](https://github.com/kopia/kopia) | Backblaze | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Restic'e benzer ama GUI'li. |
 | [KOReader](https://github.com/koreader/koreader) | Kindle okuyucu | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Android, Linux | E-mürekkep cihazlar için PDF ve EPUB okuyucu. |
 | [Krita](https://krita.org) | Photoshop / Procreate | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Android | Dijital çizim ve boyama. |
@@ -117,6 +121,7 @@
 | [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Aseprite | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Aseprite'ın eski açık kaynak fork'u. |
 | [LibreWolf](https://librewolf.net) | Chrome | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>MPL-2.0</sub> | Linux, Windows, macOS | Telemetrisi kapatılmış, gizlilik ayarları sıkılaştırılmış Firefox derlemesi. |
 | [LightCraft](https://github.com/storytold/lightcraft) | Lightroom | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Tahribatsız fotoğraf arşivi ve RAW geliştirme (ArtCraft, geliştirme aşamasında). |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Elle model seçimi | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Donanımını tarayıp yüzlerce model arasından bilgisayarında çalışabilecek olanları gösteren komut satırı aracı. |
 | [LMMS](https://github.com/LMMS/lmms) | FL Studio | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Beat ve müzik üretimi. |
 | [LocalSend](https://github.com/localsend/localsend) | AirDrop | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Tümü | Yerel ağda dosya gönderme. |
 | [Logseq](https://github.com/logseq/logseq) | Roam Research | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Mobil | Outliner yapısında, markdown dosyalarla çalışıyor. |
@@ -154,6 +159,7 @@
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | iMovie | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Kolay kullanımlı video düzenleyici. |
 | [OpenSnitch](https://github.com/evilsocket/opensnitch) | Little Snitch | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Linux | Uygulama bazlı giden bağlantı güvenlik duvarı. |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) | Toon Boom | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>BSD-3</sub> | Linux, Windows, macOS | 2D animasyon (Studio Ghibli'nin kullandığı Toonz'un açık sürümü). |
+| [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | Wispr Flow / Dragon | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Yerel (Parakeet/Whisper) veya kendi anahtarınla bulut modelleri kullanan sesle yazdırma uygulaması. |
 | [Orca](https://github.com/stablyai/orca) | Ticari ajan yöneticileri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Masaüstü | Birden çok kodlama ajanını worktree'lerde yönetme. |
 | [Paseo](https://github.com/getpaseo/paseo) | Ajanlara uzaktan erişim | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Masaüstü, Mobil | Kodlama ajanlarını masaüstü ve telefondan yönetme. |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış PDF okuma, düzenleme, birleştirme ve bölme aracı (ArtCraft, erken alfa). |
@@ -163,6 +169,7 @@
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Aseprite | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Linux, Windows, macOS | Piksel sanatı, perler bead desenleri için de uygun. |
 | [Podman Desktop](https://github.com/podman-desktop/podman-desktop) | Docker Desktop | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Linux, Windows, macOS | Lerd ile aynı Podman tabanı. |
 | [Portmaster](https://github.com/safing/portmaster) | GlassWire / Little Snitch | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows | Uygulama bazlı güvenlik duvarı ve izleyici engelleme. |
+| [Presenton](https://github.com/presenton/presenton) | Gamma / Beautiful.ai | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Docker | Yerel veya bulut modellerle sunum hazırlayan, API'si de olan AI sunum üreticisi. |
 | [Pulsar](https://github.com/pulsar-edit/pulsar) | Sublime Text | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Masaüstü | Atom editörünün topluluk devamı. |
 | [qBittorrent](https://github.com/qbittorrent/qBittorrent) | µTorrent / BitTorrent | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | Masaüstü | Reklamsız BitTorrent istemcisi. |
 | [QGIS](https://github.com/qgis/QGIS) | ArcGIS | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Coğrafi bilgi sistemi. |
@@ -183,6 +190,7 @@
 | [Sioyek](https://github.com/ahrm/sioyek) | Adobe Reader (makale okuma) | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Akademik makale ve kitaplar için PDF okuyucu. |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Obsidian Sync / Roam | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Mobil | Blok tabanlı, kendi sunucunda barındırılabiliyor. |
 | [Sniffnet](https://github.com/GyulyVGC/sniffnet) | GlassWire | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | Masaüstü | Ağ trafiğini grafiklerle izleme. |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Fusion 360 / SolidWorks | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış parametrik 3D CAD uygulaması; masaüstü, web ve otomasyon desteği. |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Ableton Live / Logic Pro | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış dijital ses iş istasyonu (DAW) (ArtCraft, geliştirme aşamasında). |
 | [SourceGit](https://github.com/sourcegit-org/sourcegit) | GitKraken / Fork | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Masaüstü | Git grafik arayüzü. |
 | [Spacedrive](https://github.com/spacedriveapp/spacedrive) | Finder / Google Drive | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Masaüstü | Birden çok cihazdaki dosyaları tek yerden yönetme. |
@@ -210,6 +218,7 @@
 | [VectorCraft](https://github.com/storytold/vectorcraft) | Illustrator | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış vektör çizim aracı (ArtCraft, geliştirme aşamasında). |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Ventoy (önyükleme) | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows | Tek USB'ye birden fazla ISO. |
 | [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | BitLocker (taşınabilir) | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | 📄 Diğer açık<br><sub>Apache-2.0 / TrueCrypt</sub> | Linux, Windows, macOS | Şifreli disk ve konteyner. |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | Conductor / Codex App | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Claude Code, Codex ve diğer kodlama ajanlarına görev dağıtıp paralel çalıştıran kanban panosu. |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, CLI | Microsoft'un açık ses modelleri: 50+ dilde konuşma tanıma ve gerçek zamanlı TTS. |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | Raycast | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | Linux | Raycast eklentileriyle uyumlu başlatıcı. |
 | [VLC](https://www.videolan.org/vlc/) | Kodi dışı oynatıcılar | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | Tümü | Neredeyse her formatı codec kurmadan oynatır. |

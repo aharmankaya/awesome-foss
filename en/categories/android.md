@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-29 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+30 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [HeliBoard](https://github.com/HeliBorg/HeliBoard) | Gboard | OSI<br><sub>GPL-3.0</sub> | Android | Keyboard that never connects to the internet. |
 | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Snapseed / Picsart | OSI<br><sub>Apache-2.0</sub> | Android | Comprehensive image editing tools. |
 | [Infinity for Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | Official Reddit app | OSI<br><sub>AGPL-3.0</sub> | Android | Ad-free Reddit client. |
+| [Komi Store](https://github.com/komi-store/komi-store) | Google Play / Obtainium | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Android, Linux, Windows, macOS | Open-source app store for discovering and installing releases from GitHub, Codeberg and Forgejo. |
 | [Kvaesitso](https://github.com/MM2-0/Kvaesitso) | Niagara Launcher | OSI<br><sub>GPL-3.0</sub> | Android | Search-focused launcher. |
 | [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Nova Launcher | OSI<br><sub>Apache-2.0</sub> | Android | Pixel-style launcher. |
 | [LibreTube](https://github.com/libre-tube/LibreTube) | YouTube | OSI<br><sub>GPL-3.0</sub> | Android | YouTube client powered by Piped. |

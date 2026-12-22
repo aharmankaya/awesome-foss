@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-79 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+86 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Agent provider routing | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Route Claude Code requests to different models. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Agent plugins | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | CLI that installs agent, command, hook and MCP components. |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Desktop automation | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI | Turns apps into CLIs that agents can use. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / paid code indexes | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server, CLI | Pre-indexed code knowledge graph that gives AI agents symbols, call paths and impact analysis over MCP. |
 | [Codex CLI](https://github.com/openai/codex) | Claude Code / Cursor | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI | OpenAI's terminal coding agent. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (cloud) | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>Apache-2.0</sub> | CLI, Server | Web crawling and content extraction for LLMs. |
 | [croc](https://github.com/schollz/croc) | WeTransfer | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | Send encrypted files between two computers. |
@@ -26,6 +27,7 @@
 | [dive](https://github.com/wagoodman/dive) | Docker image analysis tools | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Inspect Docker image layers. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | Convert PDF and office documents to Markdown/JSON. |
 | [dust](https://github.com/bootandy/dust) | du / ncdu | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Shows disk usage as a visual tree. |
+| [Edit](https://github.com/microsoft/edit) | nano | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Simple, mouse-friendly terminal text editor written in Rust by Microsoft. |
 | [ESPHome](https://github.com/esphome/esphome) | Commercial smart home firmware | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>MIT / GPL-3.0</sub> | CLI | Firmware for ESP32 devices written in YAML. |
 | [eza](https://github.com/eza-community/eza) | ls | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>EUPL-1.2</sub> | CLI | ls with icons and git status. |
 | [fastfetch](https://github.com/fastfetch-cli/fastfetch) | neofetch | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Show system information quickly. |
@@ -51,6 +53,7 @@
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Docker Desktop (TUI) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Manage containers from the terminal. |
 | [lazygit](https://github.com/jesseduffield/lazygit) | git CLI / GitKraken | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Visual git in the terminal. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | OpenAI API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI, Server | Inference engine that runs GGUF models on CPU and GPU. |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Picking models by hand | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | CLI that scans your hardware and shows which of hundreds of models will run on it. |
 | [Mailpit](https://github.com/axllent/mailpit) | Mailtrap | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI, Docker | Catch emails locally. |
 | [MarkItDown](https://github.com/microsoft/markitdown) | Adobe PDF Extract API | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | CLI, MCP server | Converts PDF, Office files and images to Markdown for LLMs. |
 | [MemPalace](https://github.com/MemPalace/mempalace) | Agent memory | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI, MCP server | Turns projects and conversations into searchable memory. |
@@ -62,7 +65,10 @@
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Agent workflows | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Agree on a spec with agents before writing code. |
 | [OpenTofu](https://github.com/opentofu/opentofu) | Terraform | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MPL-2.0</sub> | CLI | The open fork of Terraform. |
 | [ouch](https://github.com/ouch-org/ouch) | tar/unzip flags | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Extract and compress archives with a single command. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Paid agent management platforms | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Self-hostable platform for managing AI agents at work with roles, skills and routines. |
+| [Pascal Editor](https://github.com/pascalorg/editor) | Revit / SketchUp | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Browser-first 3D architecture and scan-to-BIM tool with MCP and CLI. |
 | [pi](https://github.com/earendil-works/pi) | Claude Code / Cursor | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Minimal, extensible terminal coding agent and LLM toolkit. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI, VS Code | Multi-model AI coding agent for the terminal, IDE and browser, with MCP, subagents and skills. |
 | [Rclone](https://github.com/rclone/rclone) | MultCloud | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | Manage 70+ cloud providers with a single tool. |
 | [Renovate](https://github.com/renovatebot/renovate) | Dependabot | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | CLI, Server | Dependency update PRs for Composer/npm. |
 | [Restic](https://github.com/restic/restic) | Backblaze / Time Machine | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>BSD-2</sub> | CLI | Encrypted backups that store duplicate data only once. |
@@ -76,6 +82,7 @@
 | [topgrade](https://github.com/topgrade-rs/topgrade) | Package manager GUIs | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | CLI | Update every package manager with a single command. |
 | [Trivy](https://github.com/aquasecurity/trivy) | Snyk | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Container and dependency vulnerability scanning. |
 | [Typst](https://github.com/typst/typst) | LaTeX / Word | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Fast-compiling typesetting system that is easy to learn. |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | Conductor / Codex App | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Kanban board that assigns tasks to Claude Code, Codex and other coding agents and runs them in parallel. |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, CLI | Microsoft's open voice models: speech recognition in 50+ languages and real-time TTS. |
 | [Whisper (faster-whisper)](https://github.com/SYSTRAN/faster-whisper) | Otter.ai / Rev | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Local speech-to-text and subtitles. |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Fast C++ port of the Whisper model that runs on CPU. |

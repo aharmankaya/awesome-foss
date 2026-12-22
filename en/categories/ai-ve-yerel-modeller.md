@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-31 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+33 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ChatGPT interface | OSI<br><sub>MIT</sub> | Web | Multiple providers, agents and MCP. |
 | [LiteLLM](https://github.com/BerriAI/litellm) | OpenRouter (self-host) | 🧩 Open-core<br><sub>MIT</sub> | Server | Puts 100+ models behind a single OpenAI-compatible API. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | OpenAI API | OSI<br><sub>MIT</sub> | CLI, Server | Inference engine that runs GGUF models on CPU and GPU. |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Picking models by hand | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | CLI that scans your hardware and shows which of hundreds of models will run on it. |
 | [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | OSI<br><sub>MIT</sub> | Server | OpenAI-compatible local AI API server. |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai / Fireflies | OSI<br><sub>MIT</sub> | Desktop | Transcribe and summarize meetings on-device. |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT web | OSI<br><sub>MIT</sub> | Web, Desktop | Lightweight chat interface you can self-host. |
@@ -33,6 +34,7 @@
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | NotebookLM | OSI<br><sub>MIT</sub> | Server | Chat with your sources and generate podcasts. |
 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT interface | ⚠️ Restricted<br><sub>Branding-restricted BSD</sub> | Web | Chat interface for Ollama and cloud models. |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Commercial personal AI assistants | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Personal AI assistant that runs on your own computer and works through channels like WhatsApp, Telegram and Slack. |
+| [Presenton](https://github.com/presenton/presenton) | Gamma / Beautiful.ai | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Docker | AI presentation generator with an API that works with local or cloud models. |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | ChatGPT Enterprise (document search) | OSI<br><sub>Apache-2.0</sub> | Server | RAG engine with deep document parsing. |
 | [Vane (formerly Perplexica)](https://github.com/ItzCrazyKns/Vane) | Perplexity | OSI<br><sub>MIT</sub> | Server | AI-powered search engine. |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, CLI | Microsoft's open voice models: speech recognition in 50+ languages and real-time TTS. |

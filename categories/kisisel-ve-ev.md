@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-35 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+36 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [RetroArch](https://github.com/libretro/RetroArch) | Ticari emülatör arayüzleri | OSI<br><sub>GPL-3.0</sub> | Tümü | Birçok emülatörü tek arayüzde toplayan ön uç. |
 | [RustDesk](https://github.com/rustdesk/rustdesk) | TeamViewer / AnyDesk | OSI<br><sub>AGPL-3.0</sub> | Tümü | Uzak masaüstü, kendi sunucunla. |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) | Parsec | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Oyun bilgisayarını yayınlayan düşük gecikmeli akış sunucusu. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Hesap, bütçe ve yatırımları takip eden, topluluk tarafından sürdürülen kişisel finans uygulaması. |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Paprika | ⚠️ Kısıtlı<br><sub>AGPL-3.0 + Commons Clause</sub> | Sunucu | Tarif, yemek planı ve alışveriş listesi. |
 | [Traccar](https://github.com/traccar/traccar) | Ticari GPS takip servisleri | OSI<br><sub>Apache-2.0</sub> | Sunucu | GPS cihaz ve araç takibi. |
 | [wallabag](https://github.com/wallabag/wallabag) | Pocket / Instapaper | OSI<br><sub>MIT</sub> | Sunucu | Sonra okumak için makale kaydetme. |

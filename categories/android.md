@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-29 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+30 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [HeliBoard](https://github.com/HeliBorg/HeliBoard) | Gboard | OSI<br><sub>GPL-3.0</sub> | Android | İnternete bağlanmayan klavye. |
 | [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | Snapseed / Picsart | OSI<br><sub>Apache-2.0</sub> | Android | Kapsamlı resim düzenleme araçları. |
 | [Infinity for Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | Resmi Reddit uygulaması | OSI<br><sub>AGPL-3.0</sub> | Android | Reklamsız Reddit istemcisi. |
+| [Komi Store](https://github.com/komi-store/komi-store) | Google Play / Obtainium | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Android, Linux, Windows, macOS | GitHub, Codeberg ve Forgejo sürümlerinden uygulama keşfedip kuran açık kaynak uygulama mağazası. |
 | [Kvaesitso](https://github.com/MM2-0/Kvaesitso) | Niagara Launcher | OSI<br><sub>GPL-3.0</sub> | Android | Arama odaklı başlatıcı. |
 | [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Nova Launcher | OSI<br><sub>Apache-2.0</sub> | Android | Pixel tarzı başlatıcı. |
 | [LibreTube](https://github.com/libre-tube/LibreTube) | YouTube | OSI<br><sub>GPL-3.0</sub> | Android | Piped altyapılı YouTube istemcisi. |

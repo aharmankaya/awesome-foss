@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-40 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+43 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -14,11 +14,13 @@
 | [Buzz](https://github.com/chidiwilliams/buzz) | Otter.ai / MacWhisper | OSI<br><sub>MIT</sub> | Desktop | Local audio transcription with Whisper. |
 | [Cap](https://github.com/CapSoftware/Cap) | Loom | OSI<br><sub>AGPL-3.0</sub> | Desktop | Screen recording with a shareable link. |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | ElevenLabs | OSI · 🔥 Trending<br><sub>MIT</sub> | Server | Local text-to-speech model with voice cloning. |
+| [Concat](https://github.com/jub0t/Concat) | CapCut | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Android | Cross-platform video editor with MCP support. |
 | [EffectCraft](https://github.com/storytold/effectcraft) | After Effects | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Motion graphics and compositing tool (ArtCraft, in development). |
 | [FilmCraft](https://github.com/storytold/filmcraft) | Premiere Pro / DaVinci Resolve | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS | Nonlinear video editor written from scratch in Rust (ArtCraft, in development). |
 | [Glaxnimate](https://glaxnimate.org) | After Effects (Lottie) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Vector animation, a KDE project. |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | Video converters | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Video compression and conversion. |
 | [Handy](https://github.com/cjpais/Handy) | Wispr Flow | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Local dictation with a shortcut, in any app. |
+| [Hex](https://github.com/anomalyco/hex) | Dragon / Wispr Flow | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Fully local voice dictation app. |
 | [Hydrogen](https://github.com/hydrogen-music/hydrogen) | Commercial drum machines | OSI<br><sub>GPL-2.0</sub> | Desktop | Drum machine and rhythm programming. |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Descript | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | AI video editor that builds videos from your footage or a prompt and lets you edit them frame by frame. |
 | [Kdenlive](https://kdenlive.org) | Premiere Pro | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | KDE's video editor with proxy editing and GPU acceleration. |
@@ -34,6 +36,7 @@
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Linux, Windows, macOS | Timeline-based video editor that runs in the browser and on desktop. |
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | iMovie | OSI<br><sub>GPL-3.0</sub> | Desktop | Easy-to-use video editor. |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) | Toon Boom | OSI<br><sub>BSD-3</sub> | Linux, Windows, macOS | 2D animation (the open version of Toonz, used by Studio Ghibli). |
+| [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | Wispr Flow / Dragon | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, Windows, macOS | Voice dictation app using local (Parakeet/Whisper) or bring-your-own-key cloud models. |
 | [Recordly](https://github.com/webadderallorg/Recordly) | Screen Studio | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Desktop | Record demo videos with automatic zoom. |
 | [Shotcut](https://github.com/mltframework/shotcut) | CapCut / iMovie | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Simple and fast video editing. |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Ableton Live / Logic Pro | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Digital audio workstation (DAW) written in Rust (ArtCraft, in development). |
