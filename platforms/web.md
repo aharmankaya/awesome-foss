@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-95 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+97 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [AniCraft](https://github.com/storytold/anicraft) | Adobe Animate | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | 2D vektör animasyon editörü (ArtCraft, erken alfa). |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Unity WebGL | [Oyun Geliştirme](../categories/oyun-gelistirme.md) | OSI<br><sub>Apache-2.0</sub> | Web | Tarayıcı için 3D motor. |
 | [Baserow](https://github.com/baserow/baserow) | Airtable | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | Veritabanını tablo arayüzüyle kullanma. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Dosyaları sunucuya yüklemeden tarayıcıda çalışan, birleştirme, bölme, sıkıştırma ve dönüştürme gibi onlarca araç içeren PDF araç seti. |
 | [Blockbench](https://github.com/JannisX11/blockbench) | Maya (low-poly) | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Low-poly ve voxel model, oyun asset'leri için. |
 | [BookStack](https://github.com/BookStackApp/BookStack) | Confluence | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Kitap, bölüm ve sayfa yapısında wiki. |
 | [CADCraft](https://github.com/storytold/cadcraft) | AutoCAD | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış teknik çizim ve CAD uygulaması (ArtCraft, geliştirme aşamasında). |
@@ -21,6 +22,7 @@
 | [Craft Anything](https://github.com/storytold/craft-anything) | Lovable / Bolt | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Bir sitenin, uygulamanın veya oyunun nasıl çalıştığını inceleyip kodlama ajanıyla benzerini kuran araç (ArtCraft, erken alfa). |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu, Web | Sunucunun içeriği göremediği şifreli ofis paketi. |
 | [DbGate](https://github.com/dbgate/dbgate) | TablePlus | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Masaüstü, Web | SQL ve NoSQL veritabanı istemcisi. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu. |
 | [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında). |
 | [DesignCraft](https://github.com/storytold/designcraft) | InDesign | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Sayfa düzeni ve masaüstü yayıncılık editörü (ArtCraft, geliştirme aşamasında). |
 | [Docmost](https://github.com/docmost/docmost) | Confluence | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Ekip wikisi. |
@@ -56,7 +58,7 @@
 | [Memos](https://github.com/usememos/memos) | Google Keep / X | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Tweet gibi hızlı not. |
 | [Mermaid](https://github.com/mermaid-js/mermaid) | Lucidchart (kodla) | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Metinden diyagram üretme. |
 | [miniPaint](https://github.com/viliusle/miniPaint) | Photopea | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MIT</sub> | Web | Tarayıcıda çalışan resim editörü. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Sosyal medya planlama. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Sosyal medya planlama. |
 | [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) | Lucidchart AI | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Web, MCP sunucusu | Sohbet ederek draw.io diyagramı çizme. |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT web | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | Web, Masaüstü | Hafif, kendin barındırabileceğin sohbet arayüzü. |
 | [NocoBase](https://github.com/nocobase/nocobase) | Retool / Airtable | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Eklenti tabanlı no-code platform. |

@@ -21,6 +21,7 @@
 | [Baby Buddy](https://github.com/babybuddy/babybuddy) | Huckleberry | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>BSD-2</sub> | Sunucu | Bebek uyku, beslenme ve bez takibi. |
 | [Backrest](https://github.com/garethgeorge/backrest) | Backblaze uygulaması | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | Restic için web arayüzü ve zamanlayıcı. |
 | [Bagisto](https://github.com/bagisto/bagisto) | Shopify | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | E-ticaret platformu. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Dosyaları sunucuya yüklemeden tarayıcıda çalışan, birleştirme, bölme, sıkıştırma ve dönüştürme gibi onlarca araç içeren PDF araç seti. |
 | [Beszel](https://github.com/henrygd/beszel) | Datadog (basit) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Hafif sunucu ve Docker izleme. |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | Zoom (eğitim) | [İletişim](../categories/iletisim.md) | OSI<br><sub>LGPL-3.0</sub> | Sunucu | Çevrimiçi ders ve toplantı sistemi. |
 | [Budibase](https://github.com/Budibase/budibase) | Retool / PowerApps | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>GPL-3.0 + BSL (pro)</sub> | Sunucu | Düşük kodlu iş uygulamaları. |
@@ -42,6 +43,7 @@
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu, Web | Sunucunun içeriği göremediği şifreli ofis paketi. |
 | [Dashy](https://github.com/lissy93/dashy) | Start.me | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Durum kontrollü kişisel pano. |
 | [Dawarich](https://github.com/Freika/dawarich) | Google Zaman Çizelgesi | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Konum geçmişini kaydedip haritada gösterme. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | MySQL, PostgreSQL, SQLite, Redis, MongoDB dahil 100+ veritabanını destekleyen hafif veritabanı istemcisi; yerleşik AI ve MCP sunucusu. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ChatGPT Deep Research | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Sunucu, Docker | Araştırma, kod yazma ve içerik üretimi için uzun soluklu ajan sistemi. |
 | [Dify](https://github.com/langgenius/dify) | Zapier AI / Voiceflow | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | ⚠️ Kısıtlı<br><sub>Dify Open Source (Apache + ek şart)</sub> | Sunucu | Görsel AI ajan ve RAG akışları. |
 | [Directus](https://github.com/directus/directus) | Contentful | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Sunucu | Var olan SQL veritabanına anında API ve panel. |
@@ -148,7 +150,6 @@
 | [Pelican Panel](https://github.com/pelican/panel) | Ticari oyun sunucu panelleri | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Oyun sunucusu yönetim paneli. |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | Google Photos | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | AI etiketlemeli foto arşivi. |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | NextDNS | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>EUPL-1.2</sub> | Sunucu | Ağ genelinde reklam ve izleyici engelleme. |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat) | YouTube Premium (indirme) | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kanalları otomatik indirip medya sunucusuna aktarma. |
 | [Plausible CE](https://github.com/plausible/analytics) | Google Analytics | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Hafif analitik. |
 | [Pocket ID](https://github.com/pocket-id/pocket-id) | Auth0 (basit) | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>BSD-2</sub> | Sunucu | Passkey ile giriş yapan sade OIDC sağlayıcı. |
 | [PocketBase](https://ganigeorgiev.com/pocketbase/pocketbase) | Firebase | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | Sunucu | Tek dosyada backend (SQLite). |
@@ -165,7 +166,7 @@
 | [Saleor](https://github.com/saleor/saleor) | Shopify Plus | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>BSD-3</sub> | Sunucu | GraphQL tabanlı e-ticaret. |
 | [Seafile](https://github.com/haiwen/seafile) | Dropbox | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu + istemciler | Hızlı senkronizasyon. |
 | [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | AWS S3 | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Ölçeklenebilir dosya ve nesne depolama. |
-| [Shlink](https://github.com/shlinkio/shlink) | Bitly | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
+| [Shlink](https://github.com/getshlink/shlink) | Bitly | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | OpenTelemetry tabanlı log, metrik, trace. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu, Docker | Web sitesi erişilebilirliğini, yanıt sürelerini, TLS sertifikalarını ve alan adı sürelerini izler. |
 | [SnappyMail](https://github.com/the-djmaze/snappymail) | Gmail web arayüzü | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Hızlı ve hafif web e-posta istemcisi. |
@@ -177,7 +178,6 @@
 | [Strix](https://github.com/usestrix/strix) | Ticari pentest servisleri | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI, Docker | Uygulamandaki açıkları bulup doğrulayan AI sızma testi aracı. |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Postgres + auth + storage + realtime. |
 | [Synapse](https://github.com/element-hq/synapse) | Discord / WhatsApp | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kendi Matrix sunucunu kurmak için referans sunucu. |
-| [Tabby (TabbyML)](https://github.com/TabbyML/tabby) | GitHub Copilot (sunucu) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Kendi sunucunda kod tamamlama. |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Paprika | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | ⚠️ Kısıtlı<br><sub>AGPL-3.0 + Commons Clause</sub> | Sunucu | Tarif, yemek planı ve alışveriş listesi. |
 | [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | NextDNS / Cloudflare Gateway | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu, Windows | Engelleme listeli, DoH destekli DNS sunucusu. |
 | [Traccar](https://github.com/traccar/traccar) | Ticari GPS takip servisleri | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | GPS cihaz ve araç takibi. |

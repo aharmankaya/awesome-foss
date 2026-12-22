@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-31 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+30 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,6 @@
 | [digiKam](https://www.digikam.org) | Lightroom Classic (katalog) | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Büyük foto kütüphanesi yönetimi. |
 | [FigCraft](https://github.com/storytold/figcraft) | Figma | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Arayüz tasarımı ve prototipleme (ArtCraft, erken alfa). |
 | [FontForge](https://github.com/fontforge/fontforge) | Glyphs / FontLab | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Yazı tipi tasarımı ve düzenleme. |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Midjourney | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Ayarsız yerel görsel üretimi. |
 | [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Fusion 360 / SolidWorks | OSI<br><sub>LGPL-2.1</sub> | Linux, Windows, macOS | Parametrik 3D CAD, 1.0 sürümüyle olgunlaştı. |
 | [GIMP 3](https://www.gimp.org) | Photoshop | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Fotoğraf düzenleme. |
 | [Graphite](https://github.com/GraphiteEditor/Graphite) | Photoshop / Illustrator | OSI<br><sub>Apache-2.0</sub> | Web | Düğüm tabanlı, prosedürel 2D grafik editörü. |

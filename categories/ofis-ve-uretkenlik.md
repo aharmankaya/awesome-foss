@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-68 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+70 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [Apache Superset](https://github.com/apache/superset) | Tableau / Looker | OSI<br><sub>Apache-2.0</sub> | Sunucu | Veri keşfi ve görselleştirme platformu. |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Notion | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Mobil | Rust + Flutter. Kendi sunucunda en stabil Notion alternatifi. |
 | [Baserow](https://github.com/baserow/baserow) | Airtable | 🧩 Open-core<br><sub>MIT</sub> | Web | Veritabanını tablo arayüzüyle kullanma. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Dosyaları sunucuya yüklemeden tarayıcıda çalışan, birleştirme, bölme, sıkıştırma ve dönüştürme gibi onlarca araç içeren PDF araç seti. |
 | [BookStack](https://github.com/BookStackApp/BookStack) | Confluence | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Kitap, bölüm ve sayfa yapısında wiki. |
 | [Cal.diy (eski Cal.com reposu)](https://github.com/calcom/cal.diy) | Calendly | OSI<br><sub>MIT</sub> | Web | Toplantı randevusu planlama. |
 | [Calibre](https://github.com/kovidgoyal/calibre) | Kindle uygulaması | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | E-kitap kütüphanesi ve format dönüştürme. |
@@ -24,6 +25,7 @@
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diyagram çizimi. |
 | [Etherpad](https://github.com/ether/etherpad) | Google Docs (basit) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Gerçek zamanlı ortak metin düzenleyici. |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro (çizim) | OSI<br><sub>MIT</sub> | Web | El çizimi tarzı whiteboard. |
+| [Filee](https://github.com/KnifeLemon/Filee) | CloudConvert / online dönüştürücüler | OSI · 🔥 Trend<br><sub>MIT</sub> | Windows, macOS, Linux | Görsel, PDF, Office, video, ses, e-kitap ve arşiv dahil 300+ biçimi dosya yüklemeden, çevrimdışı dönüştüren masaüstü uygulaması. |
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | OSI<br><sub>GPL-3.0</sub> | Linux | Sade ve şık e-kitap okuyucu. |
 | [Formbricks](https://github.com/formbricks/formbricks) | Typeform / Google Forms | 🧩 Open-core<br><sub>AGPL-3.0</sub> | Web | Anket ve form. |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | Feedly | OSI<br><sub>AGPL-3.0</sub> | Web | RSS okuyucu. |

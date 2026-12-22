@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-68 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+70 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [Apache Superset](https://github.com/apache/superset) | Tableau / Looker | OSI<br><sub>Apache-2.0</sub> | Server | Data exploration and visualization platform. |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Notion | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Mobile | Rust + Flutter. The most stable self-hosted Notion alternative. |
 | [Baserow](https://github.com/baserow/baserow) | Airtable | 🧩 Open-core<br><sub>MIT</sub> | Web | Use a database through a spreadsheet interface. |
+| [BentoPDF](https://github.com/alam00000/bentopdf) | iLovePDF / Adobe Acrobat | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Privacy-first PDF toolkit that runs in the browser without uploading files: merge, split, compress, convert and dozens more tools. |
 | [BookStack](https://github.com/BookStackApp/BookStack) | Confluence | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Wiki organized into books, chapters and pages. |
 | [Cal.diy (former Cal.com repo)](https://github.com/calcom/cal.diy) | Calendly | OSI<br><sub>MIT</sub> | Web | Meeting scheduling. |
 | [Calibre](https://github.com/kovidgoyal/calibre) | Kindle app | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | E-book library and format conversion. |
@@ -24,6 +25,7 @@
 | [draw.io](https://github.com/jgraph/drawio-desktop) | Visio / Lucidchart | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Web | Diagramming. |
 | [Etherpad](https://github.com/ether/etherpad) | Google Docs (simple) | OSI<br><sub>Apache-2.0</sub> | Server | Real-time collaborative text editor. |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro (drawing) | OSI<br><sub>MIT</sub> | Web | Hand-drawn style whiteboard. |
+| [Filee](https://github.com/KnifeLemon/Filee) | CloudConvert / online converters | OSI · 🔥 Trending<br><sub>MIT</sub> | Windows, macOS, Linux | Desktop app that converts 300+ formats (images, PDF, Office, video, audio, e-books, archives) offline, without uploading anything. |
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | OSI<br><sub>GPL-3.0</sub> | Linux | Clean and elegant e-book reader. |
 | [Formbricks](https://github.com/formbricks/formbricks) | Typeform / Google Forms | 🧩 Open-core<br><sub>AGPL-3.0</sub> | Web | Surveys and forms. |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | Feedly | OSI<br><sub>AGPL-3.0</sub> | Web | RSS reader. |

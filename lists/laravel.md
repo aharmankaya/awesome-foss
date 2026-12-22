@@ -22,7 +22,7 @@ Kaynak kodu Laravel olan, kendin barındırabileceğin ve inceleyip katkı vereb
 | [LinkAce](https://github.com/Kovah/LinkAce) | Raindrop.io | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI · 🟥 Laravel<br><sub>GPL-3.0</sub> | Sunucu | Arşivlemeli yer imi yöneticisi. |
 | [LinkStack](https://github.com/LinkStackOrg/LinkStack) | Linktree | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Biyografi link sayfası. |
 | [Lychee](https://github.com/LycheeOrg/Lychee) | Google Photos albümleri | [Medya Sunucu](../categories/medya-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | Fotoğraf albümü yönetimi ve paylaşımı. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Sosyal medya planlama. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [İletişim](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Sosyal medya planlama. |
 | [Monica](https://github.com/monicahq/monica) | Kişisel CRM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Kişiler, doğum günleri, notlar. |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Kod yazmadan form oluşturma. |
 | [Pelican Panel](https://github.com/pelican/panel) | Ticari oyun sunucu panelleri | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Oyun sunucusu yönetim paneli. |

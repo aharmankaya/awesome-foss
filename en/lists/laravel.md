@@ -22,7 +22,7 @@
 | [LinkAce](https://github.com/Kovah/LinkAce) | Raindrop.io | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🟥 Laravel<br><sub>GPL-3.0</sub> | Server | Bookmark manager with archiving. |
 | [LinkStack](https://github.com/LinkStackOrg/LinkStack) | Linktree | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Link-in-bio page. |
 | [Lychee](https://github.com/LycheeOrg/Lychee) | Google Photos albums | [Media Servers](../categories/medya-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | Photo album management and sharing. |
-| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Web | Social media scheduling. |
+| [Mixpost](https://github.com/inovector/mixpost) | Buffer | [Communication](../categories/iletisim.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Web | Social media scheduling. |
 | [Monica](https://github.com/monicahq/monica) | Personal CRM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Contacts, birthdays and notes. |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Build forms without code. |
 | [Pelican Panel](https://github.com/pelican/panel) | Commercial game server panels | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Game server management panel. |

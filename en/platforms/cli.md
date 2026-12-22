@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-77 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+79 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [Codex CLI](https://github.com/openai/codex) | Claude Code / Cursor | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI | OpenAI's terminal coding agent. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (cloud) | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>Apache-2.0</sub> | CLI, Server | Web crawling and content extraction for LLMs. |
 | [croc](https://github.com/schollz/croc) | WeTransfer | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | Send encrypted files between two computers. |
+| [dbx](https://github.com/t8y2/dbx) | TablePlus / DataGrip | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Windows, macOS, Linux, Web, Docker, CLI | Lightweight client for 100+ databases including MySQL, PostgreSQL, SQLite, Redis and MongoDB; built-in AI and MCP server. |
 | [delta](https://github.com/dandavison/delta) | Beyond Compare (terminal) | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Syntax-highlighting viewer for git diff. |
 | [dive](https://github.com/wagoodman/dive) | Docker image analysis tools | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Inspect Docker image layers. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | Convert PDF and office documents to Markdown/JSON. |
@@ -78,6 +79,7 @@
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Linux, CLI | Microsoft's open voice models: speech recognition in 50+ languages and real-time TTS. |
 | [Whisper (faster-whisper)](https://github.com/SYSTRAN/faster-whisper) | Otter.ai / Rev | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Local speech-to-text and subtitles. |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Fast C++ port of the Whisper model that runs on CPU. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | CLI + TUI that traces any process, port, container or file back to what started it ("why is this running?"). |
 | [yazi](https://github.com/sxyazi/yazi) | Dolphin (terminal) | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Fast file manager with previews. |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | YouTube Premium (downloads) | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>Unlicense</sub> | CLI | Download video and audio. |
 | [Zellij](https://github.com/zellij-org/zellij) | tmux | [Linux and Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Terminal workspace with panes and plugins out of the box. |

@@ -17,7 +17,7 @@
 | [caveman](https://github.com/JuliusBrussee/caveman) | Token costs | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Repo, CLI | Shortens agent replies to cut token usage. |
 | [CC Switch](https://github.com/farion1231/cc-switch) | Agent configuration tools | OSI · 🔥 Trending<br><sub>MIT</sub> | Desktop | Switch Claude Code, Codex and OpenCode provider settings in one place. |
 | [ChatGPTBox](https://github.com/ChatGPTBox-dev/chatGPTBox) | Sider / Monica | OSI<br><sub>MIT</sub> | Browser extension | AI assistant on every page, with many providers. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Commercial browser agents | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | MCP server | Page debugging for agents through Chrome DevTools. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Commercial browser agents | OSI · 🔥 Trending<br><sub>BSD-3-Clause</sub> | MCP server | Page debugging for agents through Chrome DevTools. |
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Agent provider routing | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Route Claude Code requests to different models. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Agent plugins | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | CLI that installs agent, command, hook and MCP components. |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | Agent memory | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Repo | Persistent context across sessions. |

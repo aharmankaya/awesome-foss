@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-34 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+35 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | [Moonlight](https://github.com/moonlight-stream/moonlight-qt) | Parsec | OSI<br><sub>GPL-3.0</sub> | Tümü | Sunshine yayınına bağlanan istemci. |
 | [Node-RED](https://github.com/node-red/node-red) | IFTTT | OSI<br><sub>Apache-2.0</sub> | Sunucu | Akış tabanlı otomasyon ve IoT. |
 | [openHAB](https://github.com/openhab/openhab-core) | SmartThings | OSI<br><sub>EPL-2.0</sub> | Sunucu | Üretici bağımsız akıllı ev platformu. |
+| [OpenLogi](https://github.com/AprilNEA/OpenLogi) | Logitech Options+ | OSI · 🔥 Trend<br><sub>Apache-2.0 / MIT</sub> | Windows, macOS, Linux | Logitech fare ve klavyelerde tuş atama, DPI ve SmartShift ayarlarını HID++ üzerinden yapan, hesapsız ve telemetrisiz Rust uygulaması. |
 | [Organic Maps](https://organicmaps.app) | Google Maps (çevrimdışı) | OSI<br><sub>Apache-2.0</sub> | Android, iOS | Çevrimdışı harita, kamp ve yürüyüş için. |
 | [OsmAnd](https://github.com/osmandapp/OsmAnd) | Google Maps (detaylı) | OSI<br><sub>GPL-3.0</sub> | Android, iOS | Topoğrafya ve rota kaydı. |
 | [RetroArch](https://github.com/libretro/RetroArch) | Ticari emülatör arayüzleri | OSI<br><sub>GPL-3.0</sub> | Tümü | Birçok emülatörü tek arayüzde toplayan ön uç. |

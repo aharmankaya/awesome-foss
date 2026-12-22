@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-39 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+41 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,8 @@
 | [Ulauncher](https://github.com/Ulauncher/Ulauncher) | Alfred / Raycast | OSI<br><sub>GPL-3.0</sub> | Linux | Uygulama başlatıcı. |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Ventoy (önyükleme) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows | Tek USB'ye birden fazla ISO. |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | Raycast | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | Linux | Raycast eklentileriyle uyumlu başlatıcı. |
+| [WinBoat](https://github.com/winboat-org/winboat) | Parallels / CrossOver | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux | Windows uygulamalarını konteynerdeki bir Windows üzerinden Linux masaüstüne pencere olarak entegre eden araç. |
+| [witr](https://github.com/pranshuparmar/witr) | ps / lsof / netstat | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, macOS, Windows, CLI | Bir sürecin, portun, konteynerin veya dosyanın neyin tarafından başlatıldığını geriye doğru izleyen CLI + TUI aracı ("why is this running?"). |
 | [yazi](https://github.com/sxyazi/yazi) | Dolphin (terminal) | OSI<br><sub>MIT</sub> | CLI | Önizlemeli hızlı dosya yöneticisi. |
 | [Zellij](https://github.com/zellij-org/zellij) | tmux | OSI<br><sub>MIT</sub> | CLI | Paneli ve eklentisi hazır terminal çalışma alanı. |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | cd | OSI<br><sub>MIT</sub> | CLI | Sık gidilen klasöre kısmi isimle atlama. |

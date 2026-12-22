@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-42 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+43 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [Firefox](https://www.mozilla.org/firefox/) | Chrome | OSI<br><sub>MPL-2.0</sub> | All | Gecko-based browser with strong extension support. |
 | [Firezone](https://github.com/firezone/firezone) | Tailscale / Zscaler | OSI<br><sub>Apache-2.0</sub> | Server, All | WireGuard-based zero trust access. |
 | [Headscale](https://github.com/juanfont/headscale) | Tailscale | OSI<br><sub>BSD-3</sub> | Server | Run the Tailscale control server yourself. |
+| [Helium](https://github.com/imputnet/helium) | Google Chrome | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | Fast, private browser based on ungoogled-chromium, with a built-in ad blocker and no telemetry. |
 | [Infisical](https://github.com/Infisical/infisical) | Doppler / Vault | 🧩 Open-core<br><sub>MIT</sub> | Server | .env and secret management. |
 | [KeePassDX](https://github.com/Kunzisoft/KeePassDX) | 1Password (Android) | OSI<br><sub>GPL-3.0</sub> | Android | Opens KeePass files on Android. |
 | [KeePassXC](https://github.com/keepassxreboot/keepassxc) | 1Password (offline) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Encrypted vault in a single file. |

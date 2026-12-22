@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-26 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+25 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | [Navidrome](https://github.com/navidrome/navidrome) | Spotify (kendi arşivin) | OSI<br><sub>GPL-3.0</sub> | Sunucu | Müzik sunucusu, Subsonic uyumlu. |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | YouTube | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Federe video barındırma platformu. |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | Google Photos | OSI<br><sub>AGPL-3.0</sub> | Sunucu | AI etiketlemeli foto arşivi. |
-| [Pinchflat](https://github.com/kieraneglin/pinchflat) | YouTube Premium (indirme) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kanalları otomatik indirip medya sunucusuna aktarma. |
 | [qBittorrent](https://github.com/qbittorrent/qBittorrent) | µTorrent / BitTorrent | OSI<br><sub>GPL-2.0</sub> | Masaüstü | Reklamsız BitTorrent istemcisi. |
 | [Seal](https://github.com/JunkFood02/Seal) | 4K Video Downloader | OSI<br><sub>GPL-3.0</sub> | Android | yt-dlp için Android arayüzü. |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | iTunes / MusicBee | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Yerel müzik koleksiyonu için oynatıcı. |

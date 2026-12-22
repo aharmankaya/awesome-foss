@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-42 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+43 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [Firefox](https://www.mozilla.org/firefox/) | Chrome | OSI<br><sub>MPL-2.0</sub> | Tümü | Gecko motorlu, eklenti desteği güçlü tarayıcı. |
 | [Firezone](https://github.com/firezone/firezone) | Tailscale / Zscaler | OSI<br><sub>Apache-2.0</sub> | Sunucu, Tümü | WireGuard tabanlı sıfır güven erişim. |
 | [Headscale](https://github.com/juanfont/headscale) | Tailscale | OSI<br><sub>BSD-3</sub> | Sunucu | Tailscale kontrol sunucusunu kendin çalıştırıyorsun. |
+| [Helium](https://github.com/imputnet/helium) | Google Chrome | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | Windows, macOS, Linux | ungoogled-chromium tabanlı, reklam engelleyici yerleşik, telemetrisiz ve hızlı tarayıcı. |
 | [Infisical](https://github.com/Infisical/infisical) | Doppler / Vault | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | .env ve gizli anahtar yönetimi. |
 | [KeePassDX](https://github.com/Kunzisoft/KeePassDX) | 1Password (Android) | OSI<br><sub>GPL-3.0</sub> | Android | KeePass dosyalarını Android'de açıyor. |
 | [KeePassXC](https://github.com/keepassxreboot/keepassxc) | 1Password (çevrimdışı) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Tek dosyada şifreli kasa. |
