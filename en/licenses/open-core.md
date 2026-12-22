@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. 27 tools.
+Projects with an OSI-licensed core and some folders or files (enterprise/premium) under a commercial license. The self-hosted community edition is free to use. 28 tools.
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Projects with an OSI-licensed core and some folders or files (enterprise/premium
 | [PostHog](https://github.com/PostHog/posthog) | Mixpanel / Hotjar | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | Product analytics, session recording and A/B testing. |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Slack | [Communication](../categories/iletisim.md) | 🧩 Open-core<br><sub>MIT</sub> | Web, Desktop, Mobile | Team chat with omnichannel support. |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | OpenTelemetry-based logs, metrics and traces. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | Platform that turns company workflows into background AI agents, with 280+ integrations. |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Server | All-in-one mail server written in Rust. |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | Merge, split, OCR and sign PDFs. |
 | [Strapi](https://github.com/strapi/strapi) | Contentful | [Developer Tools](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>MIT</sub> | Server | Headless CMS. |

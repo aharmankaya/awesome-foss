@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-24 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+25 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -30,3 +30,4 @@
 | [Syncthing](https://github.com/syncthing/syncthing) | Dropbox (sync only) | OSI<br><sub>MPL-2.0</sub> | All | Serverless, device-to-device sync. |
 | [Vorta](https://github.com/borgbase/vorta) | Time Machine | OSI<br><sub>GPL-3.0</sub> | Linux, macOS | Desktop interface for BorgBackup. |
 | [Warpinator](https://github.com/linuxmint/warpinator) | AirDrop | OSI<br><sub>GPL-3.0</sub> | Linux | Send files over the local network. |
+| [Zerobyte](https://github.com/nicotsx/zerobyte) | Backblaze / cloud backup UIs | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Server, Docker | restic-based backup automation with a web UI for self-hosters. |

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-31 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+33 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | ChatGPT arayüzü | OSI<br><sub>MIT</sub> | Web | Çoklu sağlayıcı, ajanlar, MCP. |
 | [LiteLLM](https://github.com/BerriAI/litellm) | OpenRouter (self-host) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | 100'den fazla modeli tek OpenAI uyumlu API'de toplama. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | OpenAI API | OSI<br><sub>MIT</sub> | CLI, Sunucu | GGUF modelleri CPU ve GPU'da çalıştıran çıkarım motoru. |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Elle model seçimi | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Donanımını tarayıp yüzlerce model arasından bilgisayarında çalışabilecek olanları gösteren komut satırı aracı. |
 | [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | OSI<br><sub>MIT</sub> | Sunucu | OpenAI uyumlu yerel AI API sunucusu. |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai / Fireflies | OSI<br><sub>MIT</sub> | Masaüstü | Toplantıları cihazda yazıya döküp özetleme. |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT web | OSI<br><sub>MIT</sub> | Web, Masaüstü | Hafif, kendin barındırabileceğin sohbet arayüzü. |
@@ -33,6 +34,7 @@
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | NotebookLM | OSI<br><sub>MIT</sub> | Sunucu | Kaynaklarınla sohbet ve podcast üretimi. |
 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT arayüzü | ⚠️ Kısıtlı<br><sub>Marka kısıtlı BSD</sub> | Web | Ollama ve bulut modelleri için sohbet arayüzü. |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Ticari kişisel AI asistanları | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Kendi bilgisayarında çalışıp WhatsApp, Telegram ve Slack gibi kanallardan iş yapan kişisel AI asistanı. |
+| [Presenton](https://github.com/presenton/presenton) | Gamma / Beautiful.ai | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Docker | Yerel veya bulut modellerle sunum hazırlayan, API'si de olan AI sunum üreticisi. |
 | [RAGFlow](https://github.com/infiniflow/ragflow) | ChatGPT Enterprise (belge arama) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Derin belge ayrıştırmalı RAG motoru. |
 | [Vane (eski adı Perplexica)](https://github.com/ItzCrazyKns/Vane) | Perplexity | OSI<br><sub>MIT</sub> | Sunucu | AI destekli arama motoru. |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, CLI | Microsoft'un açık ses modelleri: 50+ dilde konuşma tanıma ve gerçek zamanlı TTS. |

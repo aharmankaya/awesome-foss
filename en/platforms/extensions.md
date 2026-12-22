@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-61 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+64 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [claude-mem](https://github.com/thedotmack/claude-mem) | Agent memory | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Repo | Persistent context across sessions. |
 | [Cline](https://github.com/cline/cline) | Cursor (agent) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | VS Code | In-editor coding agent. |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Sourcegraph | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | MCP server that keeps a codebase in a local knowledge graph. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / paid code indexes | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server, CLI | Pre-indexed code knowledge graph that gives AI agents symbols, call paths and impact analysis over MCP. |
 | [context-mode](https://github.com/mksglu/context-mode) | Token costs | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | ⚠️ Restricted · 🔥 Trending<br><sub>Elastic License 2.0</sub> | Repo | Plugin that keeps tool output out of the agent's context. |
 | [Context7](https://github.com/upstash/context7) | Commercial documentation tools | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | Fetches up-to-date library docs for agents. |
 | [Continue](https://github.com/continuedev/continue) | GitHub Copilot | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | VS Code, JetBrains | Code completion with local models. |
@@ -53,8 +54,10 @@
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | File-based, persistent planning for long tasks. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Commercial browser agents | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | MCP server | Browser control for agents through Playwright. |
 | [PM Skills](https://github.com/phuryn/pm-skills) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Discovery, strategy and PRD skills for product management. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Skill pack that steers AI coding agents toward the smallest complete change. |
 | [Privacy Badger](https://github.com/EFForg/privacybadger) | Ghostery | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Browser extension | Extension that learns trackers from their behavior and blocks them. |
 | [ProxyAI](https://github.com/carlrobertoh/ProxyAI) | JetBrains AI Assistant | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI<br><sub>Apache-2.0</sub> | JetBrains | JetBrains plugin that supports local and cloud models. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | [Developer Tools](../categories/gelistirici-araclari.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI, VS Code | Multi-model AI coding agent for the terminal, IDE and browser, with MCP, subagents and skills. |
 | [REA](https://github.com/morluto/rea) | IDA Pro / Binary Ninja (with agents) | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | Reverse engineering of binaries, apps and web pages with agents. |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Agent skills | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Scientific research skills for biology, chemistry and data science. |
 | [Serena](https://github.com/oraios/serena) | Cursor (code understanding) | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>GPL-3.0 / MIT</sub> | MCP server | LSP-based semantic code search and editing. |

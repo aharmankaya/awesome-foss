@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-97 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+106 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -70,9 +70,13 @@
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Linux, Windows, macOS | Timeline-based video editor that runs in the browser and on desktop. |
 | [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | [Windows](../categories/windows.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Panel for changing DPI, polling rate and sensor settings on gaming mice from many brands, right in the browser. |
 | [OpenProject](https://github.com/opf/openproject) | MS Project | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Web | Gantt charts and classic project management. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Docker | Self-hosted SEO tool for keyword research, backlinks and site audits. |
 | [Outline](https://github.com/outline/outline) | Notion (team wiki) | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | ⚠️ Restricted<br><sub>BSL-1.1</sub> | Web | Fast and polished, but with a restrictive license. |
 | [PairDrop](https://github.com/schlagmichdoch/PairDrop) | AirDrop (browser) | [Storage and Backup](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Web | No-install file sharing from the browser. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Paid agent management platforms | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Self-hostable platform for managing AI agents at work with roles, skills and routines. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Document archiving | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Web | OCRs scanned documents and turns them into a searchable archive. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive archive | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Minimal document archive for uploading, tagging and searching documents. |
+| [Pascal Editor](https://github.com/pascalorg/editor) | Revit / SketchUp | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Browser-first 3D architecture and scan-to-BIM tool with MCP and CLI. |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | PDF reader and editor for organizing, merging and splitting, written in Rust (ArtCraft, early alpha). |
 | [Penpot](https://github.com/penpot/penpot) | Figma | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MPL-2.0</sub> | Web | SVG-based UI design that can be self-hosted. |
 | [pgAdmin](https://github.com/pgadmin-org/pgadmin4) | DataGrip (PostgreSQL) | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>PostgreSQL</sub> | Desktop, Web | PostgreSQL administration tool. |
@@ -88,11 +92,15 @@
 | [Readest](https://github.com/readest/readest) | Apple Books / Kindle | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | All, Web | Synced, cross-platform e-book reader. |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Slack | [Communication](../categories/iletisim.md) | 🧩 Open-core<br><sub>MIT</sub> | Web, Desktop, Mobile | Team chat with omnichannel support. |
 | [SearXNG](https://github.com/searxng/searxng) | Google Search | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Tracking-free metasearch engine. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | Platform that turns company workflows into background AI agents, with 280+ integrations. |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Fusion 360 / SolidWorks | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Parametric 3D CAD app written in Rust, for desktop, web and automation. |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Ableton Live / Logic Pro | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Digital audio workstation (DAW) written in Rust (ArtCraft, in development). |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | Merge, split, OCR and sign PDFs. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Community-maintained personal finance app for tracking accounts, budgets and investments. |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Remote access to agents | [AI Agents: Skills, MCP and Plugins](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Desktop, Web | Control Claude Code and Codex from any device. |
 | [TextureCraft](https://github.com/storytold/texturecraft) | Substance Painter | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | 3D texture painting tool (ArtCraft, in development). |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Retool | [Developer Tools](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Internal tool and admin panel builder. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | [Self-hosted and Servers](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Self-hosted travel planner with real-time collaboration, bookings, budgets and packing lists. |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Evernote | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Desktop, Web | Personal knowledge base with hierarchical notes, relation maps and scripting. |
 | [Tuta](https://github.com/tutao/tutanota) | Gmail / Outlook | [Communication](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | All, Web | End-to-end encrypted email and calendar client. |
 | [Typebot](https://github.com/baptisteArno/typebot.io) | Typeform (chat forms) | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | ⚠️ Restricted<br><sub>FSL</sub> | Web | Conversational forms and bots. |
@@ -102,4 +110,5 @@
 | [WeKan](https://github.com/wekan/wekan) | Trello | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Kanban board. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Markdown-based, syncs with Git. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Word processor written from scratch in Rust (ArtCraft, in development). |
+| [Zero](https://github.com/Mail-0/Zero) | Gmail web UI / Superhuman | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trending<br><sub>MIT</sub> | Web | Privacy-focused, AI-assisted email client you can self-host. |
 | [Zulip](https://github.com/zulip/zulip) | Slack / Discord | [Communication](../categories/iletisim.md) | OSI<br><sub>Apache-2.0</sub> | Web, Desktop, Mobile | Topic-based chat. |

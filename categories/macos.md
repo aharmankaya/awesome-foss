@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-13 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+14 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | [Maccy](https://github.com/p0deje/Maccy) | Paste | OSI<br><sub>MIT</sub> | macOS | Hafif pano geçmişi. |
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | OSI · 🔥 Trend<br><sub>GPL-3.0</sub> | macOS, Windows | Önbellek ve gereksiz dosya temizleyici. |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | Lunar / BetterDisplay | OSI<br><sub>MIT</sub> | macOS | Harici monitör parlaklık ve ses kontrolü. |
+| [PureMac](https://github.com/momenbasel/PureMac) | CleanMyMac | OSI · 🔥 Trend<br><sub>MIT</sub> | macOS | Telemetrisiz, SwiftUI ile yazılmış, zamanlanmış temizlik yapabilen macOS temizleyici. |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Magnet | OSI<br><sub>MIT</sub> | macOS | Kısayolla pencere hizalama. |
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus (MySQL) | OSI<br><sub>MIT</sub> | macOS | MySQL ve MariaDB istemcisi. |
 | [Stats](https://github.com/exelban/stats) | iStat Menus | OSI<br><sub>MIT</sub> | macOS | Menü çubuğunda sistem izleme. |

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-71 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+74 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Masaüstü otomasyonu | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI | Uygulamaları ajanların kullanabileceği CLI'lara çeviriyor. |
 | [cmux](https://github.com/manaflow-ai/cmux) | Ajan terminalleri | 🧩 Open-core · 🔥 Trend<br><sub>GPL-3.0 + BSL (sunucu)</sub> | macOS | Kodlama ajanları için dikey sekmeli terminal. |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Sourcegraph | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Kod tabanını yerel bilgi grafiğinde tutan MCP sunucusu. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / ücretli kod indeksleri | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu, CLI | Kod tabanını önceden indeksleyip sembol, çağrı yolu ve etki analizini AI ajanlarına MCP ile veren kod bilgi grafiği. |
 | [cognee](https://github.com/topoteretes/cognee) | Ajan hafızası | OSI<br><sub>Apache-2.0</sub> | Sunucu | Ajanlar için bilgi grafiği tabanlı uzun süreli hafıza. |
 | [context-mode](https://github.com/mksglu/context-mode) | Token maliyeti | ⚠️ Kısıtlı · 🔥 Trend<br><sub>Elastic License 2.0</sub> | Repo | Araç çıktılarını ajan bağlamının dışında tutan eklenti. |
 | [Context7](https://github.com/upstash/context7) | Ticari doküman araçları | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Ajanlara kütüphanelerin güncel dokümanlarını getirir. |
@@ -57,10 +58,12 @@
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Ajan iş akışları | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Ajanlarla kod yazmadan önce şartname üzerinde anlaşma. |
 | [Orca](https://github.com/stablyai/orca) | Ticari ajan yöneticileri | OSI · 🔥 Trend<br><sub>MIT</sub> | Masaüstü | Birden çok kodlama ajanını worktree'lerde yönetme. |
 | [Page Assist](https://github.com/n4ze3m/page-assist) | ChatGPT tarayıcı eklentisi | OSI<br><sub>MIT</sub> | Tarayıcı eklentisi | Yerel modellerle sayfa üzerinde sohbet. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Ücretli ajan yönetim platformları | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, CLI | Ekipler için AI ajanlarını rol, skill ve rutinlerle yöneten, kendi sunucunda çalışan platform. |
 | [Paseo](https://github.com/getpaseo/paseo) | Ajanlara uzaktan erişim | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Masaüstü, Mobil | Kodlama ajanlarını masaüstü ve telefondan yönetme. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Ajan skill'leri | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Uzun görevler için dosya tabanlı, kalıcı plan tutma. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Ticari tarayıcı ajanları | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | MCP sunucusu | Ajanlara Playwright ile tarayıcı kontrolü. |
 | [PM Skills](https://github.com/phuryn/pm-skills) | Ajan skill'leri | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Ürün yönetimi için keşif, strateji ve PRD skill'leri. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Ajan skill'leri | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | AI kodlama ajanlarını en az kodla tam çözüm üretmeye yönlendiren skill paketi. |
 | [ProxyAI](https://github.com/carlrobertoh/ProxyAI) | JetBrains AI Assistant | OSI<br><sub>Apache-2.0</sub> | JetBrains | Yerel ve bulut modelleri destekleyen JetBrains eklentisi. |
 | [REA](https://github.com/morluto/rea) | IDA Pro / Binary Ninja (ajanla) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Ajanlarla binary, uygulama ve web sayfası tersine mühendisliği. |
 | [rtk](https://github.com/rtk-ai/rtk) | Token maliyeti | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI | Geliştirici komut çıktılarını sıkıştırıp token tasarrufu. |

@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-71 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+74 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Desktop automation | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI | Turns apps into CLIs that agents can use. |
 | [cmux](https://github.com/manaflow-ai/cmux) | Agent terminals | 🧩 Open-core · 🔥 Trending<br><sub>GPL-3.0 + BSL (server)</sub> | macOS | Terminal with vertical tabs for coding agents. |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Sourcegraph | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | MCP server that keeps a codebase in a local knowledge graph. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / paid code indexes | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server, CLI | Pre-indexed code knowledge graph that gives AI agents symbols, call paths and impact analysis over MCP. |
 | [cognee](https://github.com/topoteretes/cognee) | Agent memory | OSI<br><sub>Apache-2.0</sub> | Server | Knowledge-graph-based long-term memory for agents. |
 | [context-mode](https://github.com/mksglu/context-mode) | Token costs | ⚠️ Restricted · 🔥 Trending<br><sub>Elastic License 2.0</sub> | Repo | Plugin that keeps tool output out of the agent's context. |
 | [Context7](https://github.com/upstash/context7) | Commercial documentation tools | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | Fetches up-to-date library docs for agents. |
@@ -57,10 +58,12 @@
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Agent workflows | OSI · 🔥 Trending<br><sub>MIT</sub> | CLI | Agree on a spec with agents before writing code. |
 | [Orca](https://github.com/stablyai/orca) | Commercial agent managers | OSI · 🔥 Trending<br><sub>MIT</sub> | Desktop | Manage multiple coding agents in worktrees. |
 | [Page Assist](https://github.com/n4ze3m/page-assist) | ChatGPT browser extension | OSI<br><sub>MIT</sub> | Browser extension | Chat about the current page with local models. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Paid agent management platforms | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Self-hostable platform for managing AI agents at work with roles, skills and routines. |
 | [Paseo](https://github.com/getpaseo/paseo) | Remote access to agents | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Desktop, Mobile | Manage coding agents from desktop and phone. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Agent skills | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | File-based, persistent planning for long tasks. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Commercial browser agents | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | MCP server | Browser control for agents through Playwright. |
 | [PM Skills](https://github.com/phuryn/pm-skills) | Agent skills | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Discovery, strategy and PRD skills for product management. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Agent skills | OSI · 🔥 Trending<br><sub>MIT</sub> | Repo | Skill pack that steers AI coding agents toward the smallest complete change. |
 | [ProxyAI](https://github.com/carlrobertoh/ProxyAI) | JetBrains AI Assistant | OSI<br><sub>Apache-2.0</sub> | JetBrains | JetBrains plugin that supports local and cloud models. |
 | [REA](https://github.com/morluto/rea) | IDA Pro / Binary Ninja (with agents) | OSI · 🔥 Trending<br><sub>MIT</sub> | MCP server | Reverse engineering of binaries, apps and web pages with agents. |
 | [rtk](https://github.com/rtk-ai/rtk) | Token costs | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | CLI | Compresses developer command output to save tokens. |

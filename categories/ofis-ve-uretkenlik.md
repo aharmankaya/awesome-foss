@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-70 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+72 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Kod yazmadan form oluşturma. |
 | [Outline](https://github.com/outline/outline) | Notion (ekip wikisi) | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Web | Hızlı ve şık, ama lisansı kısıtlı. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Belge arşivleme | OSI<br><sub>GPL-3.0</sub> | Web | Taranmış belgeleri OCR'lıyor ve aranabilir arşive çeviriyor. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive arşivi | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Belgeleri yükleyip etiketleyen ve aranabilir hâle getiren minimal belge arşivi. |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış PDF okuma, düzenleme, birleştirme ve bölme aracı (ArtCraft, erken alfa). |
 | [Plane](https://github.com/makeplane/plane) | Jira / Linear | OSI<br><sub>AGPL-3.0</sub> | Web | Issue, sprint ve roadmap takibi. |
 | [Planka](https://github.com/plankanban/planka) | Trello | ⚠️ Kısıtlı<br><sub>PLANKA Community License</sub> | Web | Trello'ya en çok benzeyen arayüz. v2'de lisansı değişti. |
@@ -74,5 +75,6 @@
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Git ile senkron, markdown tabanlı. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış kelime işlemci (ArtCraft, geliştirme aşamasında). |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | PDF Expert / GoodNotes | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | PDF üzerine el yazısı ve not. |
+| [Zero](https://github.com/Mail-0/Zero) | Gmail arayüzü / Superhuman | OSI · 🔥 Trend<br><sub>MIT</sub> | Web | Gizlilik odaklı, AI destekli, self-host edilebilen e-posta istemcisi. |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | Ulysses / Scrivener | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Akademik yazım için Markdown editörü, Zotero ve Pandoc entegre. |
 | [Zotero](https://github.com/zotero/zotero) | Mendeley / EndNote | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | Kaynakça ve makale yönetimi. |

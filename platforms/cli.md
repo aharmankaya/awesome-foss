@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-79 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+86 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [Claude Code Router](https://github.com/musistudio/claude-code-router) | Ajan sağlayıcı yönlendirme | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Claude Code isteklerini farklı modellere yönlendirme. |
 | [Claude Code Templates](https://github.com/davila7/claude-code-templates) | Ajan eklentileri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Agent, komut, hook ve MCP bileşenlerini kuran CLI. |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Masaüstü otomasyonu | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI | Uygulamaları ajanların kullanabileceği CLI'lara çeviriyor. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / ücretli kod indeksleri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu, CLI | Kod tabanını önceden indeksleyip sembol, çağrı yolu ve etki analizini AI ajanlarına MCP ile veren kod bilgi grafiği. |
 | [Codex CLI](https://github.com/openai/codex) | Claude Code / Cursor | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI | OpenAI'ın terminal kodlama ajanı. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (bulut) | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>Apache-2.0</sub> | CLI, Sunucu | LLM'ler için web tarama ve içerik çıkarma. |
 | [croc](https://github.com/schollz/croc) | WeTransfer | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | İki bilgisayar arasında şifreli dosya gönderme. |
@@ -26,6 +27,7 @@
 | [dive](https://github.com/wagoodman/dive) | Docker imaj analiz araçları | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Docker imaj katmanlarını inceleme. |
 | [Docling](https://github.com/docling-project/docling) | Adobe PDF Extract API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI | PDF ve ofis belgelerini Markdown/JSON'a çevirme. |
 | [dust](https://github.com/bootandy/dust) | du / ncdu | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Disk kullanımını görsel ağaçla gösterme. |
+| [Edit](https://github.com/microsoft/edit) | nano | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Microsoft'un Rust ile yazdığı, fare destekli, basit terminal metin editörü. |
 | [ESPHome](https://github.com/esphome/esphome) | Ticari akıllı ev cihaz yazılımları | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>MIT / GPL-3.0</sub> | CLI | ESP32 cihazlarına YAML ile yazılım. |
 | [eza](https://github.com/eza-community/eza) | ls | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>EUPL-1.2</sub> | CLI | Simgeli ve git durumlu ls. |
 | [fastfetch](https://github.com/fastfetch-cli/fastfetch) | neofetch | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Sistem bilgisini hızlıca gösterme. |
@@ -51,6 +53,7 @@
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Docker Desktop (TUI) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI | Konteynerleri terminalden yönetme. |
 | [lazygit](https://github.com/jesseduffield/lazygit) | git CLI / GitKraken | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Terminalde görsel git. |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | OpenAI API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>MIT</sub> | CLI, Sunucu | GGUF modelleri CPU ve GPU'da çalıştıran çıkarım motoru. |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Elle model seçimi | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS, CLI | Donanımını tarayıp yüzlerce model arasından bilgisayarında çalışabilecek olanları gösteren komut satırı aracı. |
 | [Mailpit](https://github.com/axllent/mailpit) | Mailtrap | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MIT</sub> | CLI, Docker | Yerelde e-posta yakalama. |
 | [MarkItDown](https://github.com/microsoft/markitdown) | Adobe PDF Extract API | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI<br><sub>MIT</sub> | CLI, MCP sunucusu | PDF, Office ve görselleri LLM için Markdown'a çevirir. |
 | [MemPalace](https://github.com/MemPalace/mempalace) | Ajan hafızası | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI, MCP sunucusu | Projeleri ve konuşmaları aranabilir hafızaya dönüştürür. |
@@ -62,7 +65,10 @@
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Ajan iş akışları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Ajanlarla kod yazmadan önce şartname üzerinde anlaşma. |
 | [OpenTofu](https://github.com/opentofu/opentofu) | Terraform | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>MPL-2.0</sub> | CLI | Terraform'un açık fork'u. |
 | [ouch](https://github.com/ouch-org/ouch) | tar/unzip bayrakları | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>MIT</sub> | CLI | Tek komutla arşiv açma ve sıkıştırma. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Ücretli ajan yönetim platformları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, CLI | Ekipler için AI ajanlarını rol, skill ve rutinlerle yöneten, kendi sunucunda çalışan platform. |
+| [Pascal Editor](https://github.com/pascalorg/editor) | Revit / SketchUp | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, CLI | Tarayıcıda çalışan, MCP ve CLI destekli 3D mimari tasarım ve scan-to-BIM aracı. |
 | [pi](https://github.com/earendil-works/pi) | Claude Code / Cursor | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | CLI | Eklentilerle genişletilen minimal terminal kodlama ajanı ve LLM araç seti. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI, VS Code | Terminal, IDE ve tarayıcıda çalışan, MCP, alt ajan ve skill destekli, çok modelli AI kodlama ajanı. |
 | [Rclone](https://github.com/rclone/rclone) | MultCloud | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>MIT</sub> | CLI | 70'ten fazla bulut sağlayıcıyı tek araçla yönetme. |
 | [Renovate](https://github.com/renovatebot/renovate) | Dependabot | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | CLI, Sunucu | Composer/npm bağımlılık güncelleme PR'ları. |
 | [Restic](https://github.com/restic/restic) | Backblaze / Time Machine | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>BSD-2</sub> | CLI | Şifreli ve tekrarlayan veriyi bir kez saklayan yedekleme. |
@@ -76,6 +82,7 @@
 | [topgrade](https://github.com/topgrade-rs/topgrade) | Paket yöneticisi GUI'leri | [Linux ve Terminal](../categories/linux-ve-terminal.md) | OSI<br><sub>GPL-3.0</sub> | CLI | Tüm paket yöneticilerini tek komutla güncelleme. |
 | [Trivy](https://github.com/aquasecurity/trivy) | Snyk | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Konteyner ve bağımlılık açığı taraması. |
 | [Typst](https://github.com/typst/typst) | LaTeX / Word | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>Apache-2.0</sub> | CLI | Hızlı derlenen, öğrenmesi kolay dizgi sistemi. |
+| [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) | Conductor / Codex App | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Claude Code, Codex ve diğer kodlama ajanlarına görev dağıtıp paralel çalıştıran kanban panosu. |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | ElevenLabs / Whisper API | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, CLI | Microsoft'un açık ses modelleri: 50+ dilde konuşma tanıma ve gerçek zamanlı TTS. |
 | [Whisper (faster-whisper)](https://github.com/SYSTRAN/faster-whisper) | Otter.ai / Rev | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Yerel konuşmayı yazıya çevirme ve altyazı. |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | OpenAI Whisper API | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT</sub> | CLI | Whisper modelinin CPU'da hızlı çalışan C++ portu. |

@@ -2,12 +2,13 @@
 
 [← Home](../README.md)
 
-69 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+74 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
 | [Activepieces](https://github.com/activepieces/activepieces) | Zapier / Make | 🧩 Open-core<br><sub>MIT</sub> | Server | Automation workflows. |
 | [Akaunting](https://github.com/akaunting/akaunting) | QuickBooks / Xero | ⚠️ Restricted · 🟥 Laravel<br><sub>BSL-1.1</sub> | Server | Accounting for small businesses. |
+| [Arcane](https://github.com/getarcaneapp/arcane) | Portainer | OSI · 🔥 Trending<br><sub>BSD-3-Clause</sub> | Server, Docker | Modern Docker management UI for containers, images, networks and compose stacks. |
 | [AureusERP](https://github.com/aureuserp/aureuserp) | SAP Business One | OSI · 🟥 Laravel · 🔥 Trending<br><sub>MIT</sub> | Server | Modular ERP built on Filament. |
 | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Catalog | 📄 Other open<br><sub>CC-BY-SA-3.0</sub> | Repo | A catalog of 1000+ self-hosted apps. |
 | [Bagisto](https://github.com/bagisto/bagisto) | Shopify | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | E-commerce platform. |
@@ -51,6 +52,8 @@
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian-based NAS operating system. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | OSI<br><sub>AGPL-3.0</sub> | Server | Low-cost observability for logs, metrics and traces. |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | Mixpanel | OSI<br><sub>AGPL-3.0</sub> | Server | Product and web analytics. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, Docker | Self-hosted SEO tool for keyword research, backlinks and site audits. |
+| [Openship](https://github.com/oblien/openship) | Vercel / Heroku | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Server, Docker | Self-hosted deployment platform for shipping apps to your own servers. |
 | [Pelican Panel](https://github.com/pelican/panel) | Commercial game server panels | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Game server management panel. |
 | [Plausible CE](https://github.com/plausible/analytics) | Google Analytics | OSI<br><sub>AGPL-3.0</sub> | Server | Lightweight analytics. |
 | [Portainer CE](https://github.com/portainer/portainer) | Docker Desktop (server) | OSI<br><sub>zlib</sub> | Server | Web interface for managing containers. |
@@ -62,11 +65,13 @@
 | [Saleor](https://github.com/saleor/saleor) | Shopify Plus | OSI<br><sub>BSD-3</sub> | Server | GraphQL-based e-commerce. |
 | [Shlink](https://github.com/getshlink/shlink) | Bitly | OSI<br><sub>MIT</sub> | Server | Short links with click statistics (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | 🧩 Open-core<br><sub>MIT</sub> | Server | OpenTelemetry-based logs, metrics and traces. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | 🧩 Open-core · 🔥 Trending<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | Platform that turns company workflows into background AI agents, with 280+ integrations. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Server, Docker | Monitors website availability, response times, TLS certificates and domain expiry. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Asset tracking | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Server | Device and license inventory. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net history | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | Measures and records your internet speed regularly. |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Server | All-in-one mail server written in Rust. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | OSI<br><sub>MIT</sub> | Server | Reverse proxy that discovers containers automatically. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Self-hosted travel planner with real-time collaboration, bookings, budgets and packing lists. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Modern CRM. |
 | [Umami](https://github.com/umami-software/umami) | Google Analytics | OSI<br><sub>MIT</sub> | Server | Cookie-free analytics. |
 | [UnoPim](https://github.com/unopim/unopim) | Akeneo Enterprise | OSI · 🟥 Laravel<br><sub>MIT</sub> | Server | Product information management (PIM). |

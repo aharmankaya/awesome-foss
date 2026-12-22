@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-24 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+25 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -30,3 +30,4 @@
 | [Syncthing](https://github.com/syncthing/syncthing) | Dropbox (sadece senkron) | OSI<br><sub>MPL-2.0</sub> | Tümü | Sunucusuz, cihazdan cihaza senkron. |
 | [Vorta](https://github.com/borgbase/vorta) | Time Machine | OSI<br><sub>GPL-3.0</sub> | Linux, macOS | BorgBackup için masaüstü arayüzü. |
 | [Warpinator](https://github.com/linuxmint/warpinator) | AirDrop | OSI<br><sub>GPL-3.0</sub> | Linux | Yerel ağda dosya gönderme. |
+| [Zerobyte](https://github.com/nicotsx/zerobyte) | Backblaze / bulut yedek arayüzleri | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Sunucu, Docker | restic tabanlı, self-hoster'lar için zamanlanmış yedekleme otomasyonu ve web arayüzü. |

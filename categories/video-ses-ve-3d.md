@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-40 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+43 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -14,11 +14,13 @@
 | [Buzz](https://github.com/chidiwilliams/buzz) | Otter.ai / MacWhisper | OSI<br><sub>MIT</sub> | Masaüstü | Whisper ile yerel ses yazıya dökme. |
 | [Cap](https://github.com/CapSoftware/Cap) | Loom | OSI<br><sub>AGPL-3.0</sub> | Masaüstü | Ekran kaydı ve paylaşım linki. |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | ElevenLabs | OSI · 🔥 Trend<br><sub>MIT</sub> | Sunucu | Ses klonlayabilen yerel metinden konuşma modeli. |
+| [Concat](https://github.com/jub0t/Concat) | CapCut | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Android | MCP destekli, çok platformlu video düzenleyici. |
 | [EffectCraft](https://github.com/storytold/effectcraft) | After Effects | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Hareketli grafik ve compositing aracı (ArtCraft, geliştirme aşamasında). |
 | [FilmCraft](https://github.com/storytold/filmcraft) | Premiere Pro / DaVinci Resolve | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS | Rust ile sıfırdan yazılmış doğrusal olmayan video editörü (ArtCraft, geliştirme aşamasında). |
 | [Glaxnimate](https://glaxnimate.org) | After Effects (Lottie) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Vektör animasyon, KDE projesi. |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | Video dönüştürücüler | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Video sıkıştırma ve dönüştürme. |
 | [Handy](https://github.com/cjpais/Handy) | Wispr Flow | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Kısayolla yerel dikte, her uygulamada. |
+| [Hex](https://github.com/anomalyco/hex) | Dragon / Wispr Flow | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Tamamen yerel çalışan sesle yazdırma uygulaması. |
 | [Hydrogen](https://github.com/hydrogen-music/hydrogen) | Ticari davul makineleri | OSI<br><sub>GPL-2.0</sub> | Masaüstü | Davul makinesi ve ritim programlama. |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Descript | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, CLI | Kendi görüntülerinle ya da tarifle video üretip kare kare düzenlenebilen AI video editörü. |
 | [Kdenlive](https://kdenlive.org) | Premiere Pro | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | KDE'nin video editörü. Proxy düzenleme ve GPU hızlandırma var. |
@@ -34,6 +36,7 @@
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, Linux, Windows, macOS | Tarayıcıda ve masaüstünde çalışan, zaman çizelgeli video düzenleyici. |
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | iMovie | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Kolay kullanımlı video düzenleyici. |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) | Toon Boom | OSI<br><sub>BSD-3</sub> | Linux, Windows, macOS | 2D animasyon (Studio Ghibli'nin kullandığı Toonz'un açık sürümü). |
+| [OpenWhispr](https://github.com/OpenWhispr/openwhispr) | Wispr Flow / Dragon | OSI · 🔥 Trend<br><sub>MIT</sub> | Linux, Windows, macOS | Yerel (Parakeet/Whisper) veya kendi anahtarınla bulut modelleri kullanan sesle yazdırma uygulaması. |
 | [Recordly](https://github.com/webadderallorg/Recordly) | Screen Studio | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Masaüstü | Otomatik zoom'lu demo videosu kaydı. |
 | [Shotcut](https://github.com/mltframework/shotcut) | CapCut / iMovie | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Basit ve hızlı kurgu. |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Ableton Live / Logic Pro | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış dijital ses iş istasyonu (DAW) (ArtCraft, geliştirme aşamasında). |

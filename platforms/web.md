@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-97 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+106 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -70,9 +70,13 @@
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, Linux, Windows, macOS | Tarayıcıda ve masaüstünde çalışan, zaman çizelgeli video düzenleyici. |
 | [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | [Windows](../categories/windows.md) | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Farklı markaların oyuncu farelerinde DPI, polling rate ve sensör ayarlarını tarayıcıdan değiştiren panel. |
 | [OpenProject](https://github.com/opf/openproject) | MS Project | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Web | Gantt ve klasik proje yönetimi. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, Docker | Anahtar kelime, backlink ve site denetimi yapan self-hosted SEO aracı. |
 | [Outline](https://github.com/outline/outline) | Notion (ekip wikisi) | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Web | Hızlı ve şık, ama lisansı kısıtlı. |
 | [PairDrop](https://github.com/schlagmichdoch/PairDrop) | AirDrop (tarayıcı) | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>GPL-3.0</sub> | Web | Kurulumsuz, tarayıcıdan dosya paylaşımı. |
+| [Paperclip](https://github.com/paperclipai/paperclip) | Ücretli ajan yönetim platformları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, CLI | Ekipler için AI ajanlarını rol, skill ve rutinlerle yöneten, kendi sunucunda çalışan platform. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Belge arşivleme | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>GPL-3.0</sub> | Web | Taranmış belgeleri OCR'lıyor ve aranabilir arşive çeviriyor. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive arşivi | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Belgeleri yükleyip etiketleyen ve aranabilir hâle getiren minimal belge arşivi. |
+| [Pascal Editor](https://github.com/pascalorg/editor) | Revit / SketchUp | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, CLI | Tarayıcıda çalışan, MCP ve CLI destekli 3D mimari tasarım ve scan-to-BIM aracı. |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış PDF okuma, düzenleme, birleştirme ve bölme aracı (ArtCraft, erken alfa). |
 | [Penpot](https://github.com/penpot/penpot) | Figma | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI<br><sub>MPL-2.0</sub> | Web | SVG tabanlı arayüz tasarımı, kendi sunucunda barındırılabiliyor. |
 | [pgAdmin](https://github.com/pgadmin-org/pgadmin4) | DataGrip (PostgreSQL) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>PostgreSQL</sub> | Masaüstü, Web | PostgreSQL yönetim aracı. |
@@ -88,11 +92,15 @@
 | [Readest](https://github.com/readest/readest) | Apple Books / Kindle | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Tümü, Web | Senkronlu, platformlar arası e-kitap okuyucu. |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Slack | [İletişim](../categories/iletisim.md) | 🧩 Open-core<br><sub>MIT</sub> | Web, Masaüstü, Mobil | Ekip sohbeti, omnichannel. |
 | [SearXNG](https://github.com/searxng/searxng) | Google arama | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | İzlemesiz meta arama motoru. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core · 🔥 Trend<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | 280+ entegrasyonla iş akışlarını arka planda çalışan AI ajanlarına çeviren platform. |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Fusion 360 / SolidWorks | [Tasarım ve Grafik](../categories/tasarim-ve-grafik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış parametrik 3D CAD uygulaması; masaüstü, web ve otomasyon desteği. |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Ableton Live / Logic Pro | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış dijital ses iş istasyonu (DAW) (ArtCraft, geliştirme aşamasında). |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core<br><sub>MIT</sub> | Web | PDF birleştirme, bölme, OCR, imzalama. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Hesap, bütçe ve yatırımları takip eden, topluluk tarafından sürdürülen kişisel finans uygulaması. |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Ajanlara uzaktan erişim | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Masaüstü, Web | Claude Code ve Codex'i her cihazdan kontrol etme. |
 | [TextureCraft](https://github.com/storytold/texturecraft) | Substance Painter | [Video, Ses ve 3D](../categories/video-ses-ve-3d.md) | OSI<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | 3D modeller üzerine doku boyama aracı (ArtCraft, geliştirme aşamasında). |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Retool | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>AGPL-3.0</sub> | Web | İç araç ve admin paneli oluşturucu. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Gerçek zamanlı ortak çalışma, rezervasyon, bütçe ve bavul listesi içeren self-hosted seyahat planlayıcı. |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Evernote | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Masaüstü, Web | Hiyerarşik notlar, ilişki haritası ve betik desteği olan kişisel bilgi tabanı. |
 | [Tuta](https://github.com/tutao/tutanota) | Gmail / Outlook | [İletişim](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | Tümü, Web | Uçtan uca şifreli e-posta ve takvim istemcisi. |
 | [Typebot](https://github.com/baptisteArno/typebot.io) | Typeform (sohbet formu) | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | ⚠️ Kısıtlı<br><sub>FSL</sub> | Web | Sohbet tarzı form ve bot. |
@@ -102,4 +110,5 @@
 | [WeKan](https://github.com/wekan/wekan) | Trello | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>MIT</sub> | Web | Kanban panosu. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Web | Git ile senkron, markdown tabanlı. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış kelime işlemci (ArtCraft, geliştirme aşamasında). |
+| [Zero](https://github.com/Mail-0/Zero) | Gmail arayüzü / Superhuman | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web | Gizlilik odaklı, AI destekli, self-host edilebilen e-posta istemcisi. |
 | [Zulip](https://github.com/zulip/zulip) | Slack / Discord | [İletişim](../categories/iletisim.md) | OSI<br><sub>Apache-2.0</sub> | Web, Masaüstü, Mobil | Konu bazlı sohbet. |

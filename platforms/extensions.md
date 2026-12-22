@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-61 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+64 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [claude-mem](https://github.com/thedotmack/claude-mem) | Ajan hafızası | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Repo | Oturumlar arası kalıcı bağlam kaydı. |
 | [Cline](https://github.com/cline/cline) | Cursor (ajan) | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | VS Code | Editör içi kodlama ajanı. |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Sourcegraph | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Kod tabanını yerel bilgi grafiğinde tutan MCP sunucusu. |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Sourcegraph / ücretli kod indeksleri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu, CLI | Kod tabanını önceden indeksleyip sembol, çağrı yolu ve etki analizini AI ajanlarına MCP ile veren kod bilgi grafiği. |
 | [context-mode](https://github.com/mksglu/context-mode) | Token maliyeti | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | ⚠️ Kısıtlı · 🔥 Trend<br><sub>Elastic License 2.0</sub> | Repo | Araç çıktılarını ajan bağlamının dışında tutan eklenti. |
 | [Context7](https://github.com/upstash/context7) | Ticari doküman araçları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Ajanlara kütüphanelerin güncel dokümanlarını getirir. |
 | [Continue](https://github.com/continuedev/continue) | GitHub Copilot | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | VS Code, JetBrains | Yerel modelle kod tamamlama. |
@@ -53,8 +54,10 @@
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Uzun görevler için dosya tabanlı, kalıcı plan tutma. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Ticari tarayıcı ajanları | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | MCP sunucusu | Ajanlara Playwright ile tarayıcı kontrolü. |
 | [PM Skills](https://github.com/phuryn/pm-skills) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Ürün yönetimi için keşif, strateji ve PRD skill'leri. |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | AI kodlama ajanlarını en az kodla tam çözüm üretmeye yönlendiren skill paketi. |
 | [Privacy Badger](https://github.com/EFForg/privacybadger) | Ghostery | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Tarayıcı eklentisi | İzleyicileri davranışlarından öğrenip engelleyen eklenti. |
 | [ProxyAI](https://github.com/carlrobertoh/ProxyAI) | JetBrains AI Assistant | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI<br><sub>Apache-2.0</sub> | JetBrains | Yerel ve bulut modelleri destekleyen JetBrains eklentisi. |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Claude Code / Cursor CLI | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI, VS Code | Terminal, IDE ve tarayıcıda çalışan, MCP, alt ajan ve skill destekli, çok modelli AI kodlama ajanı. |
 | [REA](https://github.com/morluto/rea) | IDA Pro / Binary Ninja (ajanla) | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | MCP sunucusu | Ajanlarla binary, uygulama ve web sayfası tersine mühendisliği. |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Ajan skill'leri | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Repo | Biyoloji, kimya ve veri bilimi için bilimsel araştırma skill'leri. |
 | [Serena](https://github.com/oraios/serena) | Cursor (kod anlama) | [AI Ajanları: Skill, MCP ve Eklentiler](../categories/ai-ajan-araclari.md) | OSI · 🔥 Trend<br><sub>GPL-3.0 / MIT</sub> | MCP sunucusu | LSP tabanlı anlamsal kod arama ve düzenleme. |

@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-13 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+14 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | [Maccy](https://github.com/p0deje/Maccy) | Paste | OSI<br><sub>MIT</sub> | macOS | Lightweight clipboard history. |
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | OSI · 🔥 Trending<br><sub>GPL-3.0</sub> | macOS, Windows | Cache and junk file cleaner. |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | Lunar / BetterDisplay | OSI<br><sub>MIT</sub> | macOS | External monitor brightness and volume control. |
+| [PureMac](https://github.com/momenbasel/PureMac) | CleanMyMac | OSI · 🔥 Trending<br><sub>MIT</sub> | macOS | Telemetry-free macOS cleaner written in SwiftUI, with scheduled cleaning. |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Magnet | OSI<br><sub>MIT</sub> | macOS | Snap windows with shortcuts. |
 | [Sequel Ace](https://github.com/Sequel-Ace/Sequel-Ace) | TablePlus (MySQL) | OSI<br><sub>MIT</sub> | macOS | MySQL and MariaDB client. |
 | [Stats](https://github.com/exelban/stats) | iStat Menus | OSI<br><sub>MIT</sub> | macOS | System monitoring in the menu bar. |

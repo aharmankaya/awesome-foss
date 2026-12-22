@@ -4,7 +4,7 @@
 
 > Ücretli veya kapalı kaynak uygulamaların yerine kullanılabilecek açık kaynak alternatifler; alana, işletim sistemine ve lisansa göre düzenlenmiş.
 
-**674 araç · 17 kategori · 626 OSI lisanslı**
+**698 araç · 17 kategori · 649 OSI lisanslı**
 
 **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
@@ -21,51 +21,51 @@
 
 | Kategori | Araç sayısı |
 | --- | --- |
-| [Ofis ve Üretkenlik](categories/ofis-ve-uretkenlik.md) | 70 |
+| [Ofis ve Üretkenlik](categories/ofis-ve-uretkenlik.md) | 72 |
 | [İletişim](categories/iletisim.md) | 28 |
 | [Güvenlik ve Gizlilik](categories/guvenlik-ve-gizlilik.md) | 43 |
-| [Depolama ve Yedek](categories/depolama-ve-yedek.md) | 24 |
+| [Depolama ve Yedek](categories/depolama-ve-yedek.md) | 25 |
 | [Medya Sunucu](categories/medya-sunucu.md) | 25 |
-| [Tasarım ve Grafik](categories/tasarim-ve-grafik.md) | 30 |
-| [Video, Ses ve 3D](categories/video-ses-ve-3d.md) | 40 |
+| [Tasarım ve Grafik](categories/tasarim-ve-grafik.md) | 32 |
+| [Video, Ses ve 3D](categories/video-ses-ve-3d.md) | 43 |
 | [Oyun Geliştirme](categories/oyun-gelistirme.md) | 19 |
-| [Geliştirici Araçları](categories/gelistirici-araclari.md) | 75 |
-| [AI Ajanları: Skill, MCP ve Eklentiler](categories/ai-ajan-araclari.md) | 71 |
-| [AI ve Yerel Modeller](categories/ai-ve-yerel-modeller.md) | 31 |
-| [Self-hosted ve Sunucu](categories/self-hosted-ve-sunucu.md) | 69 |
-| [Kişisel ve Ev](categories/kisisel-ve-ev.md) | 35 |
+| [Geliştirici Araçları](categories/gelistirici-araclari.md) | 78 |
+| [AI Ajanları: Skill, MCP ve Eklentiler](categories/ai-ajan-araclari.md) | 74 |
+| [AI ve Yerel Modeller](categories/ai-ve-yerel-modeller.md) | 33 |
+| [Self-hosted ve Sunucu](categories/self-hosted-ve-sunucu.md) | 74 |
+| [Kişisel ve Ev](categories/kisisel-ve-ev.md) | 36 |
 | [Linux ve Terminal](categories/linux-ve-terminal.md) | 41 |
 | [Windows](categories/windows.md) | 31 |
-| [Android](categories/android.md) | 29 |
-| [macOS](categories/macos.md) | 13 |
+| [Android](categories/android.md) | 30 |
+| [macOS](categories/macos.md) | 14 |
 
 ## İşletim sistemine göre
 
 | Platform | Araç sayısı |
 | --- | --- |
-| [Linux](platforms/linux.md) | 228 |
-| [Windows](platforms/windows.md) | 243 |
-| [macOS](platforms/macos.md) | 219 |
-| [Android](platforms/android.md) | 82 |
+| [Linux](platforms/linux.md) | 237 |
+| [Windows](platforms/windows.md) | 252 |
+| [macOS](platforms/macos.md) | 229 |
+| [Android](platforms/android.md) | 84 |
 | [iOS](platforms/ios.md) | 44 |
-| [Web](platforms/web.md) | 97 |
-| [Self-hosted (sunucu)](platforms/selfhosted.md) | 202 |
-| [Komut satırı (CLI)](platforms/cli.md) | 79 |
-| [Eklenti, paket ve repolar](platforms/extensions.md) | 61 |
+| [Web](platforms/web.md) | 106 |
+| [Self-hosted (sunucu)](platforms/selfhosted.md) | 211 |
+| [Komut satırı (CLI)](platforms/cli.md) | 86 |
+| [Eklenti, paket ve repolar](platforms/extensions.md) | 64 |
 
 ## Lisansa göre
 
 | Lisans türü | Araç sayısı | Açıklama |
 | --- | --- | --- |
-| [OSI onaylı açık kaynak](licenses/osi.md) | 626 | MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. |
-| [Open-core](licenses/open-core.md) | 27 | Çekirdeği OSI onaylı lisanslı, bazı klasör veya dosyaları (enterprise/premium) ticari lisanslı projeler. Self-hosted topluluk sürümü serbestçe kullanılabilir. |
+| [OSI onaylı açık kaynak](licenses/osi.md) | 649 | MIT, GPL, AGPL, Apache, MPL, BSD gibi OSI onaylı lisanslar. |
+| [Open-core](licenses/open-core.md) | 28 | Çekirdeği OSI onaylı lisanslı, bazı klasör veya dosyaları (enterprise/premium) ticari lisanslı projeler. Self-hosted topluluk sürümü serbestçe kullanılabilir. |
 | [Diğer açık lisanslar](licenses/other.md) | 4 | OSI listesinde olmayan ama serbest kullanıma izin veren lisanslar (CC0, Creative Commons, TrueCrypt License vb.). |
 | [Kısıtlı lisans](licenses/restricted.md) | 17 | Source-available veya fair-code (BSL, FSL, Sustainable Use, Elastic vb.). Kodu okuyabilir ve kendin barındırabilirsin ama ticari kullanım sınırlı olabilir. |
 
 ## Özel listeler
 
 - [🟥 Laravel ile yazılmış uygulamalar](lists/laravel.md) (27)
-- [🔥 Trend ve yeni projeler](lists/trending.md) (102)
+- [🔥 Trend ve yeni projeler](lists/trending.md) (126)
 
 ## Benzer listeler
 

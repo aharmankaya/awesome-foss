@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-30 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+32 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | [MyPaint](https://github.com/mypaint/mypaint) | Procreate | OSI<br><sub>GPL-2.0</sub> | Linux, Windows | Digital painting with a clean interface. |
 | [Open Design](https://github.com/nexu-io/open-design) | Figma AI / Canva | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Web | Local-first, collaborative AI design agent workspace. |
 | [OpenSCAD](https://github.com/openscad/openscad) | Fusion 360 (parametric) | OSI<br><sub>GPL-2.0</sub> | Desktop | Design solid 3D models with code. |
+| [Pascal Editor](https://github.com/pascalorg/editor) | Revit / SketchUp | OSI · 🔥 Trending<br><sub>MIT</sub> | Web, CLI | Browser-first 3D architecture and scan-to-BIM tool with MCP and CLI. |
 | [Penpot](https://github.com/penpot/penpot) | Figma | OSI<br><sub>MPL-2.0</sub> | Web | SVG-based UI design that can be self-hosted. |
 | [PhotoCraft](https://github.com/storytold/photocraft) | Photoshop / Lightroom | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Layer-based photo editor written from scratch in Rust (ArtCraft, early alpha). |
 | [Pinta](https://github.com/PintaProject/Pinta) | Paint.NET | OSI<br><sub>MIT</sub> | Desktop | Simple and fast image editor. |
@@ -34,5 +35,6 @@
 | [QGIS](https://github.com/qgis/QGIS) | ArcGIS | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Geographic information system. |
 | [RawTherapee](https://github.com/RawTherapee/RawTherapee) | Lightroom | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | RAW processing. |
 | [Rnote](https://github.com/flxzt/rnote) | GoodNotes / OneNote drawing | OSI<br><sub>GPL-3.0</sub> | Linux, Windows | Pen-based notes and drawing. |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Fusion 360 / SolidWorks | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Parametric 3D CAD app written in Rust, for desktop, web and automation. |
 | [Upscayl](https://github.com/upscayl/upscayl) | Topaz Gigapixel | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | AI image upscaling. |
 | [VectorCraft](https://github.com/storytold/vectorcraft) | Illustrator | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Vector illustration tool written from scratch in Rust (ArtCraft, in development). |

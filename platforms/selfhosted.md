@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-202 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+211 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Kategori | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [Apache Superset](https://github.com/apache/superset) | Tableau / Looker | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Veri keşfi ve görselleştirme platformu. |
 | [Appsmith](https://github.com/appsmithorg/appsmith) | Retool | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Sürükle bırak dahili araç geliştirme. |
 | [Appwrite](https://github.com/appwrite/appwrite) | Firebase | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>BSD-3</sub> | Sunucu | Auth, veritabanı, fonksiyonlar. |
+| [Arcane](https://github.com/getarcaneapp/arcane) | Portainer | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>BSD-3-Clause</sub> | Sunucu, Docker | Konteyner, imaj, ağ ve compose yığınlarını yöneten modern Docker arayüzü. |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf) | Audible | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu, Mobil | Sesli kitap ve podcast sunucusu. |
 | [AureusERP](https://github.com/aureuserp/aureuserp) | SAP Business One | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel · 🔥 Trend<br><sub>MIT</sub> | Sunucu | Filament tabanlı modüler ERP. |
 | [Authelia](https://github.com/authelia/authelia) | Cloudflare Access | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Reverse proxy önünde SSO ve 2FA. |
@@ -142,9 +143,12 @@
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian tabanlı NAS işletim sistemi. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Log, metrik ve trace için düşük maliyetli gözlemlenebilirlik. |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | Mixpanel | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Ürün analitiği ve web analitiği. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, Docker | Anahtar kelime, backlink ve site denetimi yapan self-hosted SEO aracı. |
+| [Openship](https://github.com/oblien/openship) | Vercel / Heroku | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Sunucu, Docker | Kendi sunucuna uygulama dağıtmak için self-hosted dağıtım platformu. |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Kod yazmadan form oluşturma. |
 | [Owncast](https://github.com/owncast/owncast) | Twitch | [İletişim](../categories/iletisim.md) | OSI<br><sub>MIT</sub> | Sunucu | Kendi canlı yayın sunucun ve sohbeti. |
 | [Pangolin](https://github.com/fosrl/pangolin) | Cloudflare Tunnel | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Fossorial Commercial</sub> | Sunucu | Kendi VPS'inle tünelli reverse proxy. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive arşivi | [Ofis ve Üretkenlik](../categories/ofis-ve-uretkenlik.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Belgeleri yükleyip etiketleyen ve aranabilir hâle getiren minimal belge arşivi. |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 1Password Teams | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Ekipler için parola paylaşımı. |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | YouTube | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Federe video barındırma platformu. |
 | [Pelican Panel](https://github.com/pelican/panel) | Ticari oyun sunucu panelleri | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Oyun sunucusu yönetim paneli. |
@@ -156,6 +160,7 @@
 | [Portainer CE](https://github.com/portainer/portainer) | Docker Desktop (sunucu) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>zlib</sub> | Sunucu | Konteyner yönetimi için web arayüz. |
 | [Postal](https://github.com/postalserver/postal) | SendGrid / Mailgun | [İletişim](../categories/iletisim.md) | OSI<br><sub>MIT</sub> | Sunucu | Toplu ve işlemsel e-posta gönderim sunucusu. |
 | [PostHog](https://github.com/PostHog/posthog) | Mixpanel / Hotjar | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Ürün analitiği, oturum kaydı, A/B test. |
+| [Presenton](https://github.com/presenton/presenton) | Gamma / Beautiful.ai | [AI ve Yerel Modeller](../categories/ai-ve-yerel-modeller.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Linux, Windows, macOS, Docker | Yerel veya bulut modellerle sunum hazırlayan, API'si de olan AI sunum üreticisi. |
 | [Prometheus](https://github.com/prometheus/prometheus) | Datadog / New Relic | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Zaman serisi metrik toplama ve uyarı sistemi. |
 | [Proxmox VE](https://www.proxmox.com) | VMware / Hyper-V | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Bare metal | Sanallaştırma ve LXC. |
 | [Pterodactyl](https://github.com/pterodactyl/panel) | Ticari oyun sunucu panelleri | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | Docker tabanlı oyun sunucusu paneli. |
@@ -168,6 +173,7 @@
 | [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | AWS S3 | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Ölçeklenebilir dosya ve nesne depolama. |
 | [Shlink](https://github.com/getshlink/shlink) | Bitly | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | OpenTelemetry tabanlı log, metrik, trace. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core · 🔥 Trend<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | 280+ entegrasyonla iş akışlarını arka planda çalışan AI ajanlarına çeviren platform. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu, Docker | Web sitesi erişilebilirliğini, yanıt sürelerini, TLS sertifikalarını ve alan adı sürelerini izler. |
 | [SnappyMail](https://github.com/the-djmaze/snappymail) | Gmail web arayüzü | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Hızlı ve hafif web e-posta istemcisi. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Varlık takibi | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Cihaz ve lisans envanteri. |
@@ -177,12 +183,14 @@
 | [Strapi](https://github.com/strapi/strapi) | Contentful | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Headless CMS. |
 | [Strix](https://github.com/usestrix/strix) | Ticari pentest servisleri | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | CLI, Docker | Uygulamandaki açıkları bulup doğrulayan AI sızma testi aracı. |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | Postgres + auth + storage + realtime. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Hesap, bütçe ve yatırımları takip eden, topluluk tarafından sürdürülen kişisel finans uygulaması. |
 | [Synapse](https://github.com/element-hq/synapse) | Discord / WhatsApp | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kendi Matrix sunucunu kurmak için referans sunucu. |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Paprika | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | ⚠️ Kısıtlı<br><sub>AGPL-3.0 + Commons Clause</sub> | Sunucu | Tarif, yemek planı ve alışveriş listesi. |
 | [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | NextDNS / Cloudflare Gateway | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu, Windows | Engelleme listeli, DoH destekli DNS sunucusu. |
 | [Traccar](https://github.com/traccar/traccar) | Ticari GPS takip servisleri | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>Apache-2.0</sub> | Sunucu | GPS cihaz ve araç takibi. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>MIT</sub> | Sunucu | Konteynerleri otomatik algılayan reverse proxy. |
 | [Transmission](https://github.com/transmission/transmission) | µTorrent | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0 / GPL-3.0</sub> | Masaüstü, Sunucu | Hafif BitTorrent istemcisi. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Gerçek zamanlı ortak çalışma, rezervasyon, bütçe ve bavul listesi içeren self-hosted seyahat planlayıcı. |
 | [Tube Archivist](https://github.com/tubearchivist/tubearchivist) | YouTube Premium (indirme) | [Medya Sunucu](../categories/medya-sunucu.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | YouTube kanallarını arşivleyip izleme. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Modern CRM. |
 | [Typesense](https://github.com/typesense/typesense) | Algolia | [Geliştirici Araçları](../categories/gelistirici-araclari.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | Typo toleranslı arama, Scout desteği var. |
@@ -206,5 +214,6 @@
 | [YunoHost](https://github.com/YunoHost/yunohost) | Synology DSM (uygulamalar) | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Bare metal | Sunucuya tek tıkla uygulama kuran işletim sistemi. |
 | [Zabbix](https://github.com/zabbix/zabbix) | PRTG / SolarWinds | [Self-hosted ve Sunucu](../categories/self-hosted-ve-sunucu.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Kurumsal ağ ve sunucu izleme. |
 | [Zammad](https://github.com/zammad/zammad) | Zendesk | [İletişim](../categories/iletisim.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Çok kanallı müşteri destek sistemi. |
+| [Zerobyte](https://github.com/nicotsx/zerobyte) | Backblaze / bulut yedek arayüzleri | [Depolama ve Yedek](../categories/depolama-ve-yedek.md) | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Sunucu, Docker | restic tabanlı, self-hoster'lar için zamanlanmış yedekleme otomasyonu ve web arayüzü. |
 | [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | Philips Hue Bridge / Aqara hub | [Kişisel ve Ev](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-3.0</sub> | Sunucu | Zigbee cihazları üretici hub'ı olmadan kullanma. |
 | [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | [Güvenlik ve Gizlilik](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Çok kiracılı kimlik yönetimi. |

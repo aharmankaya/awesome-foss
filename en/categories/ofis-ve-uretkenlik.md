@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-70 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+72 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Build forms without code. |
 | [Outline](https://github.com/outline/outline) | Notion (team wiki) | ⚠️ Restricted<br><sub>BSL-1.1</sub> | Web | Fast and polished, but with a restrictive license. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Document archiving | OSI<br><sub>GPL-3.0</sub> | Web | OCRs scanned documents and turns them into a searchable archive. |
+| [Papra](https://github.com/papra-hq/papra) | Evernote / Google Drive archive | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Minimal document archive for uploading, tagging and searching documents. |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | PDF reader and editor for organizing, merging and splitting, written in Rust (ArtCraft, early alpha). |
 | [Plane](https://github.com/makeplane/plane) | Jira / Linear | OSI<br><sub>AGPL-3.0</sub> | Web | Issue, sprint and roadmap tracking. |
 | [Planka](https://github.com/plankanban/planka) | Trello | ⚠️ Restricted<br><sub>PLANKA Community License</sub> | Web | The interface closest to Trello. The license changed in v2. |
@@ -74,5 +75,6 @@
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Markdown-based, syncs with Git. |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Word processor written from scratch in Rust (ArtCraft, in development). |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | PDF Expert / GoodNotes | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Handwriting and notes on top of PDFs. |
+| [Zero](https://github.com/Mail-0/Zero) | Gmail web UI / Superhuman | OSI · 🔥 Trending<br><sub>MIT</sub> | Web | Privacy-focused, AI-assisted email client you can self-host. |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | Ulysses / Scrivener | OSI<br><sub>GPL-3.0</sub> | Desktop | Markdown editor for academic writing with Zotero and Pandoc integration. |
 | [Zotero](https://github.com/zotero/zotero) | Mendeley / EndNote | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | Reference and paper management. |

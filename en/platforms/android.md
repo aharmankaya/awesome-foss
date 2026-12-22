@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-82 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+84 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | Category | License | Platform | Description |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | AccuWeather | [Android](../categories/android.md) | OSI<br><sub>LGPL-3.0</sub> | Android | Ad-free weather. |
 | [Catima](https://github.com/CatimaLoyalty/Android) | Stocard | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Loyalty card wallet. |
 | [Chatbox](https://github.com/chatboxai/chatbox) | ChatGPT desktop | [AI and Local Models](../categories/ai-ve-yerel-modeller.md) | OSI<br><sub>GPL-3.0</sub> | All | AI chat client that supports many providers. |
+| [Concat](https://github.com/jub0t/Concat) | CapCut | [Video, Audio and 3D](../categories/video-ses-ve-3d.md) | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS, Android | Cross-platform video editor with MCP support. |
 | [Cryptomator](https://github.com/cryptomator/cryptomator) | Boxcryptor | [Security and Privacy](../categories/guvenlik-ve-gizlilik.md) | OSI<br><sub>GPL-3.0</sub> | All | Client-side encryption for cloud folders. |
 | [Delta Chat](https://github.com/deltachat/deltachat-desktop) | WhatsApp | [Communication](../categories/iletisim.md) | OSI<br><sub>GPL-3.0</sub> | All | Encrypted chat over email infrastructure. |
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | Nintendo GameCube / Wii | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-2.0</sub> | Desktop, Android | GameCube and Wii emulator. |
@@ -44,6 +45,7 @@
 | [KitchenOwl](https://github.com/TomBursch/kitchenowl) | AnyList | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>AGPL-3.0</sub> | Server, Mobile | Shared shopping lists and recipes. |
 | [Kiwix](https://github.com/kiwix) | Wikipedia (offline) | [Personal and Home](../categories/kisisel-ve-ev.md) | OSI<br><sub>GPL-3.0</sub> | All | Read Wikipedia without internet. |
 | [Kodi](https://github.com/xbmc/xbmc) | Plex client / Apple TV | [Media Servers](../categories/medya-sunucu.md) | OSI<br><sub>GPL-2.0</sub> | All | Home theater media center. |
+| [Komi Store](https://github.com/komi-store/komi-store) | Google Play / Obtainium | [Android](../categories/android.md) | OSI · 🔥 Trending<br><sub>Apache-2.0</sub> | Android, Linux, Windows, macOS | Open-source app store for discovering and installing releases from GitHub, Codeberg and Forgejo. |
 | [KOReader](https://github.com/koreader/koreader) | Kindle reader | [Office and Productivity](../categories/ofis-ve-uretkenlik.md) | OSI<br><sub>AGPL-3.0</sub> | Android, Linux | PDF and EPUB reader for e-ink devices. |
 | [Krita](https://krita.org) | Photoshop / Procreate | [Design and Graphics](../categories/tasarim-ve-grafik.md) | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS, Android | Digital drawing and painting. |
 | [Kvaesitso](https://github.com/MM2-0/Kvaesitso) | Niagara Launcher | [Android](../categories/android.md) | OSI<br><sub>GPL-3.0</sub> | Android | Search-focused launcher. |

@@ -2,12 +2,13 @@
 
 [← Ana sayfa](../README.md)
 
-69 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+74 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
 | [Activepieces](https://github.com/activepieces/activepieces) | Zapier / Make | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | Otomasyon akışları. |
 | [Akaunting](https://github.com/akaunting/akaunting) | QuickBooks / Xero | ⚠️ Kısıtlı · 🟥 Laravel<br><sub>BSL-1.1</sub> | Sunucu | Küçük işletmeler için muhasebe. |
+| [Arcane](https://github.com/getarcaneapp/arcane) | Portainer | OSI · 🔥 Trend<br><sub>BSD-3-Clause</sub> | Sunucu, Docker | Konteyner, imaj, ağ ve compose yığınlarını yöneten modern Docker arayüzü. |
 | [AureusERP](https://github.com/aureuserp/aureuserp) | SAP Business One | OSI · 🟥 Laravel · 🔥 Trend<br><sub>MIT</sub> | Sunucu | Filament tabanlı modüler ERP. |
 | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Katalog | 📄 Diğer açık<br><sub>CC-BY-SA-3.0</sub> | Repo | 1000'den fazla self-hosted uygulamanın kataloğu. |
 | [Bagisto](https://github.com/bagisto/bagisto) | Shopify | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | E-ticaret platformu. |
@@ -51,6 +52,8 @@
 | [OpenMediaVault](https://github.com/openmediavault/openmediavault) | Synology DSM | OSI<br><sub>GPL-3.0</sub> | Bare metal | Debian tabanlı NAS işletim sistemi. |
 | [OpenObserve](https://github.com/openobserve/openobserve) | Datadog / Elastic | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Log, metrik ve trace için düşük maliyetli gözlemlenebilirlik. |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | Mixpanel | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Ürün analitiği ve web analitiği. |
+| [OpenSEO](https://github.com/every-app/open-seo) | Semrush / Ahrefs | OSI · 🔥 Trend<br><sub>MIT</sub> | Web, Docker | Anahtar kelime, backlink ve site denetimi yapan self-hosted SEO aracı. |
+| [Openship](https://github.com/oblien/openship) | Vercel / Heroku | OSI · 🔥 Trend<br><sub>Apache-2.0</sub> | Sunucu, Docker | Kendi sunucuna uygulama dağıtmak için self-hosted dağıtım platformu. |
 | [Pelican Panel](https://github.com/pelican/panel) | Ticari oyun sunucu panelleri | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Oyun sunucusu yönetim paneli. |
 | [Plausible CE](https://github.com/plausible/analytics) | Google Analytics | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Hafif analitik. |
 | [Portainer CE](https://github.com/portainer/portainer) | Docker Desktop (sunucu) | OSI<br><sub>zlib</sub> | Sunucu | Konteyner yönetimi için web arayüz. |
@@ -62,11 +65,13 @@
 | [Saleor](https://github.com/saleor/saleor) | Shopify Plus | OSI<br><sub>BSD-3</sub> | Sunucu | GraphQL tabanlı e-ticaret. |
 | [Shlink](https://github.com/getshlink/shlink) | Bitly | OSI<br><sub>MIT</sub> | Sunucu | Kısa link ve tıklama istatistiği (PHP). |
 | [SigNoz](https://github.com/SigNoz/signoz) | Datadog APM | 🧩 Open-core<br><sub>MIT</sub> | Sunucu | OpenTelemetry tabanlı log, metrik, trace. |
+| [Sim](https://github.com/simstudioai/sim) | Zapier / Make | 🧩 Open-core · 🔥 Trend<br><sub>Apache-2.0 + Sim EE (ee/)</sub> | Web, Docker | 280+ entegrasyonla iş akışlarını arka planda çalışan AI ajanlarına çeviren platform. |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | OSI<br><sub>MIT</sub> | Sunucu, Docker | Web sitesi erişilebilirliğini, yanıt sürelerini, TLS sertifikalarını ve alan adı sürelerini izler. |
 | [Snipe-IT](https://github.com/grokability/snipe-it) | Varlık takibi | OSI · 🟥 Laravel<br><sub>AGPL-3.0</sub> | Sunucu | Cihaz ve lisans envanteri. |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | Speedtest.net geçmişi | OSI · 🟥 Laravel<br><sub>MIT</sub> | Docker | İnternet hızını düzenli ölçüp kaydeder. |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Google Workspace Mail | 🧩 Open-core<br><sub>AGPL-3.0 + SEL (enterprise)</sub> | Sunucu | Rust ile yazılmış hepsi bir arada mail sunucusu. |
 | [Traefik](https://github.com/traefik/traefik) | Cloudflare (proxy) | OSI<br><sub>MIT</sub> | Sunucu | Konteynerleri otomatik algılayan reverse proxy. |
+| [TREK](https://github.com/liketrek/TREK) | Wanderlog / TripIt | OSI · 🔥 Trend<br><sub>AGPL-3.0</sub> | Web, Docker | Gerçek zamanlı ortak çalışma, rezervasyon, bütçe ve bavul listesi içeren self-hosted seyahat planlayıcı. |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce / HubSpot CRM | 🧩 Open-core<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Modern CRM. |
 | [Umami](https://github.com/umami-software/umami) | Google Analytics | OSI<br><sub>MIT</sub> | Sunucu | Çerezsiz analitik. |
 | [UnoPim](https://github.com/unopim/unopim) | Akeneo Enterprise | OSI · 🟥 Laravel<br><sub>MIT</sub> | Sunucu | Ürün bilgisi yönetimi (PIM). |

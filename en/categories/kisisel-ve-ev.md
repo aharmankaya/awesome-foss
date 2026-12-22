@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-35 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+36 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [RetroArch](https://github.com/libretro/RetroArch) | Commercial emulator front ends | OSI<br><sub>GPL-3.0</sub> | All | Front end that brings many emulators into one interface. |
 | [RustDesk](https://github.com/rustdesk/rustdesk) | TeamViewer / AnyDesk | OSI<br><sub>AGPL-3.0</sub> | All | Remote desktop with your own server. |
 | [Sunshine](https://github.com/SunshineStream/Sunshine) | Parsec | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | Low-latency streaming server that streams your gaming PC. |
+| [Sure](https://github.com/we-promise/sure) | YNAB / Mint | OSI · 🔥 Trending<br><sub>AGPL-3.0</sub> | Web, Docker | Community-maintained personal finance app for tracking accounts, budgets and investments. |
 | [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | Paprika | ⚠️ Restricted<br><sub>AGPL-3.0 + Commons Clause</sub> | Server | Recipes, meal plans and shopping lists. |
 | [Traccar](https://github.com/traccar/traccar) | Commercial GPS tracking services | OSI<br><sub>Apache-2.0</sub> | Server | GPS device and vehicle tracking. |
 | [wallabag](https://github.com/wallabag/wallabag) | Pocket / Instapaper | OSI<br><sub>MIT</sub> | Server | Save articles to read later. |
